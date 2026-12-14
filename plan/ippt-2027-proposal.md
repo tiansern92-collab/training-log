@@ -8,9 +8,9 @@ Football goals 1–3 stay first. No extra hard run. Deloads 21 Dec, 18 Jan, 15 F
 
 | Weeks | Phase | Thursday |
 |---|---|---|
-| 21 Dec | Deload | (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps |
+| 21 Dec | Deload | **Thu 24 Dec: 2.4 km baseline time trial** (replaces intervals). Sun 20 game over 60 min → move to Thu 31 Dec |
 | 28 Dec – 11 Jan | Base | (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps |
-| 18 Jan | Deload | Thu 21 Jan: 2.4 km time trial, flat, measured. Sets rep paces and checks the target |
+| 18 Jan | Deload | Thu 21 Jan: second 2.4 km time trial. Checks progress after 4 weeks; resets rep paces |
 | 25 Jan – 8 Feb | Speed | Alternate 6–8 × 400 m at time-trial pace minus 3 s, 2 min jog · 3 × 1 km comfortably hard, 3 min jog. 4 × 4 min every 3rd week |
 | 15 Feb | Deload | 6 × 400 m only |
 | 22 Feb – 8 Mar | Race pace | Alternate 2 × 1.2 km at goal pace (9:30 = 95 s/400 m), 3 min jog · 8 × 200 m fast, full recovery |
@@ -28,3 +28,7 @@ Two-game week → Thursday drops (existing rule). Paced reps: no HR cap during t
 ## Review points
 
 - 21 Jan time trial: if slower than 10:00, reset the run goal to 10:00 and get the points from push-ups and sit-ups.
+
+## Time trial protocol
+
+Morning, flat measured route or 400 m track (6 laps). 10 min easy warm-up + 3 × 15 s strides. HR strap on. Even pace; note each 400 m split. 10 min easy cool-down. Rain or PM2.5 56–100 → treadmill at 1% incline (mark as treadmill). Knock check and warm-up check apply. Rep paces for the next block come from this result.

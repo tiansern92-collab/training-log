@@ -60,6 +60,6 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 - Sun 13 game: RPE, HR file, fade point, any hip or groin soreness.
 - Effort score for Fri 11 Dec intervals.
 - SAFRA equipment: cable station with ankle strap, multi-hip machine, knee-raise chair, ankle weights?
-- Next week (w/c 21 Dec): long run goes first; review 12.6 km and the return to 18 against three weeks at ~7–9.5 km.
+- Next week (w/c 21 Dec): **2.4 km time trial Thu 24 Dec, morning** (his request, 14 Dec), replaces that week's intervals. Only if Sun 20 game ≤60 min; game over 60 → move to Thu 31 Dec. Long run goes first; review 12.6 km and the return to 18 against three weeks at ~7–9.5 km.
 - Why broad jumps were replaced by pogo hops on 13 Nov.
 - Pull-up max retest (5 on 12 Oct).
