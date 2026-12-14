@@ -1,0 +1,41 @@
+date,session,exercise,sets,reps,load,score,notes
+2026-11-24,gym_lower,Lower A+ (all exercises),2,,not recorded,6,
+2026-11-27,gym_upper,DB overhead press,3,8,not recorded,5,
+2026-11-27,gym_upper,Single-arm DB row,3,10,not recorded,4,
+2026-11-27,gym_upper,DB farmer hold,2,,not recorded,5,
+2026-11-27,gym_upper,Push-ups feet elevated,3,,bodyweight,3,
+2026-11-27,gym_upper,Renegade row,3,8,not recorded,4,
+2026-12-01,gym_power,Pogo hops,3,20 contacts,bodyweight,1,
+2026-12-01,gym_power,Wall-drive hold,3,5 s each leg,bodyweight,1,Exercise retired 10 Dec
+2026-12-01,gym_power,Step-up + knee drive,3,8 each,2 x 20 kg,5,
+2026-12-01,gym_power,Single-leg hip thrust,3,10 each,bodyweight,2,Plan 2 sets; 3rd set his decision
+2026-12-02,pullups,Pull-up,3,3/3/2,bodyweight,10,Reported 5 but last rep failed; ~30 s rest
+2026-12-02,gym_strength,Standing calf raise,3,12 each,2 x 27.5 kg,5,
+2026-12-02,gym_strength,Copenhagen long lever,2,40 s each,bodyweight,6,3rd set failed
+2026-12-02,gym_strength,Barbell hip thrust,3,8,2 x 50 kg plates,4,
+2026-12-02,gym_strength,Landmine reverse lunge,0,,,,Skipped: no landmine at that gym
+2026-12-02,gym_strength,Single-leg RDL,3,8 each,2 x 27.5 kg,5,Plan 2 x 25 kg; step taken without asking
+2026-12-05,gym_upper,DB overhead press,3,8,1 set 2 x 17.5 kg then 2 sets 2 x 15 kg,10,Reported 6; failed reps at 17.5
+2026-12-05,gym_upper,Single-arm DB row,3,10,30 kg,6,
+2026-12-05,gym_upper,DB farmer hold,2,60 s,2 x 25 kg,6,
+2026-12-05,gym_upper,Push-ups feet elevated,3,18,bodyweight,4,
+2026-12-05,gym_upper,Renegade row,3,8,2 x 17.5 kg,6,
+2026-12-07,pullups,Pull-up,3,3,bodyweight,5,~90 s rest estimated
+2026-12-08,gym_power,Pogo hops,2,30 contacts,bodyweight,2,Retired 10 Dec (replaced by broad jumps)
+2026-12-08,gym_power,Wall-drive hold,2,5 s each leg,bodyweight,2,Retired 10 Dec (replaced by Nordic)
+2026-12-08,gym_power,Step-up + knee drive,2,8 each,2 x 20 kg,6,Replaced by trap bar jump from 15 Dec
+2026-12-08,gym_power,Single-leg hip thrust,2,10 each,10 kg DB on hip,5,Replaced by landmine jammer from 15 Dec
+2026-12-09,pullups,Pull-up,3,4/4/3,bodyweight,10,Last rep failed
+2026-12-10,gym_strength,Standing calf raise,1,12 each,2 x 27.5 kg,,
+2026-12-10,gym_strength,Seated calf machine,2,12,35 kg,5,New baseline
+2026-12-10,gym_strength,Trap bar deadlift,2,5,bar + 20 kg per side,5,New baseline
+2026-12-10,gym_strength,Hip thrust machine (BootyBuilder),3,8,2 x 35 kg,6,New baseline; not comparable with barbell
+2026-12-10,gym_strength,Landmine reverse lunge,3,8 each,1 set bar + 10 kg then 2 sets bar + 20 kg,3,
+2026-12-10,gym_strength,Single-leg RDL,2,8 each,2 x 27.5 kg,6,Dropped from 16 Dec
+2026-12-10,gym_strength,Copenhagen long lever,2,30 s each,bodyweight,4,Plan 3 x 40 s
+2026-12-11,gym_upper,DB overhead press,3,8,2 x 14 kg,5,No 15 kg at that gym
+2026-12-11,gym_upper,Single-arm DB row,0,,,,Skipped: no 30 kg at that gym
+2026-12-11,gym_upper,DB farmer hold,2,60 s,2 x 20 kg plates,4,Plates not dumbbells: not comparable
+2026-12-11,gym_upper,Push-ups feet elevated,3,20,bodyweight,4,
+2026-12-11,gym_upper,Renegade row,3,8,2 x 18 kg,5,No 17.5 kg at that gym
+2026-12-12,circuit,Circuit (push-ups; squats; mountain climbers; leg raises; toe touches; flutter kicks; burpees no jump; broad jumps),3,45 s on / 15 s off each,bodyweight,8,Session RPE

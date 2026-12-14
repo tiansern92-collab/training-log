@@ -1,0 +1,61 @@
+# Current plan
+
+Updated Mon 14 Dec 2026, 09:42 SGT. Update this file every time a session is logged.
+
+## Week of 14 Dec: two-game week (Wed night + Sun 20)
+
+Target 12 km (cut on purpose for two games). Planned running ~9 km (Thu ≤2.5 + Fri long run ~6.2; no Sat run). Deload follows w/c 21 Dec (12.6 km, loads held). 18 km resumes w/c 28 Dec.
+
+| Day | Session |
+|---|---|
+| Mon 14 | Day after 80-min game: no run. Pull-ups 3 × 3, 2 min rest timed, fitness corner. Stop one rep short of failure |
+| Tue 15 | Legs + power at SAFRA, morning, 2 sets (~35 min). Only hard session besides the games |
+| Wed 16 | On leave. AM: Upper at SAFRA, 2 sets each (~25 min); rest of the day easy. Night: 11-a-side, planned 60 min, record from warm-up, note on/off times. No run |
+| Thu 17 | Day after game: easy run ≤20 min, cap 138, past the fitness corner → pull-ups 3 × 3 (3 × 4 if Mon scored ≤5), 2 min rest → hanging knee raise 3 × 10. Intervals dropped (Sun 13 game 80 min) |
+| Fri 18 | WFH. AM: long run 50 min, HR below 134 (~8:00/km), flat, no surges. PM (≥4 h later): light legs at SAFRA, 2 sets (~30 min). No swim. Hops hurt or legs heavy on waking → run 40 min, skip the gym |
+| Sat 19 | Day before the game: rest, or pull-ups only 3 × 3 at the fitness corner, 2 min rest (third pull-up day; replaces nothing). No run |
+| Sun 20 | Game, planned 60 min + shot-distance baseline in the warm-up |
+
+**Tue 15, legs + power (in order):**
+1. Pair × 2 rounds: trap bar deadlift 5 reps at bar + 25 kg per side → ~60 s → broad jump × 3 (record best) → rest 3 min.
+2. Hip thrust machine 2 × 8 at 2 × 35 kg.
+3. Cable standing hip flexion (knee drive) 3 × 10 each leg at 5 kg, ankle strap, knee up fast, lower slowly. No cable → resistance band. Replaces landmine jammer. Load is a starting estimate.
+4. Seated calf machine 2 × 10 at 40 kg.
+5. Copenhagen long lever 2 × 40 s each side.
+
+Not this week: repeat sprints (two games give the sprint work), landmine lunge (soreness before Wed game), Nordic (no day ≥3 days before a game; earliest Tue 22 Dec), trap bar jumps.
+
+**Fri 18, light legs (afternoon, ≥4 h after the run, in order):** hip thrust machine 2 × 8 at 2 × 35 kg (Tuesday's load, no step up) · cable knee drive 2 × 8 each at 5 kg, knee up fast, 3 s down (no cable → skip) · seated calf 2 × 10 at 40 kg · Copenhagen long lever 2 × 30 s each side. Left out: trap bar, jumps, lunges, single-leg RDL, Nordic (most soreness; game ~48 h later). Stop 2 reps short of failure. Legs heavy after the run → skip the gym.
+
+**Thu 17, hip flexor:** hanging knee raise 3 × 10, knees to hip height or higher, no swinging, 60 s rest.
+
+**Wed 16, Upper (2 sets, morning, SAFRA):** DB overhead press 2 × 8 at 2 × 15 kg · single-arm DB row 2 × 10 at 30 kg · DB farmer hold 2 × 60 s at 2 × 25 kg · push-ups feet elevated 2 × 22 · renegade row 2 × 8 at 2 × 17.5 kg (option 2 × 20 kg). Stop 1–2 reps short of failure on game day.
+
+**Shot-distance baseline (Sun 20, warm-up):** after a full warm-up, 10 strikes from one fixed spot you can find again; record the furthest using pitch markings. Monthly, same spot.
+
+**Held for later:** Nordic hamstring curl 2 × 3 (from Tue 22 Dec) · trap bar jump 3 × 4 at bar + 5 kg per side · landmine reverse lunge 3 × 6 each at bar + 25 kg · repeat sprints 2 × 6 × 20 m (Tue 29 Dec) · (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps.
+
+## Decisions logged as his (against or outside advice)
+
+- 1 Dec: hills run at max effort, 4 of 6 reps.
+- 1 Dec: third single-leg hip thrust set, replaced nothing.
+- 2 Dec: single-leg RDL raised to 2 × 27.5 kg without a qualifying score.
+- 6 Dec: Tue 8 Dec swapped from repeat sprints to hills.
+- 6 Dec: pull-ups 2 days a week (Mon + Wed); the second day replaced nothing.
+- 10 Dec: equipment changes mid-session (seated calf machine, hip thrust machine, lunge to bar + 20 kg, Copenhagen 2 × 30 s on Thu).
+- 10 Dec: trap bar deadlift added, single-leg RDL cut to 2 sets (trade accepted).
+- 12 Dec: agreed 30 min easy run replaced by an RPE 8 circuit the day before the game.
+- 13 Dec: game 80 min against a 60-min plan.
+- 14 Dec: Wed 16 night 11-a-side added (two-game week).
+- 14 Dec: Upper moved to Wed morning (game day, 2 sets); pull-ups moved to Thu with the recovery run; Saturday is a ≤30 min easy run near home.
+- 14 Dec: second leg session added on Fri 18 (light, afternoon, after the long run). Advice was legs on Tue only. (Earlier the same morning he planned to drop the long run; he reversed that and took the advice: 50 min Fri AM, Sat rest or pull-ups.)
+- 14 Dec: optional Sat 19 pull-ups, a third pull-up day; replaces nothing.
+
+## Open items
+
+- Sun 13 game: RPE, HR file, fade point, any hip or groin soreness.
+- Effort score for Fri 11 Dec intervals.
+- SAFRA equipment: cable station with ankle strap, multi-hip machine, knee-raise chair, ankle weights?
+- Next week (w/c 21 Dec): long run goes first; review 12.6 km and the return to 18 against three weeks at ~7–9.5 km.
+- Why broad jumps were replaced by pogo hops on 13 Nov.
+- Pull-up max retest (5 on 12 Oct).

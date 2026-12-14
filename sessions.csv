@@ -1,0 +1,29 @@
+date,type,status,planned,done,duration_min,distance_km,distance_estimate,avg_hr,max_hr,session_score,fatigue_score,notes
+2026-11-24,run_easy,done,,Easy run,38.5,4.80,no,133,,,,8:01/km
+2026-11-24,gym_lower,done,Lower A+,Lower A+ at 2 sets,,,,,,,,All exercises scored 6
+2026-11-27,run_easy,done,,Easy run,30,3.5,yes,,,,,Duration and distance estimated
+2026-11-27,gym_upper,done,Upper + pull-ups,Upper; pull-ups skipped,,,,,,,5,
+2026-11-29,game,done,60 min,60 min CM,,,,,,4,,No HR file
+2026-11-30,rest,not_reported,Rest,,,,,,,,,
+2026-12-01,run_hills,partial,6 x 30 s at 85-90%,4 x 30 s at max effort,33,3.7,yes,,,,,Not tracked; gentle slope; 15 min cool-down vs 5 planned
+2026-12-01,gym_power,done,Power 3 sets,Power 3 sets,,,,,,,4,Done in the afternoon
+2026-12-02,run_easy,done,20 min cap 138,Easy run,18.2,2.26,no,130,148,,,Max 148 over cap; cause not reported
+2026-12-02,pullups,done,Fri 3 x 3,3+3+2 (failed last rep),,,,,,,,Moved from Fri; ~30 s rest
+2026-12-02,gym_strength,partial,Strength,Strength at other gym; lunge skipped,,,,,,,5.5,No landmine at that gym
+2026-12-03,run_intervals,done,3 x 4 min 174-183,3 x 4 min,24.1,3.55,no,,181,5,,Warm-up 6 min (plan 10); peaks 178/176/181; recovery below 135 in 96 s then ~3 min; cool-down not reported
+2026-12-04,run_long,skipped,50 min cap 138,,,,,,,,,Busy; not made up
+2026-12-05,gym_upper,done,Upper,Upper,,,,,,,6,Press dropped to 2 x 15 kg after failed reps
+2026-12-06,game,done,60 min,60 min (first reported 70),95.8,,,151,180,5,,Recorded from 10:10; Polar time 174+ 10:32; 3 goals; fade point not reported
+2026-12-07,pullups,done,3 x 3,3 x 3,,,,,,,,~90 s rest estimated
+2026-12-08,run_hills,partial,6 x 30 s at 85-90%,5 x 30 s,40.55,4.16,no,138,170,6,,Swapped from repeat sprints (his decision); cool-down ~12 min at 140-150 over cap
+2026-12-08,gym_power,partial,Power 3 sets,Power 2 sets,,,,,,,,Reason for 2 sets not reported; fatigue score missing
+2026-12-09,pullups,done,3 x 4,4+4+3 (failed last rep),,,,,,,,Went to failure; rest not reported
+2026-12-09,run_easy,done,20 min cap 138,Easy run,20,2.6,yes,,,,,Not tracked; ~7:40/km likely over cap
+2026-12-09,gym_strength,skipped,Strength,,,,,,,,,Work at night; moved to Thu
+2026-12-10,run_intervals,skipped,4 x 4 min,,,,,,,,,Slept in; moved to Fri 11 Dec
+2026-12-10,gym_strength,done,Strength,Strength with equipment changes,,,,,,,,Fatigue score missing; Copenhagen done here not Fri
+2026-12-11,run_intervals,partial,4 x 4 min 174-183,2 x 4 min,20.0,2.60,no,140,175,,,Stopped for heavy legs ~11 h after Thu leg session; rep 1 peak ~163 (below 174); rep 2 reached 174-175; Polar time 174+ 1:30; no cool-down
+2026-12-11,gym_upper,partial,Upper at SAFRA,Upper at another gym; row skipped,,,,,,,5,Gym did not have the planned dumbbells: press 14 kg not 15; no 30 kg for row; farmer with 20 kg plates
+2026-12-12,run_easy,skipped,30 min easy cap 138,,,,,,,,,Replaced by circuit (his decision)
+2026-12-12,circuit,done,,Hip-flexor circuit 3 rounds x 8 stations 45 s on / 15 s off,24,,,,,8,,Day before the game; included 45 s continuous broad jumps
+2026-12-13,game,done,60 min,80 min CB,,,,,,,,Over plan by 20 min; day after RPE 8 circuit; RPE HR and fade point not reported
