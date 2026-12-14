@@ -53,6 +53,8 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 ## Open items
 
+- IPPT test date: needed to phase the 2.4 km plan (research/ippt-2.4km-reference.md). Decided 14 Dec: no change to w/c 21 Dec; count back 12 weeks once the date is known.
+
 
 - Sun 13 game: RPE, HR file, fade point, any hip or groin soreness.
 - Effort score for Fri 11 Dec intervals.
