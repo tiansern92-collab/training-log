@@ -39,7 +39,7 @@ Matt Oon, 34, Singapore. Recreational 11-a-side footballer, usually central midf
 2. Acceleration and speed
 3. Aerobic base: stop fading at the 40-minute mark
 4. Leg strength and striking power (shot power is a stated weakness)
-5. IPPT end March 2027: his target 96 points (set 14 Dec): push-ups 47, sit-ups 47, 2.4 km 9:30 on ippt.yctay.com. Two unofficial tables disagree by about one row; plan to the stricter one (push-ups 49, sit-ups 48, 2.4 km 9:20) so 96 holds either way. Baseline 11 Apr 2026, Gold 86: sit-ups 45 (22), push-ups 43 (21), 2.4 km 10:21 (43). Age group 34–36. Tables: `research/ippt-scoring.md`
+5. IPPT end March 2027: 96 points (his target, approved 14 Dec, planned to ippt.yctay.com): push-ups 47 (aim 48: the npm table needs 48 for 23), sit-ups 47, 2.4 km 9:30. Baseline 11 Apr 2026 at age 33 (31–33 group), Gold 86: push-ups 43 (21), sit-ups 45 (22), 2.4 km 10:21 (43). Test at age 34 (34–36 group). Tables: `research/ippt-scoring.md`
 
 Pull-ups and upper body are **not** goals. They never take priority over leg work.
 

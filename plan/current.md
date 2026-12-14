@@ -50,10 +50,11 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 - 14 Dec: Upper moved to Wed morning (game day, 2 sets); pull-ups moved to Thu with the recovery run; Saturday is a ≤30 min easy run near home.
 - 14 Dec: second leg session added on Fri 18 (light, afternoon, after the long run). Advice was legs on Tue only. (Earlier the same morning he planned to drop the long run; he reversed that and took the advice: 50 min Fri AM, Sat rest or pull-ups.)
 - 14 Dec: optional Sat 19 pull-ups, a third pull-up day; replaces nothing.
+- 14 Dec: IPPT goal 96 points by end March 2027, planned to the ippt.yctay.com table (advice was the stricter table; after the age-33 correction the gap is one push-up, so the plan aims for 48).
 
 ## Open items
 
-- IPPT test date: needed to phase the 2.4 km plan (research/ippt-2.4km-reference.md). Decided 14 Dec: no change to w/c 21 Dec; count back 12 weeks once the date is known.
+- IPPT: approved plan in plan/ippt-2027-proposal.md starts w/c 28 Dec (first Saturday statics test Sat 2 Jan; 2.4 km time trial Thu 21 Jan). Fold into the weekly plan from w/c 28 Dec.
 
 
 - Sun 13 game: RPE, HR file, fade point, any hip or groin soreness.

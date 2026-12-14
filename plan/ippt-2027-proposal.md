@@ -1,6 +1,6 @@
-# IPPT plan: proposal v3 (awaiting Matt's approval)
+# IPPT plan to end March 2027 (approved by Matt 14 Dec, yctay targets)
 
-Revised 14 Dec 2026. His target: 96 points by end March 2027 (assumed test week w/c 22 Mar). Planning targets (stricter table): push-ups 49, sit-ups 48, 2.4 km 9:20. Baseline 11 Apr 2026: 43 / 45 / 10:21. Tables: research/ippt-scoring.md.
+Revised 14 Dec 2026. Target: 96 points by end March 2027 (assumed test week w/c 22 Mar). Targets: push-ups 48 (47 on yctay; 48 covers both tables), sit-ups 47, 2.4 km 9:30. Baseline 11 Apr 2026 at age 33: 43 / 45 / 10:21. Tables: research/ippt-scoring.md.
 
 Football goals 1–3 stay first. No extra hard run. Deloads 21 Dec, 18 Jan, 15 Feb, 15 Mar (existing rule).
 
@@ -13,7 +13,7 @@ Football goals 1–3 stay first. No extra hard run. Deloads 21 Dec, 18 Jan, 15 F
 | 18 Jan | Deload | Thu 21 Jan: 2.4 km time trial, flat, measured. Sets rep paces and checks the target |
 | 25 Jan – 8 Feb | Speed | Alternate 6–8 × 400 m at time-trial pace minus 3 s, 2 min jog · 3 × 1 km comfortably hard, 3 min jog. 4 × 4 min every 3rd week |
 | 15 Feb | Deload | 6 × 400 m only |
-| 22 Feb – 8 Mar | Race pace | Alternate 2 × 1.2 km at goal pace (9:20 = 93 s/400 m), 3 min jog · 8 × 200 m fast, full recovery |
+| 22 Feb – 8 Mar | Race pace | Alternate 2 × 1.2 km at goal pace (9:30 = 95 s/400 m), 3 min jog · 8 × 200 m fast, full recovery |
 | 15 Mar | Taper | 4 × 400 m at goal pace |
 | 22 Mar | Test week | No game within 48 h before |
 
