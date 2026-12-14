@@ -22,3 +22,11 @@ Format: 60 s push-ups, 60 s sit-ups, 2.4 km run. Gold ≥85 (≥90 Commandos, Di
 - Realistic target 91: push-ups 49 (23) + sit-ups 48 (23) + 2.4 km 10:00 (45).
 - Stretch 94: push-ups 49, sit-ups 52, 2.4 km 9:40.
 - Rounding of times between rows (e.g. 10:21) is not confirmed: 10:21 scored as the 10:20 row in April. Aim to be clearly under a row.
+
+## Second table: ippt.yctay.com (his screenshot, 14 Dec)
+
+Age 34 (group 6): push-ups 47 = 23 (next point at 51), sit-ups 47 = 23 (next at 51), 2.4 km 9:30 = 50. Total 96.
+
+The npm table gives the same inputs 22 + 22 + 49 = 93. The two disagree by about one row. Not resolved: no official table found online (MINDEF links to OneNS). The npm table reproduces his official April result; yctay not yet checked against it (enter 43 / 45 / 10:21: if it shows 86, yctay is right).
+
+**Planning rule:** use the stricter targets so 96 holds under either table: push-ups 49, sit-ups 48, 2.4 km 9:20.

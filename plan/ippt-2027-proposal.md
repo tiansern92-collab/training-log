@@ -1,26 +1,30 @@
-# IPPT plan: proposal v2 (awaiting Matt's approval)
+# IPPT plan: proposal v3 (awaiting Matt's approval)
 
-Revised 14 Dec 2026. Goal: beat 86 points by end March 2027 (assumed test week w/c 22 Mar). Target 91: push-ups 49, sit-ups 48, 2.4 km 10:00. Tables: research/ippt-scoring.md.
+Revised 14 Dec 2026. His target: 96 points by end March 2027 (assumed test week w/c 22 Mar). Planning targets (stricter table): push-ups 49, sit-ups 48, 2.4 km 9:20. Baseline 11 Apr 2026: 43 / 45 / 10:21. Tables: research/ippt-scoring.md.
 
-Football goals 1–3 stay first. No extra hard run. Deloads fall on 21 Dec, 18 Jan, 15 Feb, 15 Mar (existing rule).
+Football goals 1–3 stay first. No extra hard run. Deloads 21 Dec, 18 Jan, 15 Feb, 15 Mar (existing rule).
 
 ## Run (Thursday slot only)
 
 | Weeks | Phase | Thursday |
 |---|---|---|
-| 21 Dec | Deload | 4 × (4 min hard, 3 min jog), HR 174–183 |
+| 21 Dec | Deload | (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps |
 | 28 Dec – 11 Jan | Base | (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps |
-| 18 Jan | Deload | Thu 21 Jan: 2.4 km time trial, flat, measured. Sets rep paces |
-| 25 Jan – 8 Feb | Speed | Alternate 6 × 400 m at 100 s (10:00 pace), 2 min jog · 3 × 1 km comfortably hard, 3 min jog. 4 × 4 min every 3rd week |
+| 18 Jan | Deload | Thu 21 Jan: 2.4 km time trial, flat, measured. Sets rep paces and checks the target |
+| 25 Jan – 8 Feb | Speed | Alternate 6–8 × 400 m at time-trial pace minus 3 s, 2 min jog · 3 × 1 km comfortably hard, 3 min jog. 4 × 4 min every 3rd week |
 | 15 Feb | Deload | 6 × 400 m only |
-| 22 Feb – 8 Mar | Race pace | Alternate 2 × 1.2 km at 10:00 pace, 3 min jog · 8 × 200 m fast, full recovery |
-| 15 Mar | Taper | 4 × 400 m at 100 s |
+| 22 Feb – 8 Mar | Race pace | Alternate 2 × 1.2 km at goal pace (9:20 = 93 s/400 m), 3 min jog · 8 × 200 m fast, full recovery |
+| 15 Mar | Taper | 4 × 400 m at goal pace |
 | 22 Mar | Test week | No game within 48 h before |
 
 Two-game week → Thursday drops (existing rule). Paced reps: no HR cap during the rep; warm-up and knock checks apply.
 
 ## Push-ups and sit-ups
 
-- Saturday fitness corner (≤30 min, near home): **60 s push-up test + 60 s sit-up test every 2nd Saturday**, from Sat 2 Jan. Replaces the optional third pull-up day on those Saturdays. Record reps.
+- **60 s push-up test + 60 s sit-up test every 2nd Saturday** at the fitness corner, from Sat 2 Jan. Replaces the optional pull-ups on those Saturdays. Record reps.
 - Push-ups stay in Upper (feet elevated, +2 reps/set by the load rules).
-- `[Guessing]`: no study cited for test-practice; specificity argument only. Add evidence to research/evidence.md before starting.
+- `[Guessing]`: no study cited for test practice; specificity only.
+
+## Review points
+
+- 21 Jan time trial: if slower than 10:00, reset the run goal to 10:00 and get the points from push-ups and sit-ups.
