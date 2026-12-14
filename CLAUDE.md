@@ -121,3 +121,9 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 Any new exercise must cite evidence from `research/evidence.md`, or be tagged `[Guessing]` with a reason.
 
 Older history (June–November 2026) lives in claude.ai chats titled "training plan (June-July26)", "Aug 26 training plan", "Sept 26 training plan" and "Nov 26 training plan". The claude.ai artifacts "Training log 30 Nov", "Training log 7 Dec" and "Training log 14 Dec" hold the most recent weekly pages.
+
+---
+
+## Month to month
+
+This repo is the only memory that carries over. Do not start a new claude.ai chat each month. Start a new thread in the "Soccer Training Log" project instead: every thread reads this file, `data/` and `plan/current.md` fresh. Every report must end in a commit merged to `main`, or the next thread will not see it.
