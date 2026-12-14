@@ -53,7 +53,6 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 ## Open items
 
-- Mon 14 pull-ups: session fatigue score (1–10) still missing.
 
 - Sun 13 game: RPE, HR file, fade point, any hip or groin soreness.
 - Effort score for Fri 11 Dec intervals.
