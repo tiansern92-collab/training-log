@@ -13,7 +13,7 @@ Target 12 km (cut on purpose for two games). Planned running ~9 km (Thu ≤2.5 +
 | Wed 16 | On leave. AM: Upper at SAFRA, 2 sets each (~25 min); rest of the day easy. Night: 11-a-side, planned 60 min, record from warm-up, note on/off times. No run |
 | Thu 17 | Day after game: easy run ≤20 min, cap 138, past the fitness corner → pull-ups 3 × 4, 2 min rest (one step up after Mon score 4). If a rep slows badly, end the set there; a failed rep scores 10 → hanging knee raise 3 × 10. Intervals dropped (Sun 13 game 80 min) |
 | Fri 18 | WFH. AM: long run 50 min, HR below 134 (~8:00/km), flat, no surges. PM (≥4 h later): light legs at SAFRA, 2 sets (~30 min). No swim. Hops hurt or legs heavy on waking → run 40 min, skip the gym |
-| Sat 19 | Day before the game: rest, or pull-ups only 3 × 3 at the fitness corner, 2 min rest (third pull-up day; replaces nothing). No run |
+| Sat 19 | Day before the game: rest, or pull-ups only at the fitness corner, 2 min rest: 3 × 4 if Thu scored ≤7 with no failed rep, else 3 × 3 (third pull-up day; replaces nothing). No run |
 | Sun 20 | Game, planned 60 min + shot-distance baseline in the warm-up |
 
 **Tue 15, legs + power (in order):**

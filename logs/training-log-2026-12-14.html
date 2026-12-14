@@ -3,71 +3,180 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Training log 14 Dec 2026</title>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<title>Training log 14 Dec</title>
+<meta name="claude:search" content="A one-week training plan and log for a recreational footballer, shown as a single mobile column of warm pastel cards. It lists each day's session with loads in kg, run durations and heart-rate caps, plus results, weekly mileage, limits and open items. Similar to a coach's weekly training card or workout schedule.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#FAF4EC;color:#3D3631;font-family:Barlow,system-ui,sans-serif;font-size:15px;line-height:1.45}
-main{max-width:480px;margin:0 auto;padding:16px}
-h1{font-size:22px;margin:4px 0 2px}
-.sub{color:#B9813F;font-weight:600;margin-bottom:12px}
-.card{background:#FFFCF7;border:1px solid #EADDCD;border-radius:10px;padding:12px 14px;margin:10px 0}
-h2{font-size:16px;margin:0 0 8px;color:#4E8C7A}
-.day{border-top:1px solid #EADDCD;padding:6px 0}
-.day:first-of-type{border-top:0}
-.d{font-weight:700}
-.done{color:#5E9A5C;font-weight:600}
-.warn{color:#C86A5C;font-weight:600}
-ul{margin:4px 0;padding-left:18px}
-.bar{height:8px;background:#EADDCD;border-radius:4px;overflow:hidden}
-.bar span{display:block;height:100%;background:#4E8C7A}
+:root{color-scheme:light;--bg:#FAF4EC;--card:#FFFCF7;--line:#EADDCD;--ink:#3D3631;--mute:#7a6f66;--sage:#4E8C7A;--terra:#C86A5C;--green:#5E9A5C;--sand:#B9813F}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:480px;margin:0 auto;padding:18px 14px 40px}
+h1{font:700 30px/1.05 'Barlow Condensed',Barlow,sans-serif;margin:0 0 4px}
+h2{font:700 20px/1.1 'Barlow Condensed',Barlow,sans-serif;margin:0 0 10px}
+.sub{color:var(--mute);font-size:14px;margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:0 0 12px}
+.today{border-color:var(--sage);border-width:2px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.t-done{background:#e4efe2;color:var(--green)}.t-now{background:#dceae5;color:var(--sage)}
+.t-pend{background:#f3e9da;color:var(--sand)}.t-miss{background:#f6e1dd;color:var(--terra)}.t-new{background:#f6e1dd;color:var(--terra)}
+.day{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.day:first-of-type{border-top:0;padding-top:0}
+.d{font:700 15px/1.1 'Barlow Condensed',sans-serif}.d span{display:block;font-size:22px}
+.s b{font-weight:600}.s p{margin:2px 0 0;font-size:14px;color:var(--mute)}
+ul{margin:0;padding-left:18px}li{margin:3px 0}
+.kg{white-space:nowrap;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:6px 4px;border-top:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);border-top:0}
+td.n,th.n{text-align:right;white-space:nowrap}
+.meter{height:10px;background:var(--line);border-radius:6px;overflow:hidden;margin:8px 0 4px}
+.meter i{display:block;height:100%;background:var(--sage)}
+.note{font-size:13px;color:var(--mute);margin:6px 0 0}
+.lbl{font-weight:600;color:var(--sage);margin:10px 0 4px}
+.lbl:first-of-type{margin-top:0}
 </style>
 </head>
-<body><main>
-<h1>Week of 14 Dec 2026</h1>
-<div class="sub">Two-game week (Wed night + Sun 20). Target 12 km.</div>
+<body>
+<div class="wrap">
+<h1>Week of 14 Dec</h1>
+<p class="sub">December week 3 · two-game week (Wed night + Sun) · planned running ~9 km · deload follows w/c 21 Dec · updated Mon 14 Dec, 18:35 SGT</p>
 
-<div class="card"><h2>The week</h2>
-<div class="day"><span class="d">Mon 14</span> <span class="done">Done</span> · Pull-ups 3 × 3, bodyweight, 2 min rest</div>
-<div class="day"><span class="d">Tue 15</span> · Legs + power at SAFRA, AM, 2 sets</div>
-<div class="day"><span class="d">Wed 16</span> · AM Upper at SAFRA, 2 sets · Night 11-a-side, 60 min</div>
-<div class="day"><span class="d">Thu 17</span> · Easy ≤20 min, cap 138 · pull-ups 3 × 4 · hanging knee raise 3 × 10</div>
-<div class="day"><span class="d">Fri 18</span> · AM long run 50 min, HR &lt;134 · PM light legs, 2 sets</div>
-<div class="day"><span class="d">Sat 19</span> · Rest, or pull-ups 3 × 3 only</div>
-<div class="day"><span class="d">Sun 20</span> · Game, 60 min + shot-distance baseline</div>
-</div>
-
-<div class="card"><h2>Session details (next up)</h2>
-<b>Tue legs + power:</b>
+<div class="card today">
+<h2>Today · Mon 14 Dec <span class="tag t-done">Done</span></h2>
+<p class="lbl">Pull-ups 3 × 3, 2 min rest timed · score 4 · fatigue 4</p>
 <ul>
-<li>Trap bar deadlift 2 × 5 at bar + 25 kg/side → broad jump × 3</li>
-<li>Hip thrust machine 2 × 8 at 2 × 35 kg</li>
-<li>Cable knee drive 3 × 10 each at 5 kg</li>
-<li>Seated calf 2 × 10 at 40 kg</li>
-<li>Copenhagen long lever 2 × 40 s each</li>
+<li>All 9 reps clean; you felt one more set of 3 was in reserve. First ≤5 since the 3 × 4 failure on Wed 9 Dec</li>
+<li>Thu steps up to 3 × 4 (one step after a ≤5 score is allowed). A rep slows badly → end that set</li>
+<li><b>Next: Tue 15, legs + power at SAFRA, morning,</b> 2 sets (~35 min, details below)</li>
 </ul>
-<b>Wed Upper:</b> OHP 2 × 8 at 2 × 15 kg · row 2 × 10 at 30 kg · farmer 2 × 60 s at 2 × 25 kg · push-ups FE 2 × 22 · renegade row 2 × 8 at 2 × 17.5 kg
+<p class="note"><b>Still missing:</b> Sunday's game RPE, HR file, fade point, any hip or groin soreness.</p>
 </div>
 
-<div class="card"><h2>Results</h2>
-<div class="day"><span class="d">Mon 14 · Pull-ups</span><br>3 × 3 bodyweight, 2 min rest. Score <b>4</b>, all 9 reps clean. Fatigue score 4.<br>Load rule: one score ≤5 → Thu 3 × 4.</div>
+<div class="card">
+<h2>What changed <span class="tag t-new">Replanned 14 Dec</span></h2>
+<ul>
+<li><b>Wed night 11-a-side added</b> → two games this week. Only one other hard session fits: Tuesday's leg session</li>
+<li><b>Thu intervals dropped:</b> Sun 13 game ran 80 min (rule: over 60 drops them)</li>
+<li><b>Repeat sprints dropped this week:</b> two games give the sprint work</li>
+<li><b>Tue leg session at 2 sets, no lunges:</b> 36 h before Wednesday's game</li>
+<li><b>Nordic waits</b> until a day ≥3 days before a game (earliest Tue 22 Dec)</li>
+<li><b>Hip flexor work added twice a week:</b> cable knee drive (replaces the landmine jammer) and hanging knee raise</li>
+<li><b>Saturdays: ≤30 min, near home, early.</b> Mornings are for your daughter. This week: rest or pull-ups only (day before the game)</li>
+<li><b>Fri 18 (WFH): long run 50 min in the morning, HR below 134 → light legs in the afternoon.</b> First run over 40 min since 16 Nov. Both sessions on Friday keep Saturday the lightest day</li>
+<li><b>Pull-ups move to Thu</b> with the recovery run and hip flexor work</li>
+<li><b>Upper moves to Wed morning,</b> 2 sets, before the night game</li>
+</ul>
 </div>
 
-<div class="card"><h2>Limits</h2>
-<ul>
-<li>Runs ≤40 min, long run ≤55, easy cap 138, strap on</li>
-<li>Day after a game: rest or ≤20 min</li>
-<li>Games planned at 60 min; record from warm-up</li>
-<li>No Nordic before Tue 22 Dec</li>
-</ul></div>
+<div class="card">
+<h2>The week</h2>
+<div class="day"><div class="d">Mon<span>14</span></div><div class="s"><b>Rest → pull-ups</b> <span class="tag t-done">Done</span><p>Pull-ups 3 × 3, 2 min rest timed. Score 4, fatigue 4. No run</p></div></div>
+<div class="day"><div class="d">Tue<span>15</span></div><div class="s"><b>Legs + power, SAFRA, morning</b> <span class="tag t-pend">Planned</span><p>2 sets, ~35 min. The week's only hard session besides the games (details below)</p></div></div>
+<div class="day"><div class="d">Wed<span>16</span></div><div class="s"><b>Upper AM (SAFRA) → 11-a-side, night</b> <span class="tag t-new">New</span><p>On leave. Upper 2 sets each (~25 min), morning. Rest of the day easy. Game planned at 60 min; record from warm-up; note on/off times. No run</p></div></div>
+<div class="day"><div class="d">Thu<span>17</span></div><div class="s"><b>Recovery run → pull-ups → hip flexor</b> <span class="tag t-pend">Planned</span><p>Easy run ≤20 min, cap 138, route past the fitness corner → pull-ups 3 × 4, 2 min rest (a rep slows badly → end the set) → hanging knee raise 3 × 10. Intervals dropped</p></div></div>
+<div class="day"><div class="d">Fri<span>18</span></div><div class="s"><b>Long run AM → light legs PM (WFH)</b> <span class="tag t-pend">Planned</span><p>Morning: 50 min easy, HR below 134 (~8:00/km), flat route, no surges. Afternoon, ≥4 h later: light legs at SAFRA, 2 sets (~30 min, details below). No swim. Hops hurt or legs heavy on waking → run 40 min, skip the gym</p></div></div>
+<div class="day"><div class="d">Sat<span>19</span></div><div class="s"><b>Rest, or pull-ups only</b> <span class="tag t-pend">Your choice</span><p>Day before the game: no run. Optional pull-ups at the fitness corner, 2 min rest: Thu scored ≤7 with no failed rep → repeat 3 × 4; a failed rep or 8+ → 3 × 3. Third pull-up day this week; replaces nothing</p></div></div>
+<div class="day"><div class="d">Sun<span>20</span></div><div class="s"><b>Game + shot baseline</b> <span class="tag t-pend">Planned</span><p>Planned at 60 min; note on/off times. Shot-distance baseline in the warm-up</p></div></div>
+</div>
 
-<div class="card"><h2>Mileage</h2>
-0.0 of 12 km<div class="bar"><span style="width:0%"></span></div>
-<div style="margin-top:6px">Shoe NB 565v7: 143.1 of 800 km (18%)</div></div>
-
-<div class="card"><h2>Open items</h2>
+<div class="card">
+<h2>Session details</h2>
+<p class="lbl">Tue 15 · Legs + power, SAFRA, morning (~35 min, in order)</p>
 <ul>
-<li>Sun 13 game: RPE, HR file, fade point, hip/groin soreness</li>
+<li><b>Pair × 2 rounds:</b> trap bar deadlift 5 reps · <span class="kg">bar + 25 kg per side</span> → ~60 s → broad jump × 3 (record best) → rest 3 min</li>
+<li>Hip thrust machine 2 × 8 · <span class="kg">2 × 35 kg</span></li>
+<li><b>Cable standing hip flexion (knee drive)</b> 3 × 10 each leg · <span class="kg">5 kg</span>, ankle strap, drive the knee up fast, lower slowly. No cable → resistance band. Replaces landmine jammer <span class="tag t-new">New</span></li>
+<li>Seated calf machine 2 × 10 · <span class="kg">40 kg</span>, full stretch, 1 s hold at top</li>
+<li>Copenhagen long lever 2 × 40 s each side</li>
+</ul>
+<p class="note">Not this week: landmine lunge (soreness before Wednesday's game), Nordic (no day far enough from a game), trap bar jumps (the broad jumps cover power). Score the hardest set; a failed rep = 10.</p>
+<p class="lbl">Wed 16 · Upper, 2 sets each, SAFRA, morning (~25 min)</p>
+<ul>
+<li>DB overhead press 2 × 8 · <span class="kg">2 × 15 kg</span></li>
+<li>Single-arm DB row 2 × 10 · <span class="kg">30 kg</span></li>
+<li>DB farmer hold 2 × 60 s · <span class="kg">2 × 25 kg</span></li>
+<li>Push-ups, feet elevated 2 × 22</li>
+<li>Renegade row 2 × 8 · <span class="kg">2 × 17.5 kg</span> (option <span class="kg">2 × 20 kg</span>)</li>
+</ul>
+<p class="note">2 sets keeps fatigue low on game day. Stop 1–2 reps short of failure. Score the hardest set.</p>
+<p class="lbl">Thu 17 · Hip flexor (fitness corner)</p>
+<ul>
+<li><b>Hanging knee raise</b> 3 × 10, knees to hip height or higher, no swinging, 60 s rest <span class="tag t-new">New</span></li>
+</ul>
+<p class="lbl">Fri 18 · Long run, morning</p>
+<ul><li>50 min easy, HR below 134, flat route, no surges. Strap on. Note when HR starts to climb</li></ul>
+<p class="lbl">Fri 18 · Light legs, SAFRA, afternoon ≥4 h after the run (~30 min, in order)</p>
+<ul>
+<li>Hip thrust machine 2 × 8 · <span class="kg">2 × 35 kg</span> (Tuesday's load; no step up on Friday)</li>
+<li>Cable knee drive 2 × 8 each leg · <span class="kg">5 kg</span>, ankle strap, knee up fast, 3 s down. No cable → skip</li>
+<li>Seated calf machine 2 × 10 · <span class="kg">40 kg</span></li>
+<li>Copenhagen long lever 2 × 30 s each side</li>
+</ul>
+<p class="note">Left out: trap bar, jumps, lunges, single-leg RDL, Nordic. They cause the most soreness, and Sunday's game is ~48 h away. Stop 2 reps short of failure. Legs heavy after the run → skip the gym.</p>
+<p class="note"><b>Why hip flexors:</b> an 8-week hip-flexor programme (elastic tubing, 3×/week, 4 × 15 each leg) raised hip flexion strength 12.2% and cut 40-yard and shuttle times by 3.8% and 9.0% in active, untrained people (Deane 2005). For shooting the evidence is weak: iliopsoas size related to side-foot kick speed, not the instep power shot.</p>
+<p class="lbl">Pull-ups · Mon, Thu, Sat optional (fitness corner)</p>
+<ul><li>2 min rest timed. Mon 3 × 3 → Thu 3 × 4. Progress by score (hardest set): ≤5 → up a step · 6–7 hold · 8+ or a failed rep → down a step</li><li>History: 7 Dec 3 × 3 (5) → 9 Dec 3 × 4, last rep failed (10) → 14 Dec 3 × 3 (4)</li></ul>
+<p class="lbl">Shot-distance baseline · Sun 20 warm-up</p>
+<ul><li>After your full warm-up: 10 strikes from one fixed spot you can find again. Record the furthest, using pitch markings. Repeat monthly from the same spot</li></ul>
+</div>
+
+<div class="card">
+<h2>Results</h2>
+<table>
+<tr><th>Day</th><th>Done</th><th class="n">Scores</th></tr>
+<tr><td>Sun 13 (last wk)</td><td>Game 80 min, CB (plan 60). Day after an RPE 8 circuit</td><td class="n">RPE, HR, fade: missing</td></tr>
+<tr><td>Mon 14</td><td>Pull-ups 3 × 3, 2 min rest timed, all reps clean</td><td class="n">4 · fatigue 4</td></tr>
+<tr><td>Tue 15</td><td>—</td><td class="n">—</td></tr>
+<tr><td>Wed 16</td><td>—</td><td class="n">—</td></tr>
+<tr><td>Thu 17</td><td>—</td><td class="n">—</td></tr>
+<tr><td>Fri 18</td><td>—</td><td class="n">—</td></tr>
+<tr><td>Sat 19</td><td>—</td><td class="n">—</td></tr>
+<tr><td>Sun 20</td><td>—</td><td class="n">—</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>Mileage</h2>
+<table>
+<tr><th>This week</th><th class="n">km</th></tr>
+<tr><td>Done</td><td class="n">0.0</td></tr>
+<tr><td>Planned (Thu ≤2.5 · Fri ~6.2)</td><td class="n">~9</td></tr>
+<tr><td>Target (cut for two games)</td><td class="n">12</td></tr>
+<tr><td>Games</td><td class="n">2</td></tr>
+</table>
+<div class="meter"><i style="width:0%"></i></div>
+<p class="note">Last two weeks: 9.51 and 9.36 km against 18. Deload w/c 21 Dec: 12.6 km, all loads held. 18 km resumes w/c 28 Dec.</p>
+<p class="note">Shoe NB 565v7: 143.1 km / 800 (18%).</p>
+</div>
+
+<div class="card">
+<h2>Limits</h2>
+<ul>
+<li>Runs ≤40 min; long run ≤55. Easy cap 138. Strap on every run</li>
+<li>Pain during a run → stop, walk home</li>
+<li>Under 5 h sleep → no run</li>
+<li>Day after a game → rest or ≤20 min</li>
+<li>Games planned at 60 min. Over 60 → next week's intervals drop</li>
+<li>PM2.5 ≤55 outside · 56–100 treadmill · &gt;100 no run</li>
+<li>Gym wins a one-slot day. Anything added names what it replaces</li>
+<li>Time short → leg session first, pull-ups second</li>
+<li>Nordic never within 3 days before a game</li>
+<li>Saturday: ≤30 min, light, early, near home</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Open items</h2>
+<ul>
+<li>Sun 13 game: RPE, HR file, fade point, any hip or groin soreness after Saturday's circuit</li>
 <li>Fri 11 intervals: effort score</li>
-<li>SAFRA cable station with ankle strap?</li>
-</ul></div>
-</main></body></html>
+<li>SAFRA equipment check: cable station with ankle strap, multi-hip machine, knee-raise chair, ankle weights</li>
+<li>Why broad jumps were replaced by pogo hops on 13 Nov</li>
+<li>Pull-up retest (max 5, 12 Oct)</li>
+</ul>
+</div>
+</div>
+</body>
+</html>
