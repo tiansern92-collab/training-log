@@ -8,10 +8,10 @@ Target 12 km (cut on purpose for two games). Planned running ~9 km (Thu ≤2.5 +
 
 | Day | Session |
 |---|---|
-| Mon 14 | **Done:** pull-ups 3 × 3, 2 min rest, RPE 4 (score 4, provisional until confirmed as hardest set, no failed rep) |
+| Mon 14 | **Done:** pull-ups 3 × 3, 2 min rest, score 4, all 9 reps clean (confirmed). He felt one more set of 3 was in reserve |
 | Tue 15 | Legs + power at SAFRA, morning, 2 sets (~35 min). Only hard session besides the games |
 | Wed 16 | On leave. AM: Upper at SAFRA, 2 sets each (~25 min); rest of the day easy. Night: 11-a-side, planned 60 min, record from warm-up, note on/off times. No run |
-| Thu 17 | Day after game: easy run ≤20 min, cap 138, past the fitness corner → pull-ups 3 × 4, 2 min rest (one step up after Mon score 4; drop to 3 × 3 if Mon had a failed rep) → hanging knee raise 3 × 10. Intervals dropped (Sun 13 game 80 min) |
+| Thu 17 | Day after game: easy run ≤20 min, cap 138, past the fitness corner → pull-ups 3 × 4, 2 min rest (one step up after Mon score 4). If a rep slows badly, end the set there; a failed rep scores 10 → hanging knee raise 3 × 10. Intervals dropped (Sun 13 game 80 min) |
 | Fri 18 | WFH. AM: long run 50 min, HR below 134 (~8:00/km), flat, no surges. PM (≥4 h later): light legs at SAFRA, 2 sets (~30 min). No swim. Hops hurt or legs heavy on waking → run 40 min, skip the gym |
 | Sat 19 | Day before the game: rest, or pull-ups only 3 × 3 at the fitness corner, 2 min rest (third pull-up day; replaces nothing). No run |
 | Sun 20 | Game, planned 60 min + shot-distance baseline in the warm-up |
@@ -53,7 +53,7 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 ## Open items
 
-- Mon 14 pull-ups: was RPE 4 the hardest set, all 9 reps clean? Session fatigue score?
+- Mon 14 pull-ups: session fatigue score (1–10) still missing.
 
 - Sun 13 game: RPE, HR file, fade point, any hip or groin soreness.
 - Effort score for Fri 11 Dec intervals.
