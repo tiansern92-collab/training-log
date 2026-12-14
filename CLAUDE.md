@@ -126,4 +126,7 @@ Older history (June–November 2026) lives in claude.ai chats titled "training p
 
 ## Month to month
 
-This repo is the only memory that carries over. Do not start a new claude.ai chat each month. Start a new thread in the "Soccer Training Log" project instead: every thread reads this file, `data/` and `plan/current.md` fresh. Every report must end in a commit merged to `main`, or the next thread will not see it.
+This repo is the only memory that carries over. Do not start a new claude.ai chat each month. Start a new thread in the "Soccer Training Log" project instead: every thread reads this file, `data/` and `plan/current.md` fresh. Every report must end in a commit on `main`, or the next thread will not see it.
+
+- **Commit and push straight to `main`** (Matt's standing permission, 14 Dec 2026). No side branches or pull requests for logging. If a push is rejected, pull and merge, then push again; never force-push.
+- One thread per week. Matt starts it by writing in the project chat, e.g. "Start this week's log". The first message in a new week's thread: read this file and `plan/current.md`, run the summary, then ask what he has done since the last logged session.
