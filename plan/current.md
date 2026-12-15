@@ -17,7 +17,7 @@ Target 12 km (cut on purpose for two games). Planned running ~9 km (Thu ≤2.5 +
 | Sun 20 | Game, planned 60 min + shot-distance baseline in the warm-up |
 
 **Tue 15, legs + power (in order):**
-1. Pair × 2 rounds: trap bar deadlift 5 reps at bar + 25 kg per side → ~60 s → broad jump × 3 (record best) → rest 3 min.
+1. Pair × 2 rounds: trap bar deadlift 5 reps at bar + 25 kg per side → ~60 s → broad jump × 3 (not measured, his decision) → rest 3 min.
 2. Hip thrust machine 2 × 8 at 2 × 35 kg.
 3. Cable standing hip flexion (knee drive) 3 × 10 each leg at 5 kg, ankle strap, knee up fast, lower slowly. No cable → resistance band. Replaces landmine jammer. Load is a starting estimate.
 4. Seated calf machine 2 × 10 at 40 kg.
@@ -50,12 +50,12 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 - 14 Dec: Upper moved to Wed morning (game day, 2 sets); pull-ups moved to Thu with the recovery run; Saturday is a ≤30 min easy run near home.
 - 14 Dec: second leg session added on Fri 18 (light, afternoon, after the long run). Advice was legs on Tue only. (Earlier the same morning he planned to drop the long run; he reversed that and took the advice: 50 min Fri AM, Sat rest or pull-ups.)
 - 14 Dec: optional Sat 19 pull-ups, a third pull-up day; replaces nothing.
+- 15 Dec: broad jump kept but not measured (advice was to mark the best jump). Rule still applies: every rep fast, stop the set if a rep slows.
 - 15 Dec: cable knee drive raised 5 → 9/14/18 kg in-session, sets back to back with no rest.
 - 14 Dec: IPPT goal 96 points by end March 2027, planned to the ippt.yctay.com table (advice was the stricter table; after the age-33 correction the gap is one push-up, so the plan aims for 48).
 
 ## Open items
 
-- Broad jump: Matt proposed dropping it for a weighted exercise (15 Dec); advice is keep it and mark the best jump. Awaiting his decision.
 - Cable knee drive: 18 kg scored 5 (one ≤5). Step = one stack plate (~5 kg): 23 kg after the deload if the next 18 kg session also scores ≤5, or on his call now.
 - Load steps due after the deload (w/c 21 Dec holds loads): trap bar → bar + 30 kg per side (two ≤5). Hip thrust machine one ≤5 (needs one more).
 
