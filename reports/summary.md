@@ -1,5 +1,5 @@
 # Training summary
-Generated Mon 14 Dec 2026, 16:56 SGT
+Generated Tue 15 Dec 2026, 14:38 SGT
 
 ## Weekly running km
 
@@ -36,12 +36,19 @@ NB 565v7: **143.1 km** of an assumed 800 km (18%). Sum of weekly totals from 14 
 **Barbell hip thrust**
 - 2026-12-02: 3 × 8 at 2 x 50 kg plates, score 4
 
+**Broad jump**
+- 2026-12-15: 2 × 3 at bodyweight, score no score — Best distance not reported
+
+**Cable standing hip flexion (knee drive)**
+- 2026-12-15: 3 × 10 each at 9 / 14 / 18 kg, score no score — Plan 5 kg; raised each set his decision; no rest between sets; reported RPE 1 overall but 3rd set (18 kg) challenging incl. balance; hardest-set score not given
+
 **Circuit (push-ups; squats; mountain climbers; leg raises; toe touches; flutter kicks; burpees no jump; broad jumps)**
 - 2026-12-12: 3 × 45 s on / 15 s off each at bodyweight, score 8 — Session RPE
 
 **Copenhagen long lever**
 - 2026-12-02: 2 × 40 s each at bodyweight, score 6 — 3rd set failed
 - 2026-12-10: 2 × 30 s each at bodyweight, score 4 — Plan 3 x 40 s
+- 2026-12-15: 2 × 40 s each at bodyweight, score 6 — Foot on chair at knee height (lower than before; harder); may be hip-flexor fatigue from 12 Dec circuit
 
 **DB farmer hold**
 - 2026-11-27: 2 sets at not recorded, score 5
@@ -55,6 +62,7 @@ NB 565v7: **143.1 km** of an assumed 800 km (18%). Sum of weekly totals from 14 
 
 **Hip thrust machine (BootyBuilder)**
 - 2026-12-10: 3 × 8 at 2 x 35 kg, score 6 — New baseline; not comparable with barbell
+- 2026-12-15: 2 × 8 at 2 x 35 kg, score 3
 
 **Landmine reverse lunge**
 - 2026-12-02: 0 sets at n/a, score no score — Skipped: no landmine at that gym
@@ -85,6 +93,7 @@ NB 565v7: **143.1 km** of an assumed 800 km (18%). Sum of weekly totals from 14 
 
 **Seated calf machine**
 - 2026-12-10: 2 × 12 at 35 kg, score 5 — New baseline
+- 2026-12-15: 2 × 10 at 40 kg, score 4 — Felt he could go heavier
 
 **Single-arm DB row**
 - 2026-11-27: 3 × 10 at not recorded, score 4
@@ -109,6 +118,7 @@ NB 565v7: **143.1 km** of an assumed 800 km (18%). Sum of weekly totals from 14 
 
 **Trap bar deadlift**
 - 2026-12-10: 2 × 5 at bar + 20 kg per side, score 5 — New baseline
+- 2026-12-15: 2 × 5 at bar + 25 kg per side, score 3 — Paired with broad jump x 3
 
 **Wall-drive hold**
 - 2026-12-01: 3 × 5 s each leg at bodyweight, score 1 — Exercise retired 10 Dec

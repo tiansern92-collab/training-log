@@ -1,6 +1,6 @@
 # Current plan
 
-Updated Mon 14 Dec 2026, 16:55 SGT. Update this file every time a session is logged.
+Updated Tue 15 Dec 2026, 14:45 SGT. Update this file every time a session is logged.
 
 ## Week of 14 Dec: two-game week (Wed night + Sun 20)
 
@@ -9,7 +9,7 @@ Target 12 km (cut on purpose for two games). Planned running ~9 km (Thu ≤2.5 +
 | Day | Session |
 |---|---|
 | Mon 14 | **Done:** pull-ups 3 × 3, 2 min rest, score 4, all 9 reps clean (confirmed). He felt one more set of 3 was in reserve |
-| Tue 15 | Legs + power at SAFRA, morning, 2 sets (~35 min). Only hard session besides the games |
+| Tue 15 | **Done:** legs + power. Trap bar 3, hip thrust 3, calf 4, Copenhagen 6, cable knee drive 9→14→18 kg (no hardest-set score). Fatigue 3. Broad jump best not reported |
 | Wed 16 | On leave. AM: Upper at SAFRA, 2 sets each (~25 min); rest of the day easy. Night: 11-a-side, planned 60 min, record from warm-up, note on/off times. No run |
 | Thu 17 | Day after game: easy run ≤20 min, cap 138, past the fitness corner → pull-ups 3 × 4, 2 min rest (one step up after Mon score 4). If a rep slows badly, end the set there; a failed rep scores 10 → hanging knee raise 3 × 10. Intervals dropped (Sun 13 game 80 min) |
 | Fri 18 | WFH. AM: long run 50 min, HR below 134 (~8:00/km), flat, no surges. PM (≥4 h later): light legs at SAFRA, 2 sets (~30 min). No swim. Hops hurt or legs heavy on waking → run 40 min, skip the gym |
@@ -25,7 +25,7 @@ Target 12 km (cut on purpose for two games). Planned running ~9 km (Thu ≤2.5 +
 
 Not this week: repeat sprints (two games give the sprint work), landmine lunge (soreness before Wed game), Nordic (no day ≥3 days before a game; earliest Tue 22 Dec), trap bar jumps.
 
-**Fri 18, light legs (afternoon, ≥4 h after the run, in order):** hip thrust machine 2 × 8 at 2 × 35 kg (Tuesday's load, no step up) · cable knee drive 2 × 8 each at 5 kg, knee up fast, 3 s down (no cable → skip) · seated calf 2 × 10 at 40 kg · Copenhagen long lever 2 × 30 s each side. Left out: trap bar, jumps, lunges, single-leg RDL, Nordic (most soreness; game ~48 h later). Stop 2 reps short of failure. Legs heavy after the run → skip the gym.
+**Fri 18, light legs (afternoon, ≥4 h after the run, in order):** hip thrust machine 2 × 8 at 2 × 35 kg (Tuesday's load, no step up) · cable knee drive 2 × 8 each at 14 kg, 60 s rest between sets, hold the frame for balance, knee up fast, 3 s down (no cable → skip) · seated calf 2 × 10 at 45 kg (two scores ≤5 in a row: up one step) · Copenhagen long lever 2 × 30 s each side. Left out: trap bar, jumps, lunges, single-leg RDL, Nordic (most soreness; game ~48 h later). Stop 2 reps short of failure. Legs heavy after the run → skip the gym.
 
 **Thu 17, hip flexor:** hanging knee raise 3 × 10, knees to hip height or higher, no swinging, 60 s rest.
 
@@ -50,9 +50,13 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 - 14 Dec: Upper moved to Wed morning (game day, 2 sets); pull-ups moved to Thu with the recovery run; Saturday is a ≤30 min easy run near home.
 - 14 Dec: second leg session added on Fri 18 (light, afternoon, after the long run). Advice was legs on Tue only. (Earlier the same morning he planned to drop the long run; he reversed that and took the advice: 50 min Fri AM, Sat rest or pull-ups.)
 - 14 Dec: optional Sat 19 pull-ups, a third pull-up day; replaces nothing.
+- 15 Dec: cable knee drive raised 5 → 9/14/18 kg in-session, sets back to back with no rest.
 - 14 Dec: IPPT goal 96 points by end March 2027, planned to the ippt.yctay.com table (advice was the stricter table; after the age-33 correction the gap is one push-up, so the plan aims for 48).
 
 ## Open items
+
+- Tue 15: broad jump best distance; hardest-set score for cable knee drive at 18 kg (sets the next load).
+- Load steps due after the deload (w/c 21 Dec holds loads): trap bar → bar + 30 kg per side (two ≤5). Hip thrust machine one ≤5 (needs one more).
 
 - IPPT: approved plan in plan/ippt-2027-proposal.md starts w/c 28 Dec (first Saturday statics test Sat 2 Jan; 2.4 km time trial Thu 21 Jan). Fold into the weekly plan from w/c 28 Dec.
 
