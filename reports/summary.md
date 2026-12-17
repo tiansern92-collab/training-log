@@ -1,5 +1,5 @@
 # Training summary
-Generated Thu 17 Dec 2026, 11:08 SGT
+Generated Thu 17 Dec 2026, 11:09 SGT
 
 ## Weekly running km
 
@@ -22,14 +22,15 @@ Generated Thu 17 Dec 2026, 11:08 SGT
 | 23 Nov 2026 | 8.30 |  | includes estimates |
 | 30 Nov 2026 | 9.51 | 18 | includes estimates |
 | 07 Dec 2026 | 9.36 | 18 | includes estimates; Repeated: 30 Nov week fell short |
+| 14 Dec 2026 | 2.30 | 12 | includes estimates; Planned two-game week (Wed night + Sun): running cut on purpose; not a short week; this week, in progress |
 
 ## Shoe
 
-NB 565v7: **143.1 km** of an assumed 800 km (18%). Sum of weekly totals from 14 Sep 2026.
+NB 565v7: **145.4 km** of an assumed 800 km (18%). Sum of weekly totals from 14 Sep 2026.
 
 ## This week
 
-0.0 of 12 km (0%).
+2.3 of 12 km (19%).
 
 ## Load history by exercise
 
@@ -62,6 +63,9 @@ NB 565v7: **143.1 km** of an assumed 800 km (18%). Sum of weekly totals from 14 
 - 2026-12-11: 3 × 8 at 2 x 14 kg, score 5 — No 15 kg at that gym
 - 2026-12-16: 2 × 8 at 2 x 15 kg, score 5
 
+**Hanging knee raise**
+- 2026-12-17: 3 × 10 at bodyweight, score 3 — Felt easy; asks to move to leg raise
+
 **Hip thrust machine (BootyBuilder)**
 - 2026-12-10: 3 × 8 at 2 x 35 kg, score 6 — New baseline; not comparable with barbell
 - 2026-12-15: 2 × 8 at 2 x 35 kg, score 3
@@ -82,6 +86,7 @@ NB 565v7: **143.1 km** of an assumed 800 km (18%). Sum of weekly totals from 14 
 - 2026-12-07: 3 × 3 at bodyweight, score 5 — ~90 s rest estimated
 - 2026-12-09: 3 × 4/4/3 at bodyweight, score 10 — Last rep failed
 - 2026-12-14: 3 × 3 at bodyweight, score 4 — 2 min rest; hardest set RPE 4; no failed rep (confirmed)
+- 2026-12-17: 3 × 4 at bodyweight, score 6 — 2 min rest; last rep of set 3 barely made
 
 **Push-ups feet elevated**
 - 2026-11-27: 3 sets at bodyweight, score 3
