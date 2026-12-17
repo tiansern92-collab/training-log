@@ -75,7 +75,7 @@ Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km tr
 
 ## Open items
 
-- Long run: still none over 40 min since 16 Nov (17 Dec run was 30 of 50 min). Goes first in w/c 21 Dec. Set the watch HR alert to 134, not 138.
+- Long run: still none over 40 min since 16 Nov (17 Dec run was 30 of 50 min). Goes first in w/c 21 Dec. Set the watch HR alert to 134, not 138. Cause on 17 Dec: route only 30 min long + lunch/work time. Next time: pick a 50-min route (or loop twice) and block 75 min including shower.
 
 - Hanging leg raise (straight legs) replaces the knee raise from w/c 28 Dec (knee raise scored 3; deload week holds loads). Evidence: Juan 2024, straight-leg raise is among the highest iliopsoas activity.
 - Pull-ups: 3 × 4 scored 6 → hold 3 × 4.
