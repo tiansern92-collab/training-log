@@ -35,21 +35,21 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 **Held for later:** Nordic hamstring curl 2 × 3 (from Tue 22 Dec) · trap bar jump 3 × 4 at bar + 5 kg per side · landmine reverse lunge 3 × 6 each at bar + 25 kg · repeat sprints 2 × 6 × 20 m (Tue 29 Dec) · (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps.
 
-## Week of 21 Dec: deload (draft for preview, 17 Dec)
+## Week of 21 Dec: deload + two-game week (Tue 22 5:30 pm, Sun 27 1 pm)
 
-Target 12.6 km (30% below 18). Planned ~12.0 km. All gym loads held; nothing added except the Nordic already scheduled. Assumes a game Sun 27 and SAFRA open on 25 Dec.
+Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus one other hard session. That session is legs (Thu 24). The 2.4 km trial moves to Thu 31 Dec. Target cut to 10 km on purpose (deload + two games; not a short week). All gym loads held.
 
 | Day | Session |
 |---|---|
-| Mon 21 | Easy ≤20 min, cap 138 → pull-ups 3 × 4 paired with hanging knee raise 3 × 10 (sore groin or hip flexors → pull-ups only) |
-| Tue 22 | Legs + power, SAFRA AM, 2 sets: trap bar 5 at bar + 25 kg/side + broad jump × 3 · hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg (Fri 18 failed rep → 40 kg) · Copenhagen 2 × 40 s · Nordic 2 × 3 (new; fills the wall-drive slot) |
-| Wed 23 | Long run 45 min, HR below 134, flat, morning |
-| Thu 24 | 2.4 km baseline time trial AM (10 min warm-up + strides, 5 min cool-down; first 400 m no faster than ~1:42) → pull-ups 3 × 4 + knee raise 3 × 10. Sun 20 game over 60 → 35 min easy instead, trial to Thu 31 Dec |
-| Fri 25 | Upper, SAFRA AM, 2 sets: OHP 2 × 15 kg · row 30 kg · farmer 2 × 25 kg · push-ups 2 × 22 · renegade 2 × 20 kg. Closed → drop |
+| Mon 21 | Between games: rest, or easy ≤20 min, cap 138 → pull-ups 3 × 4. No knee raises (day before a game) |
+| Tue 22 | Game 5:30 pm, planned 60 min. Nothing else |
+| Wed 23 | Day after game: easy ≤20 min, cap 138 (optional) → Upper, SAFRA AM, 2 sets: OHP 2 × 15 kg · row 30 kg · farmer 2 × 25 kg · push-ups 2 × 22 · renegade 2 × 20 kg |
+| Thu 24 | Legs + power, SAFRA AM, 2 sets (the one hard session): trap bar 5 at bar + 25 kg/side + broad jump × 3 · hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg (Fri 18 failed rep → 40 kg) · Copenhagen 2 × 30 s. No run. No Nordic (Sun game ~3 days away) |
+| Fri 25 | Long run 45 min AM, HR below 134, route past the fitness corner → pull-ups 3 × 4 paired with hanging knee raise 3 × 10. ~54 h before the game |
 | Sat 26 | Rest (day before game) |
-| Sun 27 | Game, planned 60 min |
+| Sun 27 | Game 1 pm, planned 60 min |
 
-From w/c 28 Dec: straight-leg raise replaces hanging knee raise; trap bar → bar + 30 kg/side; OHP → 2 × 17.5 kg; IPPT block starts.
+Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km trial Thu 31 Dec (only if Sun 27 ≤60 min) · repeat sprints. From w/c 28 Dec: straight-leg raise replaces knee raise; trap bar → bar + 30 kg/side; OHP → 2 × 17.5 kg; IPPT block starts.
 
 ## Decisions logged as his (against or outside advice)
 
@@ -90,6 +90,6 @@ From w/c 28 Dec: straight-leg raise replaces hanging knee raise; trap bar → ba
 - Sun 13 game: RPE, HR file, fade point, any hip or groin soreness.
 - Effort score for Fri 11 Dec intervals.
 - SAFRA equipment: cable station with ankle strap, multi-hip machine, knee-raise chair, ankle weights?
-- Next week (w/c 21 Dec): **2.4 km time trial Thu 24 Dec, morning** (his request, 14 Dec), replaces that week's intervals. Only if Sun 20 game ≤60 min; game over 60 → move to Thu 31 Dec. Long run goes first; review 12.6 km and the return to 18 against three weeks at ~7–9.5 km.
+- (Superseded 17 Dec: Tue 22 game added, trial moves to Thu 31 Dec) Next week (w/c 21 Dec): **2.4 km time trial Thu 24 Dec, morning** (his request, 14 Dec), replaces that week's intervals. Only if Sun 20 game ≤60 min; game over 60 → move to Thu 31 Dec. Long run goes first; review 12.6 km and the return to 18 against three weeks at ~7–9.5 km.
 - Why broad jumps were replaced by pogo hops on 13 Nov.
 - Pull-up max retest (5 on 12 Oct).
