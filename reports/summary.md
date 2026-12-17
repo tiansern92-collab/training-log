@@ -1,5 +1,5 @@
 # Training summary
-Generated Tue 15 Dec 2026, 14:38 SGT
+Generated Thu 17 Dec 2026, 08:04 SGT
 
 ## Weekly running km
 
@@ -37,10 +37,10 @@ NB 565v7: **143.1 km** of an assumed 800 km (18%). Sum of weekly totals from 14 
 - 2026-12-02: 3 × 8 at 2 x 50 kg plates, score 4
 
 **Broad jump**
-- 2026-12-15: 2 × 3 at bodyweight, score no score — Best distance not reported
+- 2026-12-15: 2 × 3 at bodyweight, score no score — Not measured
 
 **Cable standing hip flexion (knee drive)**
-- 2026-12-15: 3 × 10 each at 9 / 14 / 18 kg, score no score — Plan 5 kg; raised each set his decision; no rest between sets; reported RPE 1 overall but 3rd set (18 kg) challenging incl. balance; hardest-set score not given
+- 2026-12-15: 3 × 10 each at 9 / 14 / 18 kg, score 5 — Plan 5 kg; raised each set his decision; no rest between sets; hardest set 18 kg scored 5; balance also limiting
 
 **Circuit (push-ups; squats; mountain climbers; leg raises; toe touches; flutter kicks; burpees no jump; broad jumps)**
 - 2026-12-12: 3 × 45 s on / 15 s off each at bodyweight, score 8 — Session RPE
@@ -54,11 +54,13 @@ NB 565v7: **143.1 km** of an assumed 800 km (18%). Sum of weekly totals from 14 
 - 2026-11-27: 2 sets at not recorded, score 5
 - 2026-12-05: 2 × 60 s at 2 x 25 kg, score 6
 - 2026-12-11: 2 × 60 s at 2 x 20 kg plates, score 4 — Plates not dumbbells: not comparable
+- 2026-12-16: 2 × 60 s at 2 x 25 kg, score 6
 
 **DB overhead press**
 - 2026-11-27: 3 × 8 at not recorded, score 5
 - 2026-12-05: 3 × 8 at 1 set 2 x 17.5 kg then 2 sets 2 x 15 kg, score 10 — Reported 6; failed reps at 17.5
 - 2026-12-11: 3 × 8 at 2 x 14 kg, score 5 — No 15 kg at that gym
+- 2026-12-16: 2 × 8 at 2 x 15 kg, score 5
 
 **Hip thrust machine (BootyBuilder)**
 - 2026-12-10: 3 × 8 at 2 x 35 kg, score 6 — New baseline; not comparable with barbell
@@ -85,11 +87,13 @@ NB 565v7: **143.1 km** of an assumed 800 km (18%). Sum of weekly totals from 14 
 - 2026-11-27: 3 sets at bodyweight, score 3
 - 2026-12-05: 3 × 18 at bodyweight, score 4
 - 2026-12-11: 3 × 20 at bodyweight, score 4
+- 2026-12-16: 2 × 22 at bodyweight, score 6
 
 **Renegade row**
 - 2026-11-27: 3 × 8 at not recorded, score 4
 - 2026-12-05: 3 × 8 at 2 x 17.5 kg, score 6
 - 2026-12-11: 3 × 8 at 2 x 18 kg, score 5 — No 17.5 kg at that gym
+- 2026-12-16: 2 × 8 at 2 x 20 kg, score 6 — Took the 20 kg option (plan 17.5)
 
 **Seated calf machine**
 - 2026-12-10: 2 × 12 at 35 kg, score 5 — New baseline
@@ -99,6 +103,7 @@ NB 565v7: **143.1 km** of an assumed 800 km (18%). Sum of weekly totals from 14 
 - 2026-11-27: 3 × 10 at not recorded, score 4
 - 2026-12-05: 3 × 10 at 30 kg, score 6
 - 2026-12-11: 0 sets at n/a, score no score — Skipped: no 30 kg at that gym
+- 2026-12-16: 2 × 10 at 30 kg, score 6
 
 **Single-leg RDL**
 - 2026-12-02: 3 × 8 each at 2 x 27.5 kg, score 5 — Plan 2 x 25 kg; step taken without asking
@@ -126,4 +131,4 @@ NB 565v7: **143.1 km** of an assumed 800 km (18%). Sum of weekly totals from 14 
 
 ## Games
 
-6 logged; 2 over the 60-min plan.
+7 logged; 2 over the 60-min plan.

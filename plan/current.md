@@ -1,6 +1,6 @@
 # Current plan
 
-Updated Tue 15 Dec 2026, 14:45 SGT. Update this file every time a session is logged.
+Updated Thu 17 Dec 2026, 08:10 SGT. Update this file every time a session is logged.
 
 ## Week of 14 Dec: two-game week (Wed night + Sun 20)
 
@@ -10,7 +10,7 @@ Target 12 km (cut on purpose for two games). Planned running ~9 km (Thu ≤2.5 +
 |---|---|
 | Mon 14 | **Done:** pull-ups 3 × 3, 2 min rest, score 4, all 9 reps clean (confirmed). He felt one more set of 3 was in reserve |
 | Tue 15 | **Done:** legs + power. Trap bar 3, hip thrust 3, calf 4, Copenhagen 6, cable knee drive 9→14→18 kg (18 kg scored 5). Fatigue 3. Broad jump best not reported |
-| Wed 16 | On leave. AM: Upper at SAFRA, 2 sets each (~25 min); rest of the day easy. Night: 11-a-side, planned 60 min, record from warm-up, note on/off times. No run |
+| Wed 16 | **Done:** Upper 2 sets (OHP 5, row 6, farmer 6, push-ups 6, renegade 2 × 20 kg 6). Game 60 min CM, on plan. Game RPE, on/off times, fade point and upper fatigue score not reported |
 | Thu 17 | Day after game: easy run ≤20 min, cap 138, past the fitness corner → pull-ups 3 × 4, 2 min rest (one step up after Mon score 4). If a rep slows badly, end the set there; a failed rep scores 10 → hanging knee raise 3 × 10. Intervals dropped (Sun 13 game 80 min) |
 | Fri 18 | WFH. AM: long run 50 min, HR below 134 (~8:00/km), flat, no surges. PM (≥4 h later): light legs at SAFRA, 2 sets (~30 min). No swim. Hops hurt or legs heavy on waking → run 40 min, skip the gym |
 | Sat 19 | Day before the game: rest, or pull-ups only at the fitness corner, 2 min rest: 3 × 4 if Thu scored ≤7 with no failed rep, else 3 × 3 (third pull-up day; replaces nothing). No run |
@@ -55,6 +55,9 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 - 14 Dec: IPPT goal 96 points by end March 2027, planned to the ippt.yctay.com table (advice was the stricter table; after the age-33 correction the gap is one push-up, so the plan aims for 48).
 
 ## Open items
+
+- Wed 16 game: RPE, on/off times, fade point, HR file. Upper session fatigue score.
+- Upper after the deload (w/c 28 Dec): DB overhead press → 2 × 17.5 kg (two ≤5 in a row: 14 kg on 11 Dec, 15 kg on 16 Dec). 17.5 kg failed on 5 Dec: a failed rep → back to 15 kg. Row 30 kg, farmer 2 × 25 kg, push-ups 2 × 22, renegade 2 × 20 kg: hold (6).
 
 - Cable knee drive: 18 kg scored 5 (one ≤5). Step = one stack plate (~5 kg): 23 kg after the deload if the next 18 kg session also scores ≤5, or on his call now.
 - Load steps due after the deload (w/c 21 Dec holds loads): trap bar → bar + 30 kg per side (two ≤5). Hip thrust machine one ≤5 (needs one more).
