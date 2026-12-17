@@ -31,3 +31,5 @@ date,type,status,planned,done,duration_min,distance_km,distance_estimate,avg_hr,
 2026-12-15,gym_lower,done,Legs + power 2 sets,Legs + power as planned; cable knee drive load changed in-session,,,,,,,3,SAFRA AM; broad jump best not reported; cable sets done back to back with no rest
 2026-12-16,gym_upper,done,Upper 2 sets SAFRA,Upper 2 sets as planned (renegade row at 20 kg option),,,,,,,,SAFRA AM; game day; session fatigue not given
 2026-12-16,game,done,60 min,60 min CM,60,,,,,5,,On plan; RPE 5, little sprinting; HR on/off times and fade point not reported
+2026-12-17,run_easy,done,Easy <=20 min cap 138,Easy run 20 min very slow,20,2.30,yes,,,,,Day after game; no HR strap or GPS (breaks strap rule); distance estimated at ~8:40/km
+2026-12-17,pullups,done,3 x 4 + hanging knee raise 3 x 10,3 x 4 + knee raise 3 x 10,,,,,,6,,Fitness corner; last rep of set 3 barely made (not failed); session fatigue not given
