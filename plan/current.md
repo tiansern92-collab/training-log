@@ -12,7 +12,7 @@ Target 12 km (cut on purpose for two games). Planned running ~9 km (Thu ≤2.5 +
 | Tue 15 | **Done:** legs + power. Trap bar 3, hip thrust 3, calf 4, Copenhagen 6, cable knee drive 9→14→18 kg (18 kg scored 5). Fatigue 3. Broad jump best not reported |
 | Wed 16 | **Done:** Upper 2 sets (OHP 5, row 6, farmer 6, push-ups 6, renegade 2 × 20 kg 6). Game 60 min CM, on plan, RPE 5. On/off times, fade point and upper fatigue score not reported |
 | Thu 17 | **Done:** easy run 20 min (no strap, ~2.3 km est.) · pull-ups 3 × 4, score 6 (hold) · hanging knee raise 3 × 10, score 3. PM optional: 30–40 min walk + mobility, or 60 s push-up and sit-up baseline test. No extra running or legs |
-| Fri 18 | WFH. AM: long run 50 min, HR below 134 (~8:00/km), flat, no surges. PM (≥4 h later): light legs at SAFRA, 2 sets (~30 min). No swim. Hops hurt or legs heavy on waking → run 40 min, skip the gym |
+| Fri 18 | Long run moved to Thu (his decision). Light legs at SAFRA, 2 sets (~30 min): hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg · Copenhagen 2 × 30 s. No trap bar, no jumps. No run |
 | Sat 19 | Day before the game: rest, or pull-ups only at the fitness corner, 2 min rest: 3 × 4 if Thu scored ≤7 with no failed rep, else 3 × 3 (third pull-up day; replaces nothing). No run |
 | Sun 20 | Game, planned 60 min + shot-distance baseline in the warm-up |
 
@@ -66,6 +66,7 @@ From w/c 28 Dec: straight-leg raise replaces hanging knee raise; trap bar → ba
 - 14 Dec: Upper moved to Wed morning (game day, 2 sets); pull-ups moved to Thu with the recovery run; Saturday is a ≤30 min easy run near home.
 - 14 Dec: second leg session added on Fri 18 (light, afternoon, after the long run). Advice was legs on Tue only. (Earlier the same morning he planned to drop the long run; he reversed that and took the advice: 50 min Fri AM, Sat rest or pull-ups.)
 - 14 Dec: optional Sat 19 pull-ups, a third pull-up day; replaces nothing.
+- 17 Dec: long run moved from Fri AM to Thu ~noon at MacRitchie, the day after the Wed game, after the 20 min morning run (advice: keep it Fri AM; day-after-game rule allows ≤20 min). Fri PM light legs moves to Fri (no run Fri, no run Sat).
 - 17 Dec: easy run without HR strap.
 - 17 Dec: hanging knee raise paired with pull-ups on Mondays too, from Mon 21 Dec (third hip-flexor day; replaces nothing). Monday is the day after a game: if hip flexors or groin are sore, skip the knee raises.
 - 15 Dec: broad jump kept but not measured (advice was to mark the best jump). Rule still applies: every rep fast, stop the set if a rep slows.
