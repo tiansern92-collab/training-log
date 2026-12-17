@@ -68,7 +68,7 @@ Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km tr
 - 14 Dec: optional Sat 19 pull-ups, a third pull-up day; replaces nothing.
 - 17 Dec: long run moved from Fri AM to Thu ~noon at MacRitchie, the day after the Wed game, after the 20 min morning run (advice: keep it Fri AM; day-after-game rule allows ≤20 min). Fri PM light legs moves to Fri (no run Fri, no run Sat).
 - 17 Dec: easy run without HR strap.
-- 17 Dec: unplanned fast 1 km to the bus stop (third run of the day, day after a game).
+- 17 Dec: unplanned fast 1 km to the bus stop just before the MacRitchie run (day after a game).
 - 17 Dec: hanging knee raise paired with pull-ups on Mondays too, from Mon 21 Dec (third hip-flexor day; replaces nothing). Monday is the day after a game: if hip flexors or groin are sore, skip the knee raises.
 - 15 Dec: broad jump kept but not measured (advice was to mark the best jump). Rule still applies: every rep fast, stop the set if a rep slows.
 - 15 Dec: cable knee drive raised 5 → 9/14/18 kg in-session, sets back to back with no rest.
