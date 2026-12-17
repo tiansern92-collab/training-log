@@ -35,6 +35,22 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 **Held for later:** Nordic hamstring curl 2 × 3 (from Tue 22 Dec) · trap bar jump 3 × 4 at bar + 5 kg per side · landmine reverse lunge 3 × 6 each at bar + 25 kg · repeat sprints 2 × 6 × 20 m (Tue 29 Dec) · (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps.
 
+## Week of 21 Dec: deload (draft for preview, 17 Dec)
+
+Target 12.6 km (30% below 18). Planned ~12.0 km. All gym loads held; nothing added except the Nordic already scheduled. Assumes a game Sun 27 and SAFRA open on 25 Dec.
+
+| Day | Session |
+|---|---|
+| Mon 21 | Easy ≤20 min, cap 138 → pull-ups 3 × 4 paired with hanging knee raise 3 × 10 (sore groin or hip flexors → pull-ups only) |
+| Tue 22 | Legs + power, SAFRA AM, 2 sets: trap bar 5 at bar + 25 kg/side + broad jump × 3 · hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg (Fri 18 failed rep → 40 kg) · Copenhagen 2 × 40 s · Nordic 2 × 3 (new; fills the wall-drive slot) |
+| Wed 23 | Long run 45 min, HR below 134, flat, morning |
+| Thu 24 | 2.4 km baseline time trial AM (10 min warm-up + strides, 5 min cool-down; first 400 m no faster than ~1:42) → pull-ups 3 × 4 + knee raise 3 × 10. Sun 20 game over 60 → 35 min easy instead, trial to Thu 31 Dec |
+| Fri 25 | Upper, SAFRA AM, 2 sets: OHP 2 × 15 kg · row 30 kg · farmer 2 × 25 kg · push-ups 2 × 22 · renegade 2 × 20 kg. Closed → drop |
+| Sat 26 | Rest (day before game) |
+| Sun 27 | Game, planned 60 min |
+
+From w/c 28 Dec: straight-leg raise replaces hanging knee raise; trap bar → bar + 30 kg/side; OHP → 2 × 17.5 kg; IPPT block starts.
+
 ## Decisions logged as his (against or outside advice)
 
 - 1 Dec: hills run at max effort, 4 of 6 reps.
