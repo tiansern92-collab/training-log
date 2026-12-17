@@ -1,6 +1,6 @@
 # Current plan
 
-Updated Thu 17 Dec 2026, 11:10 SGT. Update this file every time a session is logged.
+Updated Thu 17 Dec 2026, 14:50 SGT. Update this file every time a session is logged.
 
 ## Week of 14 Dec: two-game week (Wed night + Sun 20)
 
@@ -11,7 +11,7 @@ Target 12 km (cut on purpose for two games). Planned running ~9 km (Thu ≤2.5 +
 | Mon 14 | **Done:** pull-ups 3 × 3, 2 min rest, score 4, all 9 reps clean (confirmed). He felt one more set of 3 was in reserve |
 | Tue 15 | **Done:** legs + power. Trap bar 3, hip thrust 3, calf 4, Copenhagen 6, cable knee drive 9→14→18 kg (18 kg scored 5). Fatigue 3. Broad jump best not reported |
 | Wed 16 | **Done:** Upper 2 sets (OHP 5, row 6, farmer 6, push-ups 6, renegade 2 × 20 kg 6). Game 60 min CM, on plan, RPE 5. On/off times, fade point and upper fatigue score not reported |
-| Thu 17 | **Done:** easy run 20 min (no strap, ~2.3 km est.) · pull-ups 3 × 4, score 6 (hold) · hanging knee raise 3 × 10, score 3. PM optional: 30–40 min walk + mobility, or 60 s push-up and sit-up baseline test. No extra running or legs |
+| Thu 17 | **Done:** AM easy 20 min (no strap, ~2.3 km est.) · pull-ups 3 × 4, score 6 (hold) · knee raise 3 × 10, score 3. Noon MacRitchie (moved long run, his decision): 30 min, 3.8 km, HR <134 with two uphill walks at 138. Planned 50 min |
 | Fri 18 | Long run moved to Thu (his decision). Light legs at SAFRA, 2 sets (~30 min): hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg · Copenhagen 2 × 30 s. No trap bar, no jumps. No run |
 | Sat 19 | Day before the game: rest, or pull-ups only at the fitness corner, 2 min rest: 3 × 4 if Thu scored ≤7 with no failed rep, else 3 × 3 (third pull-up day; replaces nothing). No run |
 | Sun 20 | Game, planned 60 min + shot-distance baseline in the warm-up |
@@ -74,6 +74,8 @@ Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km tr
 - 14 Dec: IPPT goal 96 points by end March 2027, planned to the ippt.yctay.com table (advice was the stricter table; after the age-33 correction the gap is one push-up, so the plan aims for 48).
 
 ## Open items
+
+- Long run: still none over 40 min since 16 Nov (17 Dec run was 30 of 50 min). Goes first in w/c 21 Dec. Set the watch HR alert to 134, not 138.
 
 - Hanging leg raise (straight legs) replaces the knee raise from w/c 28 Dec (knee raise scored 3; deload week holds loads). Evidence: Juan 2024, straight-leg raise is among the highest iliopsoas activity.
 - Pull-ups: 3 × 4 scored 6 → hold 3 × 4.
