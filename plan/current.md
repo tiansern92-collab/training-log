@@ -66,6 +66,7 @@ Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km tr
 - 14 Dec: Upper moved to Wed morning (game day, 2 sets); pull-ups moved to Thu with the recovery run; Saturday is a ≤30 min easy run near home.
 - 14 Dec: second leg session added on Fri 18 (light, afternoon, after the long run). Advice was legs on Tue only. (Earlier the same morning he planned to drop the long run; he reversed that and took the advice: 50 min Fri AM, Sat rest or pull-ups.)
 - 14 Dec: optional Sat 19 pull-ups, a third pull-up day; replaces nothing.
+- 18 Dec: Friday calf work = hack-squat calf raise (straight knee, trains both calf muscles), replacing the seated calf on Fridays; seated calf stays on Tuesdays (soleus). Quad hack squat and barbell back squat proposed by him; advice: no barbell squat (trap bar covers the heavy bilateral lift); hack squat needs a named replacement before it returns. Awaiting his answer.
 - 18 Dec: light legs changed in-session: knee drive 18 → 32 kg; hack squat added 48 h before a game (replaced nothing); seated calf swapped for hack-squat calf raise; Copenhagen skipped.
 - 17 Dec: long run moved from Fri AM to Thu ~noon at MacRitchie, the day after the Wed game, after the 20 min morning run (advice: keep it Fri AM; day-after-game rule allows ≤20 min). Fri PM light legs moves to Fri (no run Fri, no run Sat).
 - 17 Dec: easy run without HR strap.
@@ -77,7 +78,7 @@ Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km tr
 
 ## Open items
 
-- Loads after 18 Dec (held through the w/c 21 Dec deload): hip thrust 2 × 40 kg (6, hold) · cable knee drive 32 kg (6, hold; drop if the knee stops coming up fast) · seated calf stays the calf exercise (soleus; evidence) at 45 kg, untested · hack squat: [Guessing] not in evidence.md; decide whether it replaces anything before it returns.
+- Loads after 18 Dec (held through the w/c 21 Dec deload): hip thrust 2 × 40 kg (6, hold) · cable knee drive 32 kg (6, hold; drop if the knee stops coming up fast) · calf: seated calf 45 kg on Tue, hack-squat calf raise 2 × 12 at 30 kg/side on Fri · hack squat: [Guessing] not in evidence.md; decide whether it replaces anything before it returns.
 - Fri 18 session fatigue score.
 
 - Long run: still none over 40 min since 16 Nov (17 Dec run was 30 of 50 min). Goes first in w/c 21 Dec. Set the watch HR alert to 134, not 138. Cause on 17 Dec: route only 30 min long + lunch/work time. Next time: pick a 50-min route (or loop twice) and block 75 min including shower.
