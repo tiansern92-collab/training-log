@@ -33,6 +33,11 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 **Shot-distance baseline (Sun 20, warm-up):** after a full warm-up, 10 strikes from one fixed spot you can find again; record the furthest using pitch markings. Monthly, same spot.
 
+**Proposed two-day leg split from w/c 28 Dec (for his approval; Sunday game assumed):**
+- **Leg A, Tue AM (heavy; ≥48 h after the game, 5 days before the next):** trap bar deadlift 2 × 5 at bar + 30 kg/side → broad jump × 3 · hack squat 2 × 8 at 30 kg/side · Nordic 2 × 3 · seated calf 2 × 10 at 45 kg.
+- **Leg B, Fri PM (light; ≥4 h after the long run, ~44 h before the game):** hip thrust machine 2 × 8 at 2 × 40 kg · cable knee drive 2 × 8 at 32 kg · hack-squat calf raise 2 × 12 at 30 kg/side · Copenhagen 2 × 30 s. Stop 2 reps short of failure; no jumps, no Nordic, no heavy quad work.
+- Two-game week: Leg A only, at 2 sets; Leg B drops.
+
 **Held for later:** Nordic hamstring curl 2 × 3 (from Tue 22 Dec) · trap bar jump 3 × 4 at bar + 5 kg per side · landmine reverse lunge 3 × 6 each at bar + 25 kg · repeat sprints 2 × 6 × 20 m (Tue 29 Dec) · (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps.
 
 ## Week of 21 Dec: deload + two-game week (Tue 22 5:30 pm, Sun 27 1 pm)
@@ -66,7 +71,7 @@ Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km tr
 - 14 Dec: Upper moved to Wed morning (game day, 2 sets); pull-ups moved to Thu with the recovery run; Saturday is a ≤30 min easy run near home.
 - 14 Dec: second leg session added on Fri 18 (light, afternoon, after the long run). Advice was legs on Tue only. (Earlier the same morning he planned to drop the long run; he reversed that and took the advice: 50 min Fri AM, Sat rest or pull-ups.)
 - 14 Dec: optional Sat 19 pull-ups, a third pull-up day; replaces nothing.
-- 18 Dec: Friday calf work = hack-squat calf raise (straight knee, trains both calf muscles), replacing the seated calf on Fridays; seated calf stays on Tuesdays (soleus). Quad hack squat and barbell back squat proposed by him; advice: no barbell squat (trap bar covers the heavy bilateral lift); hack squat needs a named replacement before it returns. He wants it planned from Jan 2027: settle what the hack squat replaces when building w/c 28 Dec.
+- 18 Dec: Friday calf work = hack-squat calf raise (straight knee, trains both calf muscles), replacing the seated calf on Fridays; seated calf stays on Tuesdays (soleus). Quad hack squat and barbell back squat proposed by him; advice: no barbell squat (trap bar covers the heavy bilateral lift); hack squat needs a named replacement before it returns. Superseded 18 Dec: he wants all kept (trap bar, hip thrust, hack squat, seated calf) across two leg days. Proposed split below, from w/c 28 Dec.
 - 18 Dec: light legs changed in-session: knee drive 18 → 32 kg; hack squat added 48 h before a game (replaced nothing); seated calf swapped for hack-squat calf raise; Copenhagen skipped.
 - 17 Dec: long run moved from Fri AM to Thu ~noon at MacRitchie, the day after the Wed game, after the 20 min morning run (advice: keep it Fri AM; day-after-game rule allows ≤20 min). Fri PM light legs moves to Fri (no run Fri, no run Sat).
 - 17 Dec: easy run without HR strap.
