@@ -12,7 +12,7 @@ Target 12 km (cut on purpose for two games). Planned running ~9 km (Thu ≤2.5 +
 | Tue 15 | **Done:** legs + power. Trap bar 3, hip thrust 3, calf 4, Copenhagen 6, cable knee drive 9→14→18 kg (18 kg scored 5). Fatigue 3. Broad jump best not reported |
 | Wed 16 | **Done:** Upper 2 sets (OHP 5, row 6, farmer 6, push-ups 6, renegade 2 × 20 kg 6). Game 60 min CM, on plan, RPE 5. On/off times, fade point and upper fatigue score not reported |
 | Thu 17 | **Done:** AM easy 20 min (no strap, ~2.5 km est.) · pull-ups 3 × 4, score 6 (hold) · knee raise 3 × 10, score 3. Noon MacRitchie (moved long run, his decision): 30 min, 3.8 km, HR <134 with two uphill walks at 138. Planned 50 min |
-| Fri 18 | **Done (changed in-session):** hip thrust 2 × 8 at 2 × 40 kg (6) · cable knee drive 2 × 8 at 32 kg (6) · hack squat 2 × 12 at 30 kg/side (5, new) · hack squat calf raise 2 × 12 at 30 kg/side (5, replaced seated calf) · Copenhagen skipped. No run |
+| Fri 18 | **Done (changed in-session):** hip thrust 2 × 8 at 2 × 40 kg (6) · cable knee drive 2 × 8 at 32 kg (6) · hack squat 2 × 12 at 30 kg/side (5, new) · hack squat calf raise 2 × 12 at 30 kg/side (5, replaced seated calf) · Copenhagen skipped. **Evening (unplanned): easy jog 49 min, 5.4 km, avg HR 122, max 134** |
 | Sat 19 | Day before the game: rest, or pull-ups only at the fitness corner, 2 min rest: 3 × 4 if Thu scored ≤7 with no failed rep, else 3 × 3 (third pull-up day; replaces nothing). No run |
 | Sun 20 | Game, planned 60 min + shot-distance baseline in the warm-up |
 
@@ -71,6 +71,7 @@ Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km tr
 - 14 Dec: Upper moved to Wed morning (game day, 2 sets); pull-ups moved to Thu with the recovery run; Saturday is a ≤30 min easy run near home.
 - 14 Dec: second leg session added on Fri 18 (light, afternoon, after the long run). Advice was legs on Tue only. (Earlier the same morning he planned to drop the long run; he reversed that and took the advice: 50 min Fri AM, Sat rest or pull-ups.)
 - 14 Dec: optional Sat 19 pull-ups, a third pull-up day; replaces nothing.
+- 18 Dec: unplanned 49 min evening jog, ~38 h before Sun game (plan: no run Fri; long run ≥48 h before a game).
 - 18 Dec: Friday calf work = hack-squat calf raise (straight knee, trains both calf muscles), replacing the seated calf on Fridays; seated calf stays on Tuesdays (soleus). Quad hack squat and barbell back squat proposed by him; advice: no barbell squat (trap bar covers the heavy bilateral lift); hack squat needs a named replacement before it returns. Superseded 18 Dec: he wants all kept (trap bar, hip thrust, hack squat, seated calf) across two leg days. Proposed split below, from w/c 28 Dec.
 - 18 Dec: light legs changed in-session: knee drive 18 → 32 kg; hack squat added 48 h before a game (replaced nothing); seated calf swapped for hack-squat calf raise; Copenhagen skipped.
 - 17 Dec: long run moved from Fri AM to Thu ~noon at MacRitchie, the day after the Wed game, after the 20 min morning run (advice: keep it Fri AM; day-after-game rule allows ≤20 min). Fri PM light legs moves to Fri (no run Fri, no run Sat).
@@ -86,7 +87,7 @@ Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km tr
 - Loads after 18 Dec (held through the w/c 21 Dec deload): hip thrust 2 × 40 kg (6, hold) · cable knee drive 32 kg (6, hold; drop if the knee stops coming up fast) · calf: seated calf 45 kg on Tue, hack-squat calf raise 2 × 12 at 30 kg/side on Fri · hack squat: [Guessing] not in evidence.md; decide whether it replaces anything before it returns.
 - Fri 18 session fatigue score.
 
-- Long run: still none over 40 min since 16 Nov (17 Dec run was 30 of 50 min). Goes first in w/c 21 Dec. Set the watch HR alert to 134, not 138. Cause on 17 Dec: route only 30 min long + lunch/work time. Next time: pick a 50-min route (or loop twice) and block 75 min including shower.
+- Long run: done 18 Dec evening, 49 min, HR ≤134 (first over 40 min since 16 Nov). Goes first in w/c 21 Dec. Set the watch HR alert to 134, not 138. Cause on 17 Dec: route only 30 min long + lunch/work time. Next time: pick a 50-min route (or loop twice) and block 75 min including shower.
 
 - Hanging leg raise (straight legs) replaces the knee raise from w/c 28 Dec (knee raise scored 3; deload week holds loads). Evidence: Juan 2024, straight-leg raise is among the highest iliopsoas activity.
 - Pull-ups: 3 × 4 scored 6 → hold 3 × 4.
