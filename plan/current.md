@@ -48,17 +48,17 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 |---|---|
 | Mon 21 | Between games: rest, or easy ≤20 min, cap 138 → pull-ups 3 × 4. No knee raises (day before a game) |
 | Tue 22 | Game 5:30 pm, planned 60 min. Nothing else |
-| Wed 23 | Day after game: easy ≤20 min, cap 138 (optional) → Upper, SAFRA AM, 2 sets: OHP 2 × 15 kg · row 30 kg · farmer 2 × 25 kg · push-ups 2 × 22 · half-kneeling single-arm landmine press 2 × 8 each arm at bar + 5 kg (new 18 Dec, his request; replaces renegade row; starting load [Guessing]) |
+| Wed 23 | Day after game: easy ≤20 min, cap 138 (optional) → Upper, SAFRA AM, 2 sets: half-kneeling single-arm landmine press 2 × 8 each arm at bar + 5 kg (new 18 Dec, his choice; replaces DB overhead press; starting load [Guessing]) · row 30 kg · farmer 2 × 25 kg · push-ups 2 × 22 · renegade 2 × 20 kg |
 | Thu 24 | Legs + power, SAFRA AM, 2 sets (the one hard session): trap bar 5 at bar + 25 kg/side + broad jump × 3 · hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg (Fri 18 failed rep → 40 kg) · Copenhagen 2 × 30 s. No run. No Nordic (Sun game ~3 days away) |
 | Fri 25 | Long run 45 min AM, HR below 134, route past the fitness corner → pull-ups 3 × 4 paired with hanging knee raise 3 × 10. ~54 h before the game |
 | Sat 26 | Rest (day before game) |
 | Sun 27 | Game 1 pm, planned 60 min |
 
-Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km trial Thu 31 Dec (only if Sun 27 ≤60 min) · repeat sprints. From w/c 28 Dec: straight-leg raise replaces knee raise; trap bar → bar + 30 kg/side; OHP → 2 × 17.5 kg; IPPT block starts.
+Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km trial Thu 31 Dec (only if Sun 27 ≤60 min) · repeat sprints. From w/c 28 Dec: straight-leg raise replaces knee raise; trap bar → bar + 30 kg/side; IPPT block starts. (OHP 17.5 kg step void: OHP replaced by landmine press 18 Dec.)
 
 ## Decisions logged as his (against or outside advice)
 
-- 18 Dec: landmine work requested. Half-kneeling single-arm landmine press replaces renegade row in Upper from Wed 23 Dec (advice: swap, not add; upper is not a goal).
+- 18 Dec: half-kneeling single-arm landmine press replaces DB overhead press in Upper from Wed 23 Dec; renegade row kept (his choice). Advice agreed with the swap, not the reason ("elite youth do it" is not evidence). Analysis: research/upper-trunk-football.md.
 
 - 1 Dec: hills run at max effort, 4 of 6 reps.
 - 1 Dec: third single-leg hip thrust set, replaced nothing.
@@ -95,7 +95,7 @@ Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km tr
 - Pull-ups: 3 × 4 scored 6 → hold 3 × 4.
 
 - Wed 16 game: on/off times, fade point, HR file (RPE 5 given). Upper session fatigue score.
-- Upper after the deload (w/c 28 Dec): DB overhead press → 2 × 17.5 kg (two ≤5 in a row: 14 kg on 11 Dec, 15 kg on 16 Dec). 17.5 kg failed on 5 Dec: a failed rep → back to 15 kg. Row 30 kg, farmer 2 × 25 kg, push-ups 2 × 22, renegade 2 × 20 kg: hold (6).
+- Upper after the deload (w/c 28 Dec): DB overhead press replaced by landmine press (18 Dec); landmine press steps 5 kg after two scores ≤5. Row 30 kg, farmer 2 × 25 kg, push-ups 2 × 22, renegade 2 × 20 kg: hold (6).
 
 - Cable knee drive: 18 kg scored 5 (one ≤5). Step = one stack plate (~5 kg): 23 kg after the deload if the next 18 kg session also scores ≤5, or on his call now.
 - Load steps due after the deload (w/c 21 Dec holds loads): trap bar → bar + 30 kg per side (two ≤5). Hip thrust machine one ≤5 (needs one more).
