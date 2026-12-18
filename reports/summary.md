@@ -1,5 +1,5 @@
 # Training summary
-Generated Thu 17 Dec 2026, 14:48 SGT
+Generated Fri 18 Dec 2026, 19:32 SGT
 
 ## Weekly running km
 
@@ -22,26 +22,33 @@ Generated Thu 17 Dec 2026, 14:48 SGT
 | 23 Nov 2026 | 8.30 |  | includes estimates |
 | 30 Nov 2026 | 9.51 | 18 | includes estimates |
 | 07 Dec 2026 | 9.36 | 18 | includes estimates; Repeated: 30 Nov week fell short |
-| 14 Dec 2026 | 7.30 | 12 | includes estimates; Planned two-game week (Wed night + Sun): running cut on purpose; not a short week; this week, in progress |
+| 14 Dec 2026 | 12.70 | 12 | includes estimates; Planned two-game week (Wed night + Sun): running cut on purpose; not a short week; this week, in progress |
 
 ## Shoe
 
-NB 565v7: **150.4 km** of an assumed 800 km (19%). Sum of weekly totals from 14 Sep 2026.
+NB 565v7: **155.8 km** of an assumed 800 km (19%). Sum of weekly totals from 14 Sep 2026.
 
 ## This week
 
-7.3 of 12 km (61%).
+12.7 of 12 km (106%).
 
 ## Load history by exercise
 
 **Barbell hip thrust**
 - 2026-12-02: 3 × 8 at 2 x 50 kg plates, score 4
 
+**BootyBuilder hack squat (quad)**
+- 2026-12-18: 2 × 12 at 30 kg per side, score 5 — New exercise; added in-session; baseline
+
+**BootyBuilder hack squat calf raise**
+- 2026-12-18: 2 × 12 at 30 kg per side, score 5 — Replaced seated calf machine (plan 45 kg); not comparable
+
 **Broad jump**
 - 2026-12-15: 2 × 3 at bodyweight, score no score — Not measured
 
 **Cable standing hip flexion (knee drive)**
 - 2026-12-15: 3 × 10 each at 9 / 14 / 18 kg, score 5 — Plan 5 kg; raised each set his decision; no rest between sets; hardest set 18 kg scored 5; balance also limiting
+- 2026-12-18: 2 × 8 each at 32 kg, score 6 — Plan 18 kg; jumped ~3 steps in-session (his decision)
 
 **Circuit (push-ups; squats; mountain climbers; leg raises; toe touches; flutter kicks; burpees no jump; broad jumps)**
 - 2026-12-12: 3 × 45 s on / 15 s off each at bodyweight, score 8 — Session RPE
@@ -50,6 +57,7 @@ NB 565v7: **150.4 km** of an assumed 800 km (19%). Sum of weekly totals from 14 
 - 2026-12-02: 2 × 40 s each at bodyweight, score 6 — 3rd set failed
 - 2026-12-10: 2 × 30 s each at bodyweight, score 4 — Plan 3 x 40 s
 - 2026-12-15: 2 × 40 s each at bodyweight, score 6 — Foot on chair at knee height (lower than before; harder); may be hip-flexor fatigue from 12 Dec circuit
+- 2026-12-18: 0 sets at n/a, score no score — Skipped
 
 **DB farmer hold**
 - 2026-11-27: 2 sets at not recorded, score 5
@@ -69,6 +77,7 @@ NB 565v7: **150.4 km** of an assumed 800 km (19%). Sum of weekly totals from 14 
 **Hip thrust machine (BootyBuilder)**
 - 2026-12-10: 3 × 8 at 2 x 35 kg, score 6 — New baseline; not comparable with barbell
 - 2026-12-15: 2 × 8 at 2 x 35 kg, score 3
+- 2026-12-18: 2 × 8 at 2 x 40 kg, score 6 — Plan 2 x 35 kg; one step after Tue score 3 (allowed; recorded)
 
 **Landmine reverse lunge**
 - 2026-12-02: 0 sets at n/a, score no score — Skipped: no landmine at that gym
