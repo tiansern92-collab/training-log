@@ -123,6 +123,8 @@ def main():
     prog = progress.build()
     (ROOT / "reports" / "progress.md").write_text(prog, encoding="utf-8")
     print("\n" + prog)
+    import progress_html
+    (ROOT / "reports" / "progress.html").write_text(progress_html.build(), encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Training progress</title>
+<meta name="claude:search" content="A weekly training progress page for a recreational footballer. It lists rule flags for the week, charts weekly running km against target and the longest run against its cap, and shows first versus latest load for each gym exercise. Warm pastel cards, mobile first.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FAF4EC,#1E1A17);--card:light-dark(#FFFCF7,#29241F);--line:light-dark(#EADDCD,#3E362F);--ink:light-dark(#3D3631,#EFE7DD);--mute:light-dark(#7A6F66,#B3A79B);--sage:light-dark(#4E8C7A,#7DB8A6);--terra:light-dark(#B4523F,#E59585);--track:light-dark(#F1E8DC,#352E28)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+main{max-width:480px;margin:0 auto;padding:16px 16px 40px}
+h1{font-size:34px;line-height:1.05;font-weight:800;margin:8px 0 6px}
+h2{font-size:19px;margin:0 0 4px}
+.sub{color:var(--mute);font-size:14px;margin:0 0 16px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 14px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.tile b{display:block;font-size:26px;font-weight:800;line-height:1.1}
+.tile span{font-size:13px;color:var(--mute)}
+.flags{list-style:none;margin:8px 0 0;padding:0}
+.flags li{padding:8px 0 8px 14px;border-top:1px solid var(--line);position:relative}
+.flags li::before{content:"";position:absolute;left:0;top:15px;width:6px;height:6px;border-radius:3px;background:var(--terra)}
+.note{font-size:13px;color:var(--mute);margin:4px 0 10px}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr) 64px;gap:8px;align-items:center;margin:6px 0;font-size:14px}
+.bar{position:relative;height:18px;background:var(--track);border-radius:4px}
+.fill{position:absolute;left:0;top:0;bottom:0;background:var(--sage);border-radius:0 4px 4px 0}
+.fill.now{background:repeating-linear-gradient(135deg,var(--sage) 0 5px,transparent 5px 8px)}
+.tick{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+.val{text-align:right;font-variant-numeric:tabular-nums}
+.val.over{font-weight:700;color:var(--terra)}
+.lift{padding:10px 0;border-top:1px solid var(--line)}
+.lift:first-of-type{border-top:0}
+.lift .top{display:flex;justify-content:space-between;gap:8px;font-weight:600}
+.lift .chg{white-space:nowrap;font-variant-numeric:tabular-nums}
+.lift .chg.up{color:var(--sage)}.lift .chg.down{color:var(--terra)}
+.lift .det{font-size:13px;color:var(--mute)}
+.key{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mute);margin:8px 0 0}
+.key i{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 8px;border-radius:6px;opacity:0;transition:opacity .1s;max-width:220px}
+@media(prefers-reduced-motion:reduce){#tip{transition:none}}
+</style></head><body>
+<main>
+<h1 id="head">Training progress</h1>
+<p class="sub" id="gen"></p>
+<div class="tiles" id="tiles"></div>
+<section><h2>Flags this week</h2><ul class="flags" id="flags"></ul></section>
+<section><h2>Weekly running km</h2><p class="note">Runs only; games excluded. Black tick = target. Red figure = over target.</p><div id="km"></div>
+<div class="key"><span><i style="background:var(--sage)"></i>Completed week</span><span><i style="background:repeating-linear-gradient(135deg,var(--sage) 0 3px,transparent 3px 5px)"></i>This week, in progress</span></div></section>
+<section><h2>Longest run each week</h2><p class="note">Black tick = 55 min long-run cap. Logged from 24 Nov.</p><div id="long"></div></section>
+<section><h2>Gym: first vs latest</h2><p class="note">Exercises done in the last 3 weeks. From the last new baseline. Score is the latest session's.</p><div id="gym"></div></section>
+<p class="note">Data is only as current as what has been reported and logged.</p>
+</main>
+<div id="tip" role="tooltip"></div>
+<script>
+{
+const D={"weeks": [{"wk": "28 Sep", "km": 3.0, "target": null, "longest": null, "now": false}, {"wk": "05 Oct", "km": 8.3, "target": null, "longest": null, "now": false}, {"wk": "12 Oct", "km": 8.9, "target": null, "longest": null, "now": false}, {"wk": "19 Oct", "km": 12.5, "target": null, "longest": null, "now": false}, {"wk": "26 Oct", "km": 8.0, "target": null, "longest": null, "now": false}, {"wk": "02 Nov", "km": 12.8, "target": null, "longest": null, "now": false}, {"wk": "09 Nov", "km": 9.5, "target": null, "longest": null, "now": false}, {"wk": "16 Nov", "km": 17.9, "target": null, "longest": null, "now": false}, {"wk": "23 Nov", "km": 8.3, "target": null, "longest": 38.5, "now": false}, {"wk": "30 Nov", "km": 9.5, "target": 18.0, "longest": 33.0, "now": false}, {"wk": "07 Dec", "km": 9.4, "target": 18.0, "longest": 40.55, "now": false}, {"wk": "14 Dec", "km": 20.4, "target": 12.0, "longest": 65.0, "now": true}], "gym": [{"ex": "Barbell hip thrust", "first": "2 x 50 kg plates", "latest": "2 x 50 kg plates", "fd": "2026-12-02", "ld": "2026-12-02", "a": 50.0, "b": 50.0, "unit": "kg", "score": "4", "n": 1}, {"ex": "BootyBuilder hack squat (quad)", "first": "30 kg per side", "latest": "30 kg per side", "fd": "2026-12-18", "ld": "2026-12-18", "a": 30.0, "b": 30.0, "unit": "kg", "score": "5", "n": 1}, {"ex": "BootyBuilder hack squat calf raise", "first": "30 kg per side", "latest": "30 kg per side", "fd": "2026-12-18", "ld": "2026-12-18", "a": 30.0, "b": 30.0, "unit": "kg", "score": "5", "n": 1}, {"ex": "Broad jump", "first": "bodyweight", "latest": "bodyweight", "fd": "2026-12-15", "ld": "2026-12-15", "a": 3.0, "b": 3.0, "unit": "reps/set", "score": "?", "n": 1}, {"ex": "Cable standing hip flexion (knee drive)", "first": "9 / 14 / 18 kg", "latest": "32 kg", "fd": "2026-12-15", "ld": "2026-12-18", "a": 18.0, "b": 32.0, "unit": "kg", "score": "6", "n": 2}, {"ex": "Copenhagen long lever", "first": "bodyweight", "latest": "bodyweight", "fd": "2026-12-02", "ld": "2026-12-15", "a": 40.0, "b": 40.0, "unit": "reps/set", "score": "6", "n": 3}, {"ex": "DB farmer hold", "first": "2 x 20 kg plates", "latest": "2 x 25 kg", "fd": "2026-12-11", "ld": "2026-12-16", "a": 20.0, "b": 25.0, "unit": "kg", "score": "6", "n": 2}, {"ex": "DB overhead press", "first": "1 set 2 x 17.5 kg then 2 sets 2 x 15 kg", "latest": "2 x 15 kg", "fd": "2026-12-05", "ld": "2026-12-16", "a": 17.5, "b": 15.0, "unit": "kg", "score": "5", "n": 3}, {"ex": "Hanging knee raise", "first": "bodyweight", "latest": "bodyweight", "fd": "2026-12-17", "ld": "2026-12-17", "a": 10.0, "b": 10.0, "unit": "reps/set", "score": "3", "n": 1}, {"ex": "Hip thrust machine (BootyBuilder)", "first": "2 x 35 kg", "latest": "2 x 40 kg", "fd": "2026-12-10", "ld": "2026-12-18", "a": 35.0, "b": 40.0, "unit": "kg", "score": "6", "n": 3}, {"ex": "Landmine reverse lunge", "first": "1 set bar + 10 kg then 2 sets bar + 20 kg", "latest": "1 set bar + 10 kg then 2 sets bar + 20 kg", "fd": "2026-12-10", "ld": "2026-12-10", "a": 20.0, "b": 20.0, "unit": "kg", "score": "3", "n": 1}, {"ex": "Pogo hops", "first": "bodyweight", "latest": "bodyweight", "fd": "2026-12-01", "ld": "2026-12-08", "a": 20.0, "b": 30.0, "unit": "reps/set", "score": "2", "n": 2}, {"ex": "Pull-up", "first": "bodyweight", "latest": "bodyweight", "fd": "2026-12-02", "ld": "2026-12-17", "a": 3.0, "b": 4.0, "unit": "reps/set", "score": "6", "n": 5}, {"ex": "Push-ups feet elevated", "first": "bodyweight", "latest": "bodyweight", "fd": "2026-11-27", "ld": "2026-12-16", "a": null, "b": 22.0, "unit": "reps/set", "score": "6", "n": 4}, {"ex": "Renegade row", "first": "2 x 17.5 kg", "latest": "2 x 20 kg", "fd": "2026-12-05", "ld": "2026-12-16", "a": 17.5, "b": 20.0, "unit": "kg", "score": "6", "n": 3}, {"ex": "Seated calf machine", "first": "35 kg", "latest": "40 kg", "fd": "2026-12-10", "ld": "2026-12-15", "a": 35.0, "b": 40.0, "unit": "kg", "score": "4", "n": 2}, {"ex": "Single-arm DB row", "first": "30 kg", "latest": "30 kg", "fd": "2026-12-05", "ld": "2026-12-16", "a": 30.0, "b": 30.0, "unit": "kg", "score": "6", "n": 2}, {"ex": "Single-leg RDL", "first": "2 x 27.5 kg", "latest": "2 x 27.5 kg", "fd": "2026-12-02", "ld": "2026-12-10", "a": 27.5, "b": 27.5, "unit": "kg", "score": "6", "n": 2}, {"ex": "Single-leg hip thrust", "first": "bodyweight", "latest": "10 kg DB on hip", "fd": "2026-12-01", "ld": "2026-12-08", "a": 0.0, "b": 10.0, "unit": "kg", "score": "5", "n": 2}, {"ex": "Standing calf raise", "first": "2 x 27.5 kg", "latest": "2 x 27.5 kg", "fd": "2026-12-02", "ld": "2026-12-10", "a": 27.5, "b": 27.5, "unit": "kg", "score": "?", "n": 2}, {"ex": "Step-up + knee drive", "first": "2 x 20 kg", "latest": "2 x 20 kg", "fd": "2026-12-01", "ld": "2026-12-08", "a": 20.0, "b": 20.0, "unit": "kg", "score": "6", "n": 2}, {"ex": "Trap bar deadlift", "first": "bar + 20 kg per side", "latest": "bar + 25 kg per side", "fd": "2026-12-10", "ld": "2026-12-15", "a": 20.0, "b": 25.0, "unit": "kg", "score": "3", "n": 2}, {"ex": "Wall-drive hold", "first": "bodyweight", "latest": "bodyweight", "fd": "2026-12-01", "ld": "2026-12-08", "a": 5.0, "b": 5.0, "unit": "reps/set", "score": "2", "n": 2}], "flags": ["Week of 14 Dec: 20.4 km against a 12 km target (170%).", "20.4 km is +118% on last week's 9.4 km (rule: \u2264 +10%).", "Sat 19 Dec: 65 min run, cap 55.", "Thu 17 Dec: 3 runs with no HR figure logged (strap rule)."], "shoe": 163.5, "this": 20.4, "target": 12.0, "generated": "Sat 19 Dec 2026, 22:23 SGT"};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+$('gen').textContent='Updated '+D.generated;
+const pct=D.target?Math.round(D.this/D.target*100):null;
+if(pct&&pct>100)$('head').textContent=`This week is at ${pct}% of the running target`;
+$('tiles').innerHTML=[
+ [D.this+' km',D.target?`this week, target ${D.target}`:'this week'],
+ [D.shoe+' km',`shoe, of 800 (${Math.round(D.shoe/8)}%)`],
+ [D.flags.length,D.flags.length===1?'flag this week':'flags this week']
+].map(([b,s])=>`<div class="tile"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+$('flags').innerHTML=D.flags.length?D.flags.map(f=>`<li>${esc(f)}</li>`).join(''):'<li>None.</li>';
+const W=D.weeks;
+const maxKm=Math.max(...W.map(w=>Math.max(w.km,w.target||0)))*1.05;
+$('km').innerHTML=W.map(w=>{const over=w.target&&w.km>w.target;
+ const tip=`Week of ${w.wk}: ${w.km} km`+(w.target?` · target ${w.target}`:'')+(w.now?' · in progress':'');
+ return `<div class="row" data-tip="${esc(tip)}"><span>${esc(w.wk)}</span><div class="bar"><div class="fill${w.now?' now':''}" style="width:${w.km/maxKm*100}%"></div>${w.target?`<div class="tick" style="left:${w.target/maxKm*100}%"></div>`:''}</div><span class="val${over?' over':''}">${w.km}${over?` (${Math.round(w.km/w.target*100)}%)`:''}</span></div>`}).join('');
+const L=W.filter(w=>w.longest);const maxL=Math.max(70,...L.map(w=>w.longest));
+$('long').innerHTML=L.map(w=>{const over=w.longest>55;
+ return `<div class="row" data-tip="${esc(`Week of ${w.wk}: longest run ${w.longest} min`)}"><span>${esc(w.wk)}</span><div class="bar"><div class="fill${w.now?' now':''}" style="width:${w.longest/maxL*100}%"></div><div class="tick" style="left:${55/maxL*100}%"></div></div><span class="val${over?' over':''}">${w.longest} min</span></div>`}).join('');
+$('gym').innerHTML=D.gym.map(g=>{const d=(g.a!=null&&g.b!=null)?g.b-g.a:null;
+ const chg=g.n<2?'baseline':d?`${d>0?'+':''}${+d.toFixed(1)} ${g.unit}`:'held';
+ const cls=d>0?'up':d<0?'down':'';
+ return `<div class="lift"><div class="top"><span>${esc(g.ex)}</span><span class="chg ${cls}">${esc(chg)}</span></div><div class="det">${g.n<2?'':esc(g.fd.slice(5))+' '+esc(g.first)+' → '}${esc(g.ld.slice(5))} ${esc(g.latest)} · score ${esc(g.score)} · ${g.n} session${g.n>1?'s':''}</div></div>`}).join('');
+const tip=$('tip');
+document.addEventListener('pointermove',e=>{const r=e.target.closest('[data-tip]');if(!r){tip.style.opacity=0;return}
+ tip.textContent=r.dataset.tip;tip.style.opacity=1;const x=Math.min(e.clientX+12,innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+}
+</script>
+</body></html>
