@@ -1,6 +1,6 @@
 # Current plan
 
-Updated Fri 18 Dec 2026, 12:25 SGT. Update this file every time a session is logged.
+Updated Sat 19 Dec 2026, 21:20 SGT. Update this file every time a session is logged.
 
 ## Week of 14 Dec: two-game week (Wed night + Sun 20)
 
@@ -13,7 +13,7 @@ Target 12 km (cut on purpose for two games). Planned running ~9 km (Thu ≤2.5 +
 | Wed 16 | **Done:** Upper 2 sets (OHP 5, row 6, farmer 6, push-ups 6, renegade 2 × 20 kg 6). Game 60 min CM, on plan, RPE 5. On/off times, fade point and upper fatigue score not reported |
 | Thu 17 | **Done:** AM easy 20 min (no strap, ~2.5 km est.) · pull-ups 3 × 4, score 6 (hold) · knee raise 3 × 10, score 3. Noon MacRitchie (moved long run, his decision): 30 min, 3.8 km, HR <134 with two uphill walks at 138. Planned 50 min |
 | Fri 18 | **Done (changed in-session):** hip thrust 2 × 8 at 2 × 40 kg (6) · cable knee drive 2 × 8 at 32 kg (6) · hack squat 2 × 12 at 30 kg/side (5, new) · hack squat calf raise 2 × 12 at 30 kg/side (5, replaced seated calf) · Copenhagen skipped. **Evening (unplanned): easy jog 49 min, 5.4 km, avg HR 122, max 134** |
-| Sat 19 | Day before the game: rest, or pull-ups only at the fitness corner, 2 min rest: 3 × 4 if Thu scored ≤7 with no failed rep, else 3 × 3 (third pull-up day; replaces nothing). No run |
+| Sat 19 | **Done (against plan):** easy run 65 min, 7.7 km, max HR 134, RPE 3, ~10:30 AM. Plan was rest or pull-ups; day before the game. Chafing inner thigh/groin both legs |
 | Sun 20 | Game, planned 60 min + shot-distance baseline in the warm-up |
 
 **Tue 15, legs + power (in order):**
@@ -79,6 +79,7 @@ Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km tr
 - 14 Dec: Upper moved to Wed morning (game day, 2 sets); pull-ups moved to Thu with the recovery run; Saturday is a ≤30 min easy run near home.
 - 14 Dec: second leg session added on Fri 18 (light, afternoon, after the long run). Advice was legs on Tue only. (Earlier the same morning he planned to drop the long run; he reversed that and took the advice: 50 min Fri AM, Sat rest or pull-ups.)
 - 14 Dec: optional Sat 19 pull-ups, a third pull-up day; replaces nothing.
+- 19 Dec: 65 min run the day before the game (plan: no run; long-run cap 55; Saturday ≤30 min). Week ended ~20.4 km vs 12 target (170%).
 - 18 Dec: unplanned 49 min evening jog, ~38 h before Sun game (plan: no run Fri; long run ≥48 h before a game).
 - 18 Dec: Friday calf work = hack-squat calf raise (straight knee, trains both calf muscles), replacing the seated calf on Fridays; seated calf stays on Tuesdays (soleus). Quad hack squat and barbell back squat proposed by him; advice: no barbell squat (trap bar covers the heavy bilateral lift); hack squat needs a named replacement before it returns. Superseded 18 Dec: he wants all kept (trap bar, hip thrust, hack squat, seated calf) across two leg days. Proposed split below, from w/c 28 Dec.
 - 18 Dec: light legs changed in-session: knee drive 18 → 32 kg; hack squat added 48 h before a game (replaced nothing); seated calf swapped for hack-squat calf raise; Copenhagen skipped.
@@ -91,6 +92,9 @@ Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km tr
 - 14 Dec: IPPT goal 96 points by end March 2027, planned to the ippt.yctay.com table (advice was the stricter table; after the age-33 correction the gap is one push-up, so the plan aims for 48).
 
 ## Open items
+
+- Week of 14 Dec ran 20.4 km against 12 (three runs of 30–65 min in three days before the game). Deload w/c 21 Dec (12.6 km) stays: do not raise it on the back of this week.
+- Chafing: anti-chafe balm or petroleum jelly on inner thighs, snug liner or compression shorts (not looser), on every run over 40 min.
 
 - Loads after 18 Dec (held through the w/c 21 Dec deload): hip thrust 2 × 40 kg (6, hold) · cable knee drive 32 kg (6, hold; drop if the knee stops coming up fast) · calf: seated calf 45 kg on Tue, hack-squat calf raise 2 × 12 at 30 kg/side on Fri · hack squat: [Guessing] not in evidence.md; decide whether it replaces anything before it returns.
 - Fri 18 session fatigue score.
