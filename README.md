@@ -14,7 +14,7 @@ The permanent record of training from 24 Nov 2026 onward, plus weekly running hi
 | `data/targets.csv` | Weekly km targets |
 | `plan/current.md` | Next sessions with kg, decisions logged as yours, open items |
 | `research/evidence.md` | The research behind each exercise |
-| `scripts/summary.py` | Weekly km, shoe km, load history. Writes `reports/summary.md` |
+| `scripts/summary.py` | Weekly km, shoe km, load history. Writes `reports/summary.md` and, via `scripts/progress.py`, `reports/progress.md` (limit flags, running and gym progress) |
 | `logs/` | Weekly HTML pages, built by Claude from the data |
 
 ## Set up (about 15 minutes)

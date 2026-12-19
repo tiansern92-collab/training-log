@@ -113,10 +113,12 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 ## Workflow: every time he reports anything
 
 1. Append rows to `data/sessions.csv` (one row per session) and `data/lifts.csv` (one row per exercise). Mark estimates as estimates. Games also go in `data/games.csv`.
-2. Run `python3 scripts/summary.py` and use its numbers for weekly km, shoe km and load history.
+2. Run `python3 scripts/summary.py` and use its numbers for weekly km, shoe km and load history. It also writes `reports/progress.md`: **raise every line under "Flags this week" in your reply to Matt** (over target, over +10%, run over cap, easy HR over cap, no HR, no long run). Mileage is only as current as what he has reported.
 3. Apply the load rules and update the next prescriptions in `plan/current.md`. Log any decision he made against advice there.
 4. Update the weekly HTML log `logs/training-log-<week start YYYY-MM-DD>.html`: light warm pastel palette (background #FAF4EC, cards #FFFCF7, lines #EADDCD, text #3D3631, accents sage #4E8C7A, terracotta #C86A5C, green #5E9A5C, sand #B9813F), Barlow font, 480px max width, mobile-first. Structure: the week day by day · session details with kg · results with scores · limits · mileage · open items. Keep it lean.
-5. Commit with a message like `log: 2026-12-11 intervals + upper`.
+5. Commit (including `reports/`) with a message like `log: 2026-12-11 intervals + upper`.
+
+**Weekly refresh:** a scheduled task runs every Monday 7:37 AM SGT in the "Automate mileage and progress tracking" thread: pull `main`, run the summary, commit `reports/` if changed, and post the flags plus a short progress note.
 
 Any new exercise must cite evidence from `research/evidence.md`, or be tagged `[Guessing]` with a reason.
 

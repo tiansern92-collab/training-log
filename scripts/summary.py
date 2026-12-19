@@ -5,6 +5,9 @@ Weekly running km (history file before 30 Nov 2026, sessions.csv after),
 shoe mileage, this week vs target, and load history per exercise.
 Writes reports/summary.md and prints the same text.
 
+Also writes reports/progress.md (flags against limits, running and gym
+progress) via scripts/progress.py.
+
 Usage: python3 scripts/summary.py
 """
 import csv
@@ -115,6 +118,11 @@ def main():
     (ROOT / "reports").mkdir(exist_ok=True)
     (ROOT / "reports" / "summary.md").write_text(text, encoding="utf-8")
     print(text)
+
+    import progress  # same folder
+    prog = progress.build()
+    (ROOT / "reports" / "progress.md").write_text(prog, encoding="utf-8")
+    print("\n" + prog)
 
 
 if __name__ == "__main__":
