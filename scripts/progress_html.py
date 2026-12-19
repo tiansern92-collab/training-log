@@ -17,34 +17,80 @@ ROOT = Path(__file__).resolve().parent.parent
 SHOE_START, SHOE_LIFE = dt.date(2026, 9, 14), 800
 
 
+GROUP = {"gym_lower": "Legs", "gym_strength": "Legs", "gym_power": "Legs", "gym_upper": "Upper",
+         "pullups": "Pull-ups and core"}
+
+
+def measure(r):
+    """(value, unit) for one lift row: heaviest kg, else reps per set, else seconds."""
+    kg = p.load_kg(r["load"])
+    if kg is not None:
+        return kg, "kg"
+    m = re.match(r"\s*(\d+(?:\.\d+)?)\s*(s\b)?", r["reps"] or "")
+    if m:
+        return float(m.group(1)), ("s" if m.group(2) else "reps")
+    return None, ""
+
+
+def verdict(scores):
+    """Next step from CLAUDE.md load rules, on the last two scores."""
+    sc = [num for num in (p.num(x) for x in scores[-2:])]
+    last = sc[-1] if sc else None
+    if last is None:
+        return "No score", "miss"
+    if last >= 8:
+        return "Down 1 step", "down"
+    if last <= 2:
+        return "Up 2 steps", "up"
+    if len(sc) == 2 and sc[0] is not None and sc[0] <= 5 and last <= 5:
+        return "Up 1 step", "up"
+    if last <= 5:
+        return "Can try +1", "up"
+    return "Hold", "hold"
+
+
 def gym_rows():
     hist = defaultdict(list)
     for r in p.read("lifts.csv"):
-        if r["sets"] in ("0", "") or not r["load"] or r["load"] == "not recorded":
+        if r["session"] not in GROUP or r["sets"] in ("0", "") or "not recorded" in r["load"]:
             continue
-        hist[r["exercise"]].append(r)
-    last_any = max(r["date"] for h in hist.values() for r in h)
-    cutoff = (dt.date.fromisoformat(last_any) - dt.timedelta(days=21)).isoformat()
-    out = []
-    for ex, h in sorted(hist.items()):
-        if h[-1]["date"] < cutoff or "Circuit" in ex:
-            continue  # not done in the last 3 weeks of logs
-        start = max((i for i, r in enumerate(h) if re.search(r"baseline|not comparable", r["notes"], re.I)),
-                    default=0)
-        f, l = h[start], h[-1]
-        a, b = p.load_kg(f["load"]), p.load_kg(l["load"])
-        unit = "kg"
-        if a is None or b is None or ("bodyweight" in f["load"] and b is not None):
-            if "bodyweight" in f["load"] and b is not None:
-                a = 0.0
-            else:
-                m = lambda r: re.match(r"\d+", r["reps"] or "")
-                a = float(m(f).group()) if m(f) else None
-                b = float(m(l).group()) if m(l) else None
-                unit = "reps/set"
-        out.append({"ex": ex, "first": f"{f['load']}", "latest": l["load"], "fd": f["date"], "ld": l["date"],
-                    "a": a, "b": b, "unit": unit, "score": l["score"] or "?", "n": len(h) - start})
-    return out
+        v, unit = measure(r)
+        if v is None:
+            continue
+        hist[r["exercise"]].append({"d": r["date"], "v": v, "unit": unit, "load": r["load"], "sets": r["sets"],
+                                    "reps": r["reps"], "score": r["score"], "grp": GROUP[r["session"]],
+                                    "nc": bool(re.search(r"not comparable|baseline", r["notes"], re.I))})
+    last_any = max(x["d"] for h in hist.values() for x in h)
+    cutoff = (dt.date.fromisoformat(last_any) - dt.timedelta(days=14)).isoformat()
+    plan = (ROOT / "plan" / "current.md").read_text(encoding="utf-8").lower()
+    lifts = []
+    for ex, h in hist.items():
+        in_plan = ex.split(" (")[0].lower() in plan
+        if "Wall-drive" in ex or (h[-1]["d"] < cutoff and not in_plan):
+            continue  # dropped from the plan
+        for i in range(1, len(h)):
+            if h[i]["unit"] != h[i - 1]["unit"]:
+                h[i]["nc"] = True
+        v, cls = verdict([x["score"] for x in h])
+        same = [x for x in h if x["unit"] == h[-1]["unit"]]
+        d = same[-1]["v"] - same[0]["v"]
+        u = {"kg": " kg", "s": " s"}.get(h[-1]["unit"], " reps")
+        since = dt.date.fromisoformat(same[0]["d"])
+        change = ("first session" if len(h) == 1 else
+                  f"{d:+g}{u} since {since.day} {since:%b}" if d else f"held since {since.day} {since:%b}")
+        lifts.append({"ex": ex, "grp": h[-1]["grp"], "pts": h, "verdict": v, "vc": cls, "change": change})
+    order = {"Legs": 0, "Upper": 1, "Pull-ups and core": 2}
+    lifts.sort(key=lambda x: (order[x["grp"]], x["ex"]))
+    # session report cards: each gym date, every lift against its previous session
+    cards = defaultdict(list)
+    for ex, h in hist.items():
+        for i, x in enumerate(h):
+            prev = h[i - 1] if i else None
+            ch = None if not prev or prev["unit"] != x["unit"] else x["v"] - prev["v"]
+            cards[(x["d"], x["grp"])].append({"ex": ex, "load": x["load"], "sets": x["sets"], "reps": x["reps"],
+                                              "score": x["score"], "ch": ch, "unit": x["unit"], "first": not prev})
+    sessions = [{"d": d, "grp": g, "rows": rows} for (d, g), rows in sorted(cards.items(), reverse=True)][:8]
+    return lifts, sessions
 
 
 def build():
@@ -62,7 +108,8 @@ def build():
                           "now": wk == p.monday(today)})
     shoe = sum(k for w, k in weeks.items() if w >= SHOE_START)
     this = weeks.get(p.monday(today), 0.0)
-    data = {"weeks": week_data, "gym": gym_rows(), "flags": fl, "shoe": round(shoe, 1),
+    lifts, sessions = gym_rows()
+    data = {"weeks": week_data, "lifts": lifts, "sessions": sessions, "flags": fl, "shoe": round(shoe, 1),
             "this": round(this, 1), "target": targets.get(p.monday(today)),
             "generated": f"{dt.datetime.now(p.SGT):%a %d %b %Y, %H:%M} SGT"}
     tpl = (ROOT / "scripts" / "progress_template.html").read_text(encoding="utf-8")
