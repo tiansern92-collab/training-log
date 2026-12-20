@@ -58,6 +58,10 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 | Sat 26 | Rest (day before game) |
 | Sun 27 | Game 1 pm, planned 60 min |
 
+**20 Dec, his request (pending his choice):** keep an interval session this week by dropping the Thu 24 legs. Advice: no. Sun 20 ran 80 min (rule drops intervals), this is a deload, three games in 8 days already give the high-speed running, and legs are the session he drops most. If he chooses the swap: Thu 24 AM (4 min hard, 3 min jog) and a fixed HR target (174–183) for 3 reps, 10 min warm-up, 5 min cool-down; legs drop; logged as his decision.
+
+**20 Dec, his request: 30 km a week of easy running.** Direction agreed (easy volume builds the aerobic base); speed not. ≤10% rule path, only if each week is completed: 28 Dec 18 · 4 Jan 19.8 · 11 Jan 21.8 · 18 Jan deload ~15 · 25 Jan 24 · 1 Feb 26.4 · 8 Feb 29 · 15 Feb deload ~20 · 22 Feb 30. Getting there needs the ≤40 min run cap reviewed (about 5–6 runs a week at 8:30/km otherwise).
+
 Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km trial Thu 31 Dec (only if Sun 27 ≤60 min) · repeat sprints. From w/c 28 Dec: straight-leg raise replaces knee raise; trap bar → bar + 30 kg/side; IPPT block starts. (OHP 17.5 kg step void: OHP replaced by landmine press 18 Dec.)
 
 ## Decisions logged as his (against or outside advice)
