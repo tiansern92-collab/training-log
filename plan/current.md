@@ -51,12 +51,12 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 | Day | Session |
 |---|---|
 | Mon 21 | Between games: rest, or easy ≤20 min, cap 138. No pull-ups (failed 3 × 4 on Sun 20, back-to-back day, game Tue). No knee raises (day before a game) |
-| Tue 22 | Game 5:30 pm, planned 60 min. Nothing else |
+| Tue 22 | AM: pull-ups 3 × 4, 2 min rest, fitness corner, no knee raises (game day). Game 5:30 pm, planned 60 min |
 | Wed 23 | Easy run 7.7 km (~65 min), HR below 134, flat, any time (his decision 20 Dec; day after game, over 55 min cap). Upper moved to Fri (20 Dec) |
-| Thu 24 | Legs + power, SAFRA AM, 2 sets (the one hard session): trap bar 5 at bar + 25 kg/side + broad jump × 3 · hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg (Fri 18 failed rep → 40 kg) · Copenhagen 2 × 30 s. No run. No Nordic (Sun game ~3 days away) |
-| Fri 25 | Easy run 7.7 km (~65 min), HR below 134, finish by 1 pm (his decision 20 Dec; over 55 min cap) → Upper at SAFRA, 2 sets, loads held (moved from Wed, 20 Dec): landmine press 2 × 8 each at bar + 5 kg · single-arm row 30 kg · farmer 2 × 25 kg · push-ups 2 × 22, stop 2 reps short (IPPT 29 Dec) · renegade 2 × 20 kg → pull-ups 3 × 4 paired with hanging knee raise 3 × 10 at the fitness corner. Christmas: check SAFRA hours; closed → Upper drops |
+| Thu 24 | Legs + power, SAFRA AM, 2 sets (the one hard session): trap bar 5 at bar + 25 kg/side + broad jump × 3 · hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg (Fri 18 failed rep → 40 kg) · Copenhagen 2 × 30 s. No run. No Nordic (Sun game ~3 days away) → pull-ups 3 × 4 paired with hanging knee raise 3 × 10 at the fitness corner (moved from Fri, 20 Dec) |
+| Fri 25 | Easy run 7.7 km (~65 min), HR below 134, finish by 1 pm (his decision 20 Dec; over 55 min cap) → Upper at SAFRA, 2 sets, loads held (moved from Wed, 20 Dec): landmine press 2 × 8 each at bar + 5 kg · single-arm row 30 kg · farmer 2 × 25 kg · push-ups 2 × 22, stop 2 reps short (IPPT 29 Dec) · renegade 2 × 20 kg (no pull-ups: moved to Thu). Christmas: check SAFRA hours; closed → Upper drops |
 | Sat 26 | Rest (day before game) |
-| Sun 27 | Game 1 pm, planned 60 min |
+| Sun 27 | Game 1 pm, planned 60 min → pull-ups 3 × 4 after the game, no knee raises |
 
 **20 Dec, his request (pending his choice):** keep an interval session this week by dropping the Thu 24 legs. Advice: no. Sun 20 ran 80 min (rule drops intervals), this is a deload, three games in 8 days already give the high-speed running, and legs are the session he drops most. If he chooses the swap: Thu 24 AM (4 min hard, 3 min jog) and a fixed HR target (174–183) for 3 reps, 10 min warm-up, 5 min cool-down; legs drop; logged as his decision.
 
@@ -68,7 +68,7 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 
 **Cool-down after every run, gym session and game (20 Dec, his request), ~5 min:** 2 min easy walk/jog · half-kneeling hip flexor 30 s each · standing hamstring (heel on low step) 30 s each · wall calf, knee straight, 30 s each · side lunge groin stretch 30 s each (gentle after games). Evidence: stretching does not speed recovery (Afonso 2021 meta-analysis); kept for comfort. Recovery = sleep, protein/food, game minutes.
 
-**Pull-ups 3 days a week from 4 Jan (his request, 20 Dec):** Sun, Tue, Thu (his choice, 20 Dec). Sun: pull-ups only, after the game (no knee raises). Tue and Thu: paired with hanging knee raise / leg raise, 2 min between pull-up sets. Replaces the Mon pull-up day. Third day replaces nothing; legs come first.
+**Pull-ups 3 days a week, starting this week (his request, 20 Dec; moved forward from 4 Jan):** Sun, Tue, Thu (his choice, 20 Dec). Sun: pull-ups only, after the game (no knee raises). Tue and Thu: paired with hanging knee raise / leg raise, 2 min between pull-up sets. Replaces the Mon pull-up day. Third day replaces nothing; legs come first.
 
 **VO2max priority from 4 Jan (his request, 20 Dec):** polarized model: easy volume (≤138) rising ≤10%/week toward 30 km (path above) + one hard aerobic session a week, protected first. Thursday (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps through 11 Jan; after 25 Jan: every week (his choice, 20 Dec; advice was alternate weeks with IPPT pace reps). IPPT 400 m / 1 km / race-pace reps dropped; deloads, 21 Jan time trial and 15 Mar taper unchanged. Biggest threat: games over 60 min drop the Thursday session (6 of last 10 over). Measure: 2.4 km at IPPT 29 Dec → time trial Thu 21 Jan → monthly. Evidence: Helgerud 2001/2007, Stöggl 2014 (research thread, 20 Dec).
 
