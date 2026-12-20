@@ -74,6 +74,11 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 
 **Muscle-group check for w/c 4 Jan (20 Dec, from reports/progress.html):** flat = hamstrings, core, arms and grip. Hamstrings: only 1 session in 14 days (single-leg RDL, dropped 16 Dec) → Nordic 2 × 3 moves to straight after the trap bar/broad jump pair in Leg A (done fresh), plus Friday hamstring bridge. Core: Copenhagen and knee raise flat at scores 6 and 3 → knee raise becomes straight-leg raise (from 28 Dec) and overhead sit-up added Wed; Copenhagen holds by rule (score 6). Arms and grip: farmer hold flat at score 6 (holding by rule); not a goal, no extra emphasis.
 
+**Tendon work from w/c 4 Jan (his choice, 20 Dec; speed block), ~8 min on both leg days, using existing calf slots plus warm-up time:**
+- Tue (Leg A): low pogo hops 2 × 20 contacts, stiff ankles, small and quick, in the warm-up (replaces 2 min of jog) · seated calf (bent knee) 3 × 8 at 45 kg, 2 s up, 1 s pause, 3 s down (replaces 2 × 10; load by the usual rules).
+- Fri (Leg B): low pogo hops 2 × 20 contacts in the warm-up · hack-squat calf raise (straight knee) 3 × 8 at 30 kg/side, same tempo (replaces 2 × 12).
+- No extra session; Achilles or calf pain 3/10+ → skip pogo hops that day. `[Likely Inference]`: heavy slow calf loading and low-amplitude hops build tendon stiffness; no study in this file yet.
+
 ## Decisions logged as his (against or outside advice)
 
 - 20 Dec: two 7.7 km easy runs (~65 min each) on Wed 23 and Fri 25 in the deload week (advice: Fri up to 55 min, Wed ≤20 min). Over the 55 min cap; Wed is the day after the Tue game; week ~15.4 km vs 10 target, 4 days before the scored IPPT. Safety: HR under 134, flat, strap on, anti-chafe; Mon no run; Fri done by 1 pm; heavy legs or any pain → stop at 40 min.
