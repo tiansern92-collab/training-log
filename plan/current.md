@@ -66,6 +66,10 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 
 Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days before Sun 3 Jan game). Only knee-flexion hamstring exercise in the plan; never done yet (held since 10 Dec). His reason (20 Dec): sprint without straining a hamstring · repeat sprints (not Tue 29: IPPT test). From w/c 28 Dec: straight-leg raise replaces knee raise; trap bar → bar + 30 kg/side; IPPT block starts. (OHP 17.5 kg step void: OHP replaced by landmine press 18 Dec.)
 
+**Cool-down after every run, gym session and game (20 Dec, his request), ~5 min:** 2 min easy walk/jog · half-kneeling hip flexor 30 s each · standing hamstring (heel on low step) 30 s each · wall calf, knee straight, 30 s each · side lunge groin stretch 30 s each (gentle after games). Evidence: stretching does not speed recovery (Afonso 2021 meta-analysis); kept for comfort. Recovery = sleep, protein/food, game minutes.
+
+**Pull-ups 3 days a week from 4 Jan (his request, 20 Dec):** days pending his choice (advice Sun/Tue/Thu; Sun pull-ups only, Tue/Thu paired with knee raises). Third day replaces nothing; legs come first.
+
 ## Decisions logged as his (against or outside advice)
 
 - 20 Dec: weighted lateral lunge replaces the lateral bound-and-stick in Leg A from w/c 4 Jan. Advice was no change: no injury-prevention trial for it; Copenhagen covers the groin (Harøy 2019, 41% fewer groin problems). Watch groin load.
