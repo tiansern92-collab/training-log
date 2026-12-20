@@ -2,7 +2,24 @@
 
 Written 20 Dec 2026 (SGT). Data for the dashboard: `research/elite-benchmarks.csv` (one row per metric; logging threads update `matt_value` and `matt_date` after each test).
 
-## The answer first
+## Tracked list (cut to 8 on 20 Dec, Matt's request)
+
+`research/elite-benchmarks.csv` now holds only these. Dropped from tracking: VO2max (duplicates 2.4 km), countermovement jump, half squat, Nordic force (no device). The tables below stay as reference.
+
+| Group | Marker | Pro / target | Source type |
+|---|---|---|---|
+| Anaerobic | Repeat sprint 6 × 20 m total | 17.8–19.3 s | Published pro data |
+| Anaerobic | 20 m sprint (best rep of that set) | 2.75 s | Published pro data |
+| Running | 2.4 km | ~8:46 (converted) | Published pro data, converted |
+| Running | Yo-Yo IR1 | 2,245 m | Published pro data |
+| Strength | Pull-ups | 3 × 10 | Matt's target; no pro norm |
+| Strength | Bench press | 100 kg × 5–10 | Matt's target; elite-league mean 1RM is 79.9 kg (Wisløff 1998) |
+| Strength | Push-ups | 6 × 25 | Matt's target; no pro norm |
+| Strength | Trap bar deadlift 1RM ÷ body weight | 2.24 (half squat proxy) | Advisor pick, pending his decision |
+
+`[Certain]` His three strength markers are all upper body, and none has a published football norm. 100 kg × 5 (≈113 kg 1RM by Epley) is about 40% above the Norwegian elite-league mean bench 1RM ([Wisløff 1998](https://pubmed.ncbi.nlm.nih.gov/9526895/)). The trap bar row is the only leg marker.
+
+## The answer first (original 8-measure review)
 
 - **Only one of eight benchmarks has a number for Matt.** We cannot say how close he is to professional standard on sprint, repeat sprint, jump, strength or hamstring force, because none has been tested. The gap is in measurement, not only fitness.
 - **Aerobic: about 1.5 minutes behind the pro median on 2.4 km.** `[Likely Inference]` His 10:21 (11 Apr 2026) converts to an estimated VO2max of ~50 ml/kg/min. The median senior professional measures 58.3, which converts to ~8:46. His IPPT target of 9:30 (~54) closes about half that gap.
