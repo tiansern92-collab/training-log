@@ -34,3 +34,4 @@ Not yet checked: evidence for the ≤10% weekly ramp rule and the score-based lo
 | Arm swing in sprinting | 2 | Gait & Posture 2022 (SMU): sprinting with arms restricted slowed 30 m by 0.08 s (~1.6%) | https://www.smu.edu/news/research/arm-movement-and-running-speed | Arms matter a little; legs drive speed |
 | A-march / A-skip drills | 2 | No direct transfer study found: coaching practice | — | `[Guessing]`: 3 min in the warm-up, replaces jog time |
 | Overhead DB sit-up | 5 (IPPT sit-ups) | No study found: specificity only | — | `[Guessing]`: added 20 Dec (his request), Wed Upper from 4 Jan |
+| Single-leg hamstring bridge | Injury prevention | No transfer study found; low soreness, so it fits ~44 h before a game. The Nordic stays the evidence-backed hamstring exercise (van Dyk 2019) | — | `[Guessing]`: added 20 Dec, Leg B from 4 Jan |
