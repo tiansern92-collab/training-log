@@ -37,7 +37,40 @@ The plan is built for football: short sprints, recovery between sprints, change 
 4. Conclusion: Hyrox training would help one of Matt's five goals (aerobic base) and the IPPT 2.4 km. It would do nothing for the two goals ranked above it (repeat sprints, speed and change of direction).
 5. Weak point: the Hyrox evidence comes from one study of 11 people. Stations may matter more for faster athletes.
 
-CrossFit adds Olympic lifting and gymnastics skill, which football does not use. Its useful parts (aerobic capacity, squat strength) are already in the plan.
+CrossFit adds Olympic lifting and gymnastics skill, which football does not use. Its useful parts (aerobic capacity, squat strength) are already in the plan. Fuller CrossFit analysis in section 2b.
+
+## 2b. CrossFit in more depth (added 20 Dec, Matt's follow-up)
+
+### How CrossFit assesses fitness
+- **Its definition.** CrossFit names 10 general physical skills: cardiovascular/respiratory endurance, stamina, strength, flexibility, power, speed, coordination, agility, balance, accuracy. It claims to train all 10 equally, and defines fitness as broad work capacity rather than one quality. `[Certain]` on the list: https://crossfit.com/essentials/what-is-fitness-lecture-10-physical-skills
+- **Benchmark workouts** (repeat them, compare your time):
+  - Fran: 21-15-9 thrusters (43 kg men) and pull-ups, for time. `[Certain]` https://www.crossfit.com/essentials/crossfit-15-benchmarks
+  - Grace: 30 clean and jerks at 61 kg, for time. `[Certain]` same link
+  - Helen: 3 rounds of 400 m run, 21 kettlebell swings, 12 pull-ups. `[Certain]` same link
+  - Murph: 1.6 km run, 100 pull-ups, 200 push-ups, 300 air squats, 1.6 km run, 9 kg vest. `[Likely Inference]`: standard prescription from memory; CrossFit's page is https://www.crossfit.com/benchmark/murph
+  - Also lifts (back squat, deadlift, clean and jerk, snatch), max pull-ups, 5 km run, 400 m sprint. `[Certain]` same benchmarks link
+- **The Open** (the competitive test): a few workouts released one a week (3 in 2026), not known in advance, scored against everyone worldwide; your rank in each workout is added up. `[Certain]` on 3 workouts and ~254,000 entrants (https://en.wikipedia.org/wiki/2026_CrossFit_Games); `[Likely Inference]` on the rank-sum scoring, from general knowledge of the format.
+
+### Which of the 10 skills football uses `[Likely Inference]`
+| Skill | Football need | How CrossFit tests it | Match? |
+|---|---|---|---|
+| Speed, agility (accelerate, stop, turn over 5–20 m) | Top need (goals 1–2) | Barely: no change of direction, rare short sprints | Poor |
+| Power | High: jumps, striking, first steps | Olympic lifts, box jumps | Partial: trains power, but not in the running movement |
+| Cardiovascular endurance, stamina | High: recover between sprints, no fade at 40 min | Core of most workouts | Good |
+| Strength (legs) | Moderate: shot power, injury resistance | Squats, deadlifts | Good |
+| Strength (upper body), gymnastics | Low; not one of his goals | Pull-ups, muscle-ups, handstand push-ups: a large share of scores | Poor (time spent on skills football does not use) |
+| Coordination, balance, accuracy | High, but football-specific (ball, opponent) | Barbell and gymnastics skill | Poor: skill does not transfer across tasks |
+| Flexibility | Low–moderate | Movement range for lifts | Neutral |
+Reasoning: premise 1, football performance is set mainly by short sprints, change of direction and repeat-sprint recovery (Gualtieri 2023). Premise 2, CrossFit scores are set mainly by body fat, aerobic capacity, whole-body strength and skill experience (Meier 2023). Overlap = aerobic capacity and leg strength. Weak point: CrossFit workouts vary, so some (short sprint-and-jump workouts) would overlap more.
+
+### Is there a link to football performance?
+Two separate questions, with different answers:
+1. **Does a good CrossFit score predict a good footballer?** No study found. Correlation unknown. `[Certain]` that I found none; any figure would be `[Guessing]`.
+2. **Does CrossFit-style training make footballers fitter?** Some evidence yes, in amateurs.
+   - Haghighi et al. 2026, *Journal of Human Kinetics*, RCT, 24 amateur male players aged 18–31, 6 pre-season weeks. Replacing 3 football sessions a week with high-intensity functional training (lifts, pull-ups, interval running) improved 20 m sprint (−4.7% vs −1.1%), estimated VO2max (+15% vs +3.7%), squat and bench, and a dribbling test, versus football training alone. Change of direction (T-test) and repeated-sprint power did not differ between groups. `[Certain]` https://jhk.termedia.pl/The-Impact-of-a-High-Intensity-Functional-Training-Program-on-Athletic-Performance,202312,0,2.html Limits: small, not blinded, short.
+   - Yang et al. 2026, *Frontiers in Physiology*, meta-analysis of 10 RCTs (260 players, mostly youth) on "functional training" in general: better linear sprint (g = −1.00) and planned change of direction (g = −0.72). Only one of the 10 trials was CrossFit-style; the rest were TRX, bodyweight and functional strength work. `[Certain]` https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1951674/full
+
+What this means for Matt `[Likely Inference]`: premise, the control groups did football only, with no strength or interval work. Matt already does structured strength, intervals and sprints. So the gain in these trials is most likely from adding any structured strength and conditioning, not from CrossFit as such, and Matt has already banked most of it. Weak point: no trial has compared CrossFit-style training against a football-specific strength and sprint plan like his.
 
 ## 3. Peak performance
 
