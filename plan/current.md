@@ -14,7 +14,7 @@ Target 12 km (cut on purpose for two games). Planned running ~9 km (Thu ≤2.5 +
 | Thu 17 | **Done:** AM easy 20 min (no strap, ~2.5 km est.) · pull-ups 3 × 4, score 6 (hold) · knee raise 3 × 10, score 3. Noon MacRitchie (moved long run, his decision): 30 min, 3.8 km, HR <134 with two uphill walks at 138. Planned 50 min |
 | Fri 18 | **Done (changed in-session):** hip thrust 2 × 8 at 2 × 40 kg (6) · cable knee drive 2 × 8 at 32 kg (6) · hack squat 2 × 12 at 30 kg/side (5, new) · hack squat calf raise 2 × 12 at 30 kg/side (5, replaced seated calf) · Copenhagen skipped. **Evening (unplanned): easy jog 49 min, 5.4 km, avg HR 122, max 134** |
 | Sat 19 | **Done (against plan):** easy run 65 min, 7.7 km, max HR 134, RPE 3, ~10:30 AM. Plan was rest or pull-ups; day before the game. Chafing inner thigh/groin both legs |
-| Sun 20 | **Done:** game 80 min (60 CM + 20 CB), over the 60-min plan. RPE, on/off times, fade point not reported |
+| Sun 20 | **Done:** game 80 min (60 CM + 20 CB), over the 60-min plan. created 2 of the team's 4 chances. RPE and HR not tracked (he finds it a burden); fade point not reported |
 
 **Tue 15, legs + power (in order):**
 1. Pair × 2 rounds: trap bar deadlift 5 reps at bar + 25 kg per side → ~60 s → broad jump × 3 (not measured, his decision) → rest 3 min.
@@ -87,6 +87,7 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 - 14 Dec: Upper moved to Wed morning (game day, 2 sets); pull-ups moved to Thu with the recovery run; Saturday is a ≤30 min easy run near home.
 - 14 Dec: second leg session added on Fri 18 (light, afternoon, after the long run). Advice was legs on Tue only. (Earlier the same morning he planned to drop the long run; he reversed that and took the advice: 50 min Fri AM, Sat rest or pull-ups.)
 - 14 Dec: optional Sat 19 pull-ups, a third pull-up day; replaces nothing.
+- 20 Dec: he does not track game RPE/HR (admin burden); reports chances created instead. Ask for RPE + fade minute only.
 - 20 Dec: game 80 min against a 60-min plan (6th of the last 10 over).
 - 19 Dec: 65 min run the day before the game (plan: no run; long-run cap 55; Saturday ≤30 min). Week ended ~20.4 km vs 12 target (170%).
 - 18 Dec: unplanned 49 min evening jog, ~38 h before Sun game (plan: no run Fri; long run ≥48 h before a game).

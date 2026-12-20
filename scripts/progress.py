@@ -143,6 +143,39 @@ def gym_table():
     return rows
 
 
+def hr_sessions():
+    """Long runs and quality runs (intervals, hills, sprints) with HR, pace and reps."""
+    long, quality = [], []
+    for r in read("sessions.csv"):
+        t = r["type"]
+        if t not in ("run_long", "run_intervals", "run_hills", "run_sprints") or r["status"] == "skipped":
+            continue
+        mins, km = num(r["duration_min"]), num(r["distance_km"])
+        row = {"d": r["date"], "type": t.replace("run_", ""), "min": mins, "km": km,
+               "pace": pace(mins, km) if r["distance_estimate"] != "yes" else "",
+               "avg": num(r["avg_hr"]), "max": num(r["max_hr"]), "notes": r["notes"]}
+        if t == "run_long":
+            long.append(row)
+        else:
+            reps = lambda s: int(m.group(1)) if (m := re.match(r"\s*(\d+)\s*x", s or "")) else None
+            row["reps"], row["plan"] = reps(r["done"]), reps(r["planned"])
+            z = re.search(r"time 174\+ (\d+:\d+)", r["notes"])
+            row["zone"] = z.group(1) if z else ""
+            quality.append(row)
+    return long, quality
+
+
+def hr_tables():
+    long, quality = hr_sessions()
+    hr = lambda v: f"{v:g}" if v else "no HR"
+    out = ["| Date | Time | Pace | Avg HR | Max HR |", "|---|---:|---|---:|---:|"]
+    out += [f"| {r['d'][5:]} | {r['min']:g} min | {r['pace'] or '–'} | {hr(r['avg'])} | {hr(r['max'])} |" for r in long]
+    out += ["", "| Date | Session | Reps done / plan | Max HR | Time at 174+ |", "|---|---|---:|---:|---:|"]
+    out += [f"| {r['d'][5:]} | {r['type']} | {r['reps'] or '?'} / {r['plan'] or '?'} | {hr(r['max'])} | "
+            f"{r['zone'] or '–'} |" for r in quality]
+    return out
+
+
 def build(today=None):
     today = today or dt.datetime.now(SGT).date()
     all_runs = runs()
@@ -155,6 +188,10 @@ def build(today=None):
     out += ["", "## Running, last 8 weeks", "",
             "Easy pace and HR use measured easy and long runs only (no estimates).", ""]
     out += running_table(all_runs, weeks)
+    out += ["", "## Long runs and quality runs: HR", "",
+            "Long-run cap: avg under 138. Interval target: 174–183. Progress = same HR at a faster pace, "
+            "more time at 174+.", ""]
+    out += hr_tables()
     out += ["", "## Gym: first vs latest load", "",
             "Counted from the last row marked 'new baseline' or 'not comparable'. s = score.", ""]
     out += gym_table()

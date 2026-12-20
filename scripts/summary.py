@@ -123,6 +123,12 @@ def main():
     prog = progress.build()
     (ROOT / "reports" / "progress.md").write_text(prog, encoding="utf-8")
     print("\n" + prog)
+    import hashlib
+    h = hashlib.sha256()
+    for f in sorted(DATA.glob("*.csv")) + [ROOT / "research" / "elite-benchmarks.csv"]:
+        if f.exists():
+            h.update(f.read_bytes())
+    (ROOT / "reports" / "data-hash.txt").write_text(h.hexdigest() + "\n", encoding="utf-8")
     import progress_html
     (ROOT / "reports" / "progress.html").write_text(progress_html.build(), encoding="utf-8")
 

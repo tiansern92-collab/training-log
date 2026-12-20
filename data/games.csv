@@ -1,9 +1,9 @@
-date,minutes_played,positions,rpe,avg_hr,max_hr,fade_point,notes
-2026-11-08,40,CM,7,,,,
-2026-11-15,70,AM/ST/LW,5,161,186,,Over plan
-2026-11-22,60,CM,,,,,Knock
-2026-11-29,60,CM,4,,,,No HR file
-2026-12-06,60,ST/CAM/ST/CM,5,151,180,,First reported 70; two teams; 3 goals; Polar time 174+ 10:32
-2026-12-13,80,CB,,,,,Over plan; day after RPE 8 circuit; Thu 17 intervals drop
-2026-12-16,60,CM,5,,,,Wed night 11-a-side; on plan; not much sprinting; game 1 of 2 this week
-2026-12-20,80,CM/CB,,,,,Sun 11-a-side; 60 CM + 20 CB; over 60-min plan; after 20.4 km week; game 2 of 2; next week interval/time trial drops
+date,minutes_played,positions,rpe,avg_hr,max_hr,fade_point,chances_created,team_chances,notes
+2026-11-08,40,CM,7,,,,,,
+2026-11-15,70,AM/ST/LW,5,161,186,,,,Over plan
+2026-11-22,60,CM,,,,,,,Knock
+2026-11-29,60,CM,4,,,,,,No HR file
+2026-12-06,60,ST/CAM/ST/CM,5,151,180,,,,First reported 70; two teams; 3 goals; Polar time 174+ 10:32
+2026-12-13,80,CB,,,,,,,Over plan; day after RPE 8 circuit; Thu 17 intervals drop
+2026-12-16,60,CM,5,,,,,,Wed night 11-a-side; on plan; not much sprinting; game 1 of 2 this week
+2026-12-20,80,CM/CB,,,,,2,4,Sun 11-a-side; 60 CM + 20 CB; full game; created 2 of the team's 4 chances; RPE and HR not tracked (his choice); over 60-min plan; after 20.4 km week; game 2 of 2; next week interval/time trial drops
