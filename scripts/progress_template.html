@@ -74,7 +74,7 @@ details{font-size:12px;color:var(--mute);margin-top:6px}details p{margin:4px 0;o
 <h1 id="head">Training progress</h1>
 <p class="sub" id="gen"></p>
 <div class="tiles" id="tiles"></div>
-<section><h2>Muscle groups, head to toe</h2><p class="note">Load: average change in load (or reps) since the first completed session of each lift (a session with a failed rep is not counted as the start). Elite: your tested result as a share of the elite mark; grey means not tested. Dots: gym sessions in the last 14 days.</p><div id="mg"></div></section>
+<section><h2>Muscle groups, head to toe</h2><p class="note">Load: average change in load (or reps) since the first completed session of each lift (a session with a failed rep is not counted as the start). Elite: your tested result as a share of the elite mark; grey means not tested. Dots: gym sessions in the last 14 days. Focus = a lower-body or core group trained on fewer than 2 gym days in 14, or up 5% or less; the next week's plan leans on it.</p><div id="mg"></div></section>
 <section><h2>Flags this week</h2><ul class="flags" id="flags"></ul></section>
 <section><h2>Against elite footballers</h2><p class="note" id="bnote">Each line runs from worse (left) to better (right). Dot = you; ticks = recreational and elite. % = your result as a share of the elite mark. Open "Source and notes" for the evidence.</p><div id="bench"></div></section>
 <section><h2>Weekly running km</h2><p class="note">Runs only; games excluded. Black tick = target. Red figure = over target.</p><div id="km"></div>
@@ -139,10 +139,10 @@ $('mg').innerHTML=D.muscles.map(m=>{const c=m.change;const w=c==null?0:Math.min(
  const e=m.elite;const etxt=m.bench.length?(e==null?'not tested':Math.round(e*100)+'% of elite'):'no marker';
  const due=[m.due?`${m.due} due up`:'',m.down?`${m.down} due down`:''].filter(Boolean).join(' · ');
  const tip=`${m.g}: ${m.lifts} lift${m.lifts===1?'':'s'}; load ${lab} (avg of ${m.nchg}); ${m.sessions} gym days in 14 d${m.bench.length?'; markers: '+m.bench.map(b=>b.metric+(b.pos==null?' (not tested)':' '+Math.round(b.pos*100)+'%')).join(', '):''}`;
- return `<div class="mg" data-tip="${esc(tip)}"><div class="top"><b>${esc(m.g)}</b><span class="dots" aria-label="${m.sessions} sessions in 14 days">${Array.from({length:6},(_, i)=>`<i class="${i<m.sessions?'on':''}"></i>`).join('')}</span></div>
+ return `<div class="mg" data-tip="${esc(tip)}"><div class="top"><b>${esc(m.g)}${m.focus?' <span class="pill down" style="font-size:11px;vertical-align:2px">Focus</span>':''}</b><span class="dots" aria-label="${m.sessions} sessions in 14 days">${Array.from({length:6},(_, i)=>`<i class="${i<m.sessions?'on':''}"></i>`).join('')}</span></div>
  <div class="row"><span>Load</span><div class="bar"><div class="fill${c!=null&&c<0?' neg':''}" style="width:${w}%"></div></div><span class="val">${esc(lab)}</span></div>
  <div class="row"><span>Elite</span><div class="bar"><div class="fill" style="width:${e==null?0:Math.min(100,e*100)}%"></div>${m.bench.length?'<div class="tick" style="left:calc(100% - 2px)"></div>':''}</div><span class="val">${esc(etxt)}</span></div>
- ${due?`<div class="det" style="font-size:12px;color:var(--mute)">${esc(due)}</div>`:''}</div>`}).join('');
+ ${due||m.focus?`<div class="det" style="font-size:12px;color:var(--mute)">${esc([m.focus?'Focus: '+m.focus:'',due].filter(Boolean).join(' · '))}</div>`:''}</div>`}).join('');
 const fmt=v=>+(+v).toFixed(1);
 let grp='';
 $('lifts').innerHTML=D.lifts.map(l=>{const mx=Math.max(...l.pts.map(x=>x.v))||1;

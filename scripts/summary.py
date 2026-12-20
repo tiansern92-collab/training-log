@@ -131,6 +131,11 @@ def main():
     (ROOT / "reports" / "data-hash.txt").write_text(h.hexdigest() + "\n", encoding="utf-8")
     import progress_html
     (ROOT / "reports" / "progress.html").write_text(progress_html.build(), encoding="utf-8")
+    focus = progress_html.focus_lines()
+    extra = "\n## Focus groups for next week's plan\n\n" + ("\n".join(f"- {x}" for x in focus) or "- None.") + "\n"
+    with open(ROOT / "reports" / "progress.md", "a", encoding="utf-8") as fh:
+        fh.write(extra)
+    print(extra)
 
 
 if __name__ == "__main__":

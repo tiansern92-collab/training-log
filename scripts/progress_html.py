@@ -23,6 +23,8 @@ GROUP = {"gym_lower": "Legs", "gym_strength": "Legs", "gym_power": "Legs", "gym_
 
 MUSCLES = ["Shoulders", "Chest", "Back", "Arms and grip", "Core", "Hips and glutes", "Quads", "Hamstrings",
            "Calves", "Other"]
+# Lower body and core only: upper body is not a goal (CLAUDE.md), so it is never pushed up the plan.
+FOCUS_GROUPS = ["Core", "Hips and glutes", "Quads", "Hamstrings", "Calves"]
 MUSCLE_KEYS = [  # first match wins; checked in order against the lowercased exercise name
     ("overhead press", "Shoulders"), ("landmine press", "Shoulders"), ("shoulder", "Shoulders"),
     ("push-up", "Chest"), ("bench", "Chest"),
@@ -60,7 +62,14 @@ def muscle_groups(lifts, bench, today):
                 changes.append((same[-1]["v"] - same[0]["v"]) / same[0]["v"])
         dates = {x["d"] for l in ls for x in l["pts"] if x["d"] >= since}
         tested = [b for b in bs if b["pos"] is not None]
-        out.append({"g": g, "lifts": len(ls), "change": sum(changes) / len(changes) if changes else None,
+        avg = sum(changes) / len(changes) if changes else None
+        focus = ""
+        if g in FOCUS_GROUPS:
+            if len(dates) < 2:
+                focus = f"trained on {len(dates)} gym day{'s' if len(dates) != 1 else ''} in 14 days"
+            elif avg is not None and avg <= 0.05:
+                focus = f"load {avg:+.0%} since start"
+        out.append({"focus": focus, "g": g, "lifts": len(ls), "change": sum(changes) / len(changes) if changes else None,
                     "nchg": len(changes), "sessions": len(dates),
                     "due": sum(1 for l in ls if l["vc"] == "up"), "down": sum(1 for l in ls if l["vc"] == "down"),
                     "bench": [{"metric": b["metric"], "pos": b["pos"]} for b in bs],
@@ -168,6 +177,12 @@ def games():
                     "cc": p.num(r.get("chances_created")), "tc": p.num(r.get("team_chances")),
                     "rpe": r["rpe"]})
     return out
+
+
+def focus_lines():
+    today = dt.datetime.now(p.SGT).date()
+    lifts, _ = gym_rows()
+    return [f"{m['g']}: {m['focus']}" for m in muscle_groups(lifts, benchmarks(), today) if m["focus"]]
 
 
 def build():

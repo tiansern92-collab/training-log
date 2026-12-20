@@ -1,5 +1,5 @@
 # Progress report
-Generated Sun 20 Dec 2026, 18:19 SGT
+Generated Sun 20 Dec 2026, 18:24 SGT
 
 ## Flags this week
 
@@ -70,3 +70,8 @@ Counted from the last row marked 'new baseline' or 'not comparable'. s = score.
 | Step-up + knee drive | 12-01 3×8 each 2 x 20 kg (s5) | 12-08 2×8 each 2 x 20 kg (s6) | held | 2 |
 | Trap bar deadlift | 12-10 2×5 bar + 20 kg per side (s5) | 12-15 2×5 bar + 25 kg per side (s3) | +5 kg | 2 |
 | Wall-drive hold | 12-01 3×5 s each leg bodyweight (s1) | 12-08 2×5 s each leg bodyweight (s2) | held | 2 |
+
+## Focus groups for next week's plan
+
+- Core: load +0% since start
+- Hamstrings: trained on 1 gym day in 14 days
