@@ -68,7 +68,7 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 
 **Cool-down after every run, gym session and game (20 Dec, his request), ~5 min:** 2 min easy walk/jog · half-kneeling hip flexor 30 s each · standing hamstring (heel on low step) 30 s each · wall calf, knee straight, 30 s each · side lunge groin stretch 30 s each (gentle after games). Evidence: stretching does not speed recovery (Afonso 2021 meta-analysis); kept for comfort. Recovery = sleep, protein/food, game minutes.
 
-**Pull-ups 3 days a week from 4 Jan (his request, 20 Dec):** days pending his choice (advice Sun/Tue/Thu; Sun pull-ups only, Tue/Thu paired with knee raises). Third day replaces nothing; legs come first.
+**Pull-ups 3 days a week from 4 Jan (his request, 20 Dec):** Sun, Tue, Thu (his choice, 20 Dec). Sun: pull-ups only, after the game (no knee raises). Tue and Thu: paired with hanging knee raise / leg raise, 2 min between pull-up sets. Replaces the Mon pull-up day. Third day replaces nothing; legs come first.
 
 ## Decisions logged as his (against or outside advice)
 
