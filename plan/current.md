@@ -68,6 +68,8 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 
 ## Decisions logged as his (against or outside advice)
 
+- 20 Dec: single-arm DB row becomes chest-supported single-arm row on an incline bench (30–45°), from w/c 4 Jan, 2 × 10 at 22.5 kg (start load [Guessing]; was 30 kg free-standing, score 6). His request from a video; the clip's chapter is "Shoulder Stability", so it may show a raise, not a row.
+
 - 20 Dec: overhead DB sit-up (from lying flat, sit up with one DB held overhead) added to Wed Upper from w/c 4 Jan as an add-on, 2 × 10 at 5 kg (start load [Guessing]); replaces nothing (rule: anything added names what it replaces; advice was to replace the farmer hold). Farmer hold kept (his choice: grip and wrist). Upper from 4 Jan = landmine press · single-arm row · farmer hold · push-ups · renegade row · overhead sit-up (DB overhead press already replaced 18 Dec). Time short → the overhead sit-up drops first (default set 20 Dec; he can change it). Purpose: IPPT sit-ups (45 → 47). Watch groin/hip flexors (4th hip-flexor day).
 
 - 18 Dec: acceleration, deceleration and COD additions start w/c 4 Jan 2027, evidence-backed items only (bounds, lateral bound and stick, shuttle set, gym-floor decel/5-0-5 if space allows). A-drills optional.
