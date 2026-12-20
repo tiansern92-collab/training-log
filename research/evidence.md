@@ -35,3 +35,4 @@ Not yet checked: evidence for the ≤10% weekly ramp rule and the score-based lo
 | A-march / A-skip drills | 2 | No direct transfer study found: coaching practice | — | `[Guessing]`: 3 min in the warm-up, replaces jog time |
 | Overhead DB sit-up | 5 (IPPT sit-ups) | No study found: specificity only | — | `[Guessing]`: added 20 Dec (his request), Wed Upper from 4 Jan |
 | Single-leg hamstring bridge | Injury prevention | No transfer study found; low soreness, so it fits ~44 h before a game. The Nordic stays the evidence-backed hamstring exercise (van Dyk 2019) | — | `[Guessing]`: added 20 Dec, Leg B from 4 Jan |
+| Weighted lateral lunge | 2, 4 | No injury-prevention trial found. Copenhagen has one: Harøy 2019 cluster RCT, 652 players, 41% fewer groin problems | https://researchprofiles.ku.dk/da/publications/the-adductor-strengthening-programme-prevents-groin-problems-amon/ | `[Guessing]`: added 20 Dec (his choice), replaces lateral bound and stick |
