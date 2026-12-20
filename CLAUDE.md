@@ -37,7 +37,7 @@ Matt Oon, 34, Singapore. Recreational 11-a-side footballer, usually central midf
 
 1. Repeat-sprint ability and recovery between sprints (current focus)
 2. Acceleration and speed, plus deceleration and change of direction (added 18 Dec, his request: for dribbling)
-3. Aerobic base: stop fading at the 40-minute mark
+3. Aerobic base and VO2max: stop fading at the 40-minute mark (he named VO2max his main limitation, 20 Dec; not measured: 2.4 km time is the proxy)
 4. Leg strength and striking power (shot power is a stated weakness)
 5. IPPT end March 2027: 96 points (his target, approved 14 Dec, planned to ippt.yctay.com): push-ups 47 (aim 48: the npm table needs 48 for 23), sit-ups 47, 2.4 km 9:30. Baseline 11 Apr 2026 at age 33 (31–33 group), Gold 86: push-ups 43 (21), sit-ups 45 (22), 2.4 km 10:21 (43). Test at age 34 (34–36 group). Tables: `research/ippt-scoring.md`
 

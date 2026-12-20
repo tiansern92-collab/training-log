@@ -70,6 +70,8 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 
 **Pull-ups 3 days a week from 4 Jan (his request, 20 Dec):** Sun, Tue, Thu (his choice, 20 Dec). Sun: pull-ups only, after the game (no knee raises). Tue and Thu: paired with hanging knee raise / leg raise, 2 min between pull-up sets. Replaces the Mon pull-up day. Third day replaces nothing; legs come first.
 
+**VO2max priority from 4 Jan (his request, 20 Dec):** polarized model: easy volume (≤138) rising ≤10%/week toward 30 km (path above) + one hard aerobic session a week, protected first. Thursday (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps through 11 Jan; after 25 Jan frequency pending his choice (advice: alternate with the IPPT 400 m / 1 km reps). Biggest threat: games over 60 min drop the Thursday session (6 of last 10 over). Measure: 2.4 km at IPPT 29 Dec → time trial Thu 21 Jan → monthly. Evidence: Helgerud 2001/2007, Stöggl 2014 (research thread, 20 Dec).
+
 ## Decisions logged as his (against or outside advice)
 
 - 20 Dec: weighted lateral lunge replaces the lateral bound-and-stick in Leg A from w/c 4 Jan. Advice was no change: no injury-prevention trial for it; Copenhagen covers the groin (Harøy 2019, 41% fewer groin problems). Watch groin load.
