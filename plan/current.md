@@ -52,9 +52,9 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 |---|---|
 | Mon 21 | Between games: rest, or easy ≤20 min, cap 138. No pull-ups (failed 3 × 4 on Sun 20, back-to-back day, game Tue). No knee raises (day before a game) |
 | Tue 22 | Game 5:30 pm, planned 60 min. Nothing else |
-| Wed 23 | Easy run 7.7 km (~65 min), HR below 134, flat, any time (his decision 20 Dec; day after game, over 55 min cap) · Upper, SAFRA AM, 2 sets: half-kneeling single-arm landmine press 2 × 8 each arm at bar + 5 kg (new 18 Dec, his choice; replaces DB overhead press; starting load [Guessing]) · row 30 kg · farmer 2 × 25 kg · push-ups 2 × 22 · renegade 2 × 20 kg |
+| Wed 23 | Easy run 7.7 km (~65 min), HR below 134, flat, any time (his decision 20 Dec; day after game, over 55 min cap). Upper moved to Fri (20 Dec) |
 | Thu 24 | Legs + power, SAFRA AM, 2 sets (the one hard session): trap bar 5 at bar + 25 kg/side + broad jump × 3 · hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg (Fri 18 failed rep → 40 kg) · Copenhagen 2 × 30 s. No run. No Nordic (Sun game ~3 days away) |
-| Fri 25 | Easy run 7.7 km (~65 min), HR below 134, finish by 1 pm (48 h before Sun 1 pm game) (his decision 20 Dec; over 55 min cap). Was: long run 45 min AM, HR below 134, route past the fitness corner → pull-ups 3 × 4 + 2 slow negatives (his fixed-target rule, 20 Dec) paired with hanging knee raise 3 × 10. ~54 h before the game |
+| Fri 25 | Easy run 7.7 km (~65 min), HR below 134, finish by 1 pm (his decision 20 Dec; over 55 min cap) → Upper at SAFRA, 2 sets, loads held (moved from Wed, 20 Dec): landmine press 2 × 8 each at bar + 5 kg · single-arm row 30 kg · farmer 2 × 25 kg · push-ups 2 × 22, stop 2 reps short (IPPT 29 Dec) · renegade 2 × 20 kg → pull-ups 3 × 4 paired with hanging knee raise 3 × 10 at the fitness corner. Christmas: check SAFRA hours; closed → Upper drops |
 | Sat 26 | Rest (day before game) |
 | Sun 27 | Game 1 pm, planned 60 min |
 
