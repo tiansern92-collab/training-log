@@ -52,9 +52,9 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 |---|---|
 | Mon 21 | Between games: rest, or easy ≤20 min, cap 138. No pull-ups (failed 3 × 4 on Sun 20, back-to-back day, game Tue). No knee raises (day before a game) |
 | Tue 22 | Game 5:30 pm, planned 60 min. Nothing else |
-| Wed 23 | Day after game: easy ≤20 min, cap 138 (optional) → Upper, SAFRA AM, 2 sets: half-kneeling single-arm landmine press 2 × 8 each arm at bar + 5 kg (new 18 Dec, his choice; replaces DB overhead press; starting load [Guessing]) · row 30 kg · farmer 2 × 25 kg · push-ups 2 × 22 · renegade 2 × 20 kg |
+| Wed 23 | Easy run 7.7 km (~65 min), HR below 134, flat, any time (his decision 20 Dec; day after game, over 55 min cap) · Upper, SAFRA AM, 2 sets: half-kneeling single-arm landmine press 2 × 8 each arm at bar + 5 kg (new 18 Dec, his choice; replaces DB overhead press; starting load [Guessing]) · row 30 kg · farmer 2 × 25 kg · push-ups 2 × 22 · renegade 2 × 20 kg |
 | Thu 24 | Legs + power, SAFRA AM, 2 sets (the one hard session): trap bar 5 at bar + 25 kg/side + broad jump × 3 · hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg (Fri 18 failed rep → 40 kg) · Copenhagen 2 × 30 s. No run. No Nordic (Sun game ~3 days away) |
-| Fri 25 | Long run 45 min AM, HR below 134, route past the fitness corner → pull-ups 3 × 4 + 2 slow negatives (his fixed-target rule, 20 Dec) paired with hanging knee raise 3 × 10. ~54 h before the game |
+| Fri 25 | Easy run 7.7 km (~65 min), HR below 134, finish by 1 pm (48 h before Sun 1 pm game) (his decision 20 Dec; over 55 min cap). Was: long run 45 min AM, HR below 134, route past the fitness corner → pull-ups 3 × 4 + 2 slow negatives (his fixed-target rule, 20 Dec) paired with hanging knee raise 3 × 10. ~54 h before the game |
 | Sat 26 | Rest (day before game) |
 | Sun 27 | Game 1 pm, planned 60 min |
 
@@ -75,6 +75,8 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 **Muscle-group check for w/c 4 Jan (20 Dec, from reports/progress.html):** flat = hamstrings, core, arms and grip. Hamstrings: only 1 session in 14 days (single-leg RDL, dropped 16 Dec) → Nordic 2 × 3 moves to straight after the trap bar/broad jump pair in Leg A (done fresh), plus Friday hamstring bridge. Core: Copenhagen and knee raise flat at scores 6 and 3 → knee raise becomes straight-leg raise (from 28 Dec) and overhead sit-up added Wed; Copenhagen holds by rule (score 6). Arms and grip: farmer hold flat at score 6 (holding by rule); not a goal, no extra emphasis.
 
 ## Decisions logged as his (against or outside advice)
+
+- 20 Dec: two 7.7 km easy runs (~65 min each) on Wed 23 and Fri 25 in the deload week (advice: Fri up to 55 min, Wed ≤20 min). Over the 55 min cap; Wed is the day after the Tue game; week ~15.4 km vs 10 target, 4 days before the scored IPPT. Safety: HR under 134, flat, strap on, anti-chafe; Mon no run; Fri done by 1 pm; heavy legs or any pain → stop at 40 min.
 
 - 20 Dec: 4 × 4 every Thursday from 25 Jan; IPPT pace reps dropped (advice: alternate). Risk: no 2.4 km race-pace practice before the 15 Mar taper.
 
