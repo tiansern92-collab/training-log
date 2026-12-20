@@ -1,6 +1,6 @@
 # Current plan
 
-Updated Sat 19 Dec 2026, 21:20 SGT. Update this file every time a session is logged.
+Updated Sun 20 Dec 2026, 11:50 SGT. Update this file every time a session is logged.
 
 ## Week of 14 Dec: two-game week (Wed night + Sun 20)
 
@@ -14,7 +14,7 @@ Target 12 km (cut on purpose for two games). Planned running ~9 km (Thu ≤2.5 +
 | Thu 17 | **Done:** AM easy 20 min (no strap, ~2.5 km est.) · pull-ups 3 × 4, score 6 (hold) · knee raise 3 × 10, score 3. Noon MacRitchie (moved long run, his decision): 30 min, 3.8 km, HR <134 with two uphill walks at 138. Planned 50 min |
 | Fri 18 | **Done (changed in-session):** hip thrust 2 × 8 at 2 × 40 kg (6) · cable knee drive 2 × 8 at 32 kg (6) · hack squat 2 × 12 at 30 kg/side (5, new) · hack squat calf raise 2 × 12 at 30 kg/side (5, replaced seated calf) · Copenhagen skipped. **Evening (unplanned): easy jog 49 min, 5.4 km, avg HR 122, max 134** |
 | Sat 19 | **Done (against plan):** easy run 65 min, 7.7 km, max HR 134, RPE 3, ~10:30 AM. Plan was rest or pull-ups; day before the game. Chafing inner thigh/groin both legs |
-| Sun 20 | Game, planned 60 min + shot-distance baseline in the warm-up |
+| Sun 20 | **Done:** game 80 min (60 CM + 20 CB), over the 60-min plan. RPE, on/off times, fade point not reported |
 
 **Tue 15, legs + power (in order):**
 1. Pair × 2 rounds: trap bar deadlift 5 reps at bar + 25 kg per side → ~60 s → broad jump × 3 (not measured, his decision) → rest 3 min.
@@ -79,6 +79,7 @@ Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km tr
 - 14 Dec: Upper moved to Wed morning (game day, 2 sets); pull-ups moved to Thu with the recovery run; Saturday is a ≤30 min easy run near home.
 - 14 Dec: second leg session added on Fri 18 (light, afternoon, after the long run). Advice was legs on Tue only. (Earlier the same morning he planned to drop the long run; he reversed that and took the advice: 50 min Fri AM, Sat rest or pull-ups.)
 - 14 Dec: optional Sat 19 pull-ups, a third pull-up day; replaces nothing.
+- 20 Dec: game 80 min against a 60-min plan (6th of the last 10 over).
 - 19 Dec: 65 min run the day before the game (plan: no run; long-run cap 55; Saturday ≤30 min). Week ended ~20.4 km vs 12 target (170%).
 - 18 Dec: unplanned 49 min evening jog, ~38 h before Sun game (plan: no run Fri; long run ≥48 h before a game).
 - 18 Dec: Friday calf work = hack-squat calf raise (straight knee, trains both calf muscles), replacing the seated calf on Fridays; seated calf stays on Tuesdays (soleus). Quad hack squat and barbell back squat proposed by him; advice: no barbell squat (trap bar covers the heavy bilateral lift); hack squat needs a named replacement before it returns. Superseded 18 Dec: he wants all kept (trap bar, hip thrust, hack squat, seated calf) across two leg days. Proposed split below, from w/c 28 Dec.
@@ -116,6 +117,6 @@ Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · 2.4 km tr
 - Sun 13 game: RPE, HR file, fade point, any hip or groin soreness.
 - Effort score for Fri 11 Dec intervals.
 - SAFRA equipment: cable station with ankle strap, multi-hip machine, knee-raise chair, ankle weights?
-- (Superseded 17 Dec: Tue 22 game added, trial moves to Thu 31 Dec) Next week (w/c 21 Dec): **2.4 km time trial Thu 24 Dec, morning** (his request, 14 Dec), replaces that week's intervals. Only if Sun 20 game ≤60 min; game over 60 → move to Thu 31 Dec. Long run goes first; review 12.6 km and the return to 18 against three weeks at ~7–9.5 km.
+- (Superseded 17 Dec: Tue 22 game added, trial moves to Thu 31 Dec) Next week (w/c 21 Dec): **2.4 km time trial moved to Thu 31 Dec** (Sun 20 game ran 80 min, so w/c 21 Dec's hard Thursday drops). Long run goes first; review 12.6 km and the return to 18 against three weeks at ~7–9.5 km.
 - Why broad jumps were replaced by pogo hops on 13 Nov.
 - Pull-up max retest (5 on 12 Oct).

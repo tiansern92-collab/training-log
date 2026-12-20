@@ -8,7 +8,7 @@ Football goals 1–3 stay first. No extra hard run. Deloads 21 Dec, 18 Jan, 15 F
 
 | Weeks | Phase | Thursday |
 |---|---|---|
-| 21 Dec | Deload | **Thu 24 Dec: 2.4 km baseline time trial** (replaces intervals). Sun 20 game over 60 min → move to Thu 31 Dec |
+| 21 Dec | Deload | Easy only (Sun 20 game ran 80 min). **2.4 km baseline time trial moved to Thu 31 Dec** |
 | 28 Dec – 11 Jan | Base | (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps |
 | 18 Jan | Deload | Thu 21 Jan: second 2.4 km time trial. Checks progress after 4 weeks; resets rep paces |
 | 25 Jan – 8 Feb | Speed | Alternate 6–8 × 400 m at time-trial pace minus 3 s, 2 min jog · 3 × 1 km comfortably hard, 3 min jog. 4 × 4 min every 3rd week |

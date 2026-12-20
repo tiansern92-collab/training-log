@@ -1,5 +1,5 @@
 # Training summary
-Generated Sat 19 Dec 2026, 22:35 SGT
+Generated Sun 20 Dec 2026, 11:48 SGT
 
 ## Weekly running km
 
@@ -145,4 +145,4 @@ NB 565v7: **163.5 km** of an assumed 800 km (20%). Sum of weekly totals from 14 
 
 ## Games
 
-7 logged; 2 over the 60-min plan.
+8 logged; 3 over the 60-min plan.
