@@ -120,7 +120,7 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 5. Republish `reports/progress.html` to the claude.ai artifact "Training progress" (slug 8458fc42-fbc9-4ce0-882c-ef1283f60449) with publish_files, as index.html.
 6. Commit (including `reports/`) with a message like `log: 2026-12-11 intervals + upper`.
 
-**Daily refresh:** a scheduled task runs every day at 7:37 AM SGT in the "Automate mileage and progress tracking" thread: pull `main`, run the summary, and only if `reports/data-hash.txt` changed (new data), commit `reports/`, republish the "Training progress" artifact and post the flags plus a short progress note. Elite benchmarks come from `research/elite-benchmarks.csv` (columns: metric,unit,better,matt_value,matt_date,matt_source,recreational_value,elite_value,elite_source,notes); update `matt_value` when he tests.
+**Daily brief:** a scheduled task runs every day at 6:37 AM SGT in the "Automate mileage and progress tracking" thread: pull `main`, run the summary, and if `reports/data-hash.txt` changed (new data), commit `reports/` and republish the "Training progress" artifact. It posts every day (his choice, 20 Dec): new data or not, flags, today's session with kg/duration/cap, and one quality or progression point. Elite benchmarks come from `research/elite-benchmarks.csv` (columns: metric,unit,better,matt_value,matt_date,matt_source,recreational_value,elite_value,elite_source,notes); update `matt_value` when he tests.
 
 Any new exercise must cite evidence from `research/evidence.md`, or be tagged `[Guessing]` with a reason.
 
