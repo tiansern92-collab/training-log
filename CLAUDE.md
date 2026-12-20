@@ -95,6 +95,7 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 - **Score the hardest set, not the average. Any failed rep = 10.**
 - Loads: two sessions in a row at ≤5 → up one step · 6–7 hold · 8+ down one step · ≤2 → up two steps. After one score ≤5 he may take one step without asking; record it.
 - Steps: 2.5 kg per dumbbell · 5 kg per side (hip thrust machine, trap bar) · 5 kg (landmine, seated calf machine) · 10 s on a hold · pull-ups +1 rep/set · push-ups +2 reps/set · broad jump and Nordic +1 rep/set.
+- **Pull-ups (his rule, 20 Dec):** fixed target 3 × 4, 2 min rest. A single failed session does not drop the step; still scored 10. Two failed sessions in a row → 3 × 3. Move to 3 × 5 only when all pull-up sessions in one week (including the one after the Sunday game) are 3 × 4 clean. A rep that slows badly → end the set; finish with 2 slow negatives (5 s).
 - Wall-drive hold is no longer used (scale did not fit a 5 s max push).
 
 ---

@@ -54,7 +54,7 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 | Tue 22 | Game 5:30 pm, planned 60 min. Nothing else |
 | Wed 23 | Day after game: easy ≤20 min, cap 138 (optional) → Upper, SAFRA AM, 2 sets: half-kneeling single-arm landmine press 2 × 8 each arm at bar + 5 kg (new 18 Dec, his choice; replaces DB overhead press; starting load [Guessing]) · row 30 kg · farmer 2 × 25 kg · push-ups 2 × 22 · renegade 2 × 20 kg |
 | Thu 24 | Legs + power, SAFRA AM, 2 sets (the one hard session): trap bar 5 at bar + 25 kg/side + broad jump × 3 · hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg (Fri 18 failed rep → 40 kg) · Copenhagen 2 × 30 s. No run. No Nordic (Sun game ~3 days away) |
-| Fri 25 | Long run 45 min AM, HR below 134, route past the fitness corner → pull-ups 3 × 3 (down a step after Sun 20 failed reps) paired with hanging knee raise 3 × 10. ~54 h before the game |
+| Fri 25 | Long run 45 min AM, HR below 134, route past the fitness corner → pull-ups 3 × 4 + 2 slow negatives (his fixed-target rule, 20 Dec) paired with hanging knee raise 3 × 10. ~54 h before the game |
 | Sat 26 | Rest (day before game) |
 | Sun 27 | Game 1 pm, planned 60 min |
 
@@ -99,6 +99,7 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 - 14 Dec: Upper moved to Wed morning (game day, 2 sets); pull-ups moved to Thu with the recovery run; Saturday is a ≤30 min easy run near home.
 - 14 Dec: second leg session added on Fri 18 (light, afternoon, after the long run). Advice was legs on Tue only. (Earlier the same morning he planned to drop the long run; he reversed that and took the advice: 50 min Fri AM, Sat rest or pull-ups.)
 - 14 Dec: optional Sat 19 pull-ups, a third pull-up day; replaces nothing.
+- 20 Dec: pull-ups on a fixed 3 × 4 target instead of the score rule (one failed session no longer drops the step). Advice accepted with one guard: two failed sessions in a row → 3 × 3.
 - 20 Dec: started 3-day pull-up schedule (Sun) two weeks early, right after an 80-min game; 4/4/2 with failed reps.
 - 20 Dec: he does not track game RPE/HR (admin burden); reports chances created instead. Ask for RPE + fade minute only.
 - 20 Dec: game 80 min against a 60-min plan (6th of the last 10 over).
@@ -125,7 +126,7 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 - Long run: done 18 Dec evening, 49 min, HR ≤134 (first over 40 min since 16 Nov). Goes first in w/c 21 Dec. Set the watch HR alert to 134, not 138. Cause on 17 Dec: route only 30 min long + lunch/work time. Next time: pick a 50-min route (or loop twice) and block 75 min including shower.
 
 - Hanging leg raise (straight legs) replaces the knee raise from w/c 28 Dec (knee raise scored 3; deload week holds loads). Evidence: Juan 2024, straight-leg raise is among the highest iliopsoas activity.
-- Pull-ups: Sun 20 3 × 4 → 4/4/2, failed reps = 10 → down to 3 × 3. Path to 3 × 10: +1 rep per set after two ≤5 sessions in a row (7 steps from 3 × 3). Limiter is pulling strength, not grip (his report, 20 Dec): add 2 slow negatives (jump to the top, lower over 5 s) after the last set each pull-up day, from Fri 25 Dec. [Guessing]: not in evidence.md. Replaces nothing (~1 min).
+- Pull-ups: Sun 20 4/4/2 (10). His rule from 20 Dec: hold 3 × 4; two failed sessions in a row → 3 × 3; 3 × 5 once a whole week is clean. Limiter is pulling strength, not grip (his report, 20 Dec): add 2 slow negatives (jump to the top, lower over 5 s) after the last set each pull-up day, from Fri 25 Dec. [Guessing]: not in evidence.md. Replaces nothing (~1 min).
 
 - Wed 16 game: on/off times, fade point, HR file (RPE 5 given). Upper session fatigue score.
 - Upper after the deload (w/c 28 Dec): DB overhead press replaced by landmine press (18 Dec); landmine press steps 5 kg after two scores ≤5. Row 30 kg, farmer 2 × 25 kg, push-ups 2 × 22, renegade 2 × 20 kg: hold (6).
