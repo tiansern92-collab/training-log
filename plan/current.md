@@ -125,7 +125,7 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 - Long run: done 18 Dec evening, 49 min, HR ≤134 (first over 40 min since 16 Nov). Goes first in w/c 21 Dec. Set the watch HR alert to 134, not 138. Cause on 17 Dec: route only 30 min long + lunch/work time. Next time: pick a 50-min route (or loop twice) and block 75 min including shower.
 
 - Hanging leg raise (straight legs) replaces the knee raise from w/c 28 Dec (knee raise scored 3; deload week holds loads). Evidence: Juan 2024, straight-leg raise is among the highest iliopsoas activity.
-- Pull-ups: Sun 20 3 × 4 → 4/4/2, failed reps = 10 → down to 3 × 3. Path to 3 × 10: +1 rep per set after two ≤5 sessions in a row (7 steps from 3 × 3).
+- Pull-ups: Sun 20 3 × 4 → 4/4/2, failed reps = 10 → down to 3 × 3. Path to 3 × 10: +1 rep per set after two ≤5 sessions in a row (7 steps from 3 × 3). Limiter is pulling strength, not grip (his report, 20 Dec): add 2 slow negatives (jump to the top, lower over 5 s) after the last set each pull-up day, from Fri 25 Dec. [Guessing]: not in evidence.md. Replaces nothing (~1 min).
 
 - Wed 16 game: on/off times, fade point, HR file (RPE 5 given). Upper session fatigue score.
 - Upper after the deload (w/c 28 Dec): DB overhead press replaced by landmine press (18 Dec); landmine press steps 5 kg after two scores ≤5. Row 30 kg, farmer 2 × 25 kg, push-ups 2 × 22, renegade 2 × 20 kg: hold (6).
