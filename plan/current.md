@@ -76,6 +76,8 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 
 ## Decisions logged as his (against or outside advice)
 
+- 20 Dec: barbell bench press added to Wed Upper from w/c 4 Jan as an add-on, replacing nothing (advice: replace the landmine press). Upper = bench (first) · landmine press · chest-supported lat row · farmer hold · push-ups · renegade row · overhead sit-up, ~35 min. Bench day 1: bar × 10, 40 kg × 8, then +5 kg until a set of 8 scores 6–7 (guess ~50 kg [Guessing]); 2 × 8 at that load; +2.5 kg after two scores ≤5. Safety pins/rack or spotter; no sets to failure without one. Target 100 kg × 5 (his), ~10 months at this rate. Time short → overhead sit-up drops first, then landmine press.
+
 - 20 Dec: game over 60 min no longer drops Thursday intervals (protect the VO2max session). Fallback: legs heavy or sore → 3 reps, not skip; warm-up check still applies. Two-game-week rule unchanged.
 
 - 20 Dec: weighted lateral lunge replaces the lateral bound-and-stick in Leg A from w/c 4 Jan. Advice was no change: no injury-prevention trial for it; Copenhagen covers the groin (Harøy 2019, 41% fewer groin problems). Watch groin load.
