@@ -11,9 +11,9 @@ Football goals 1–3 stay first. No extra hard run. Deloads 21 Dec, 18 Jan, 15 F
 | 21 Dec | Deload | Easy only (Sun 20 game ran 80 min). **2.4 km baseline time trial moved to Thu 31 Dec** |
 | 28 Dec – 11 Jan | Base | (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps |
 | 18 Jan | Deload | Thu 21 Jan: second 2.4 km time trial. Checks progress after 4 weeks; resets rep paces |
-| 25 Jan – 8 Feb | VO2max (changed 20 Dec, his decision) | (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps every week. 400 m / 1 km pace reps dropped |
+| 25 Jan – 8 Feb | VO2max rotation (20 Dec, his decision) | Rotate 4×4 · 5×3 min at 2.4 km pace · 30/30 × 15 · hills 6×2 min (see plan/current.md) |
 | 15 Feb | Deload | 6 × 400 m only |
-| 22 Feb – 8 Mar | VO2max (changed 20 Dec, his decision) | (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps every week. Race-pace reps dropped |
+| 22 Feb – 8 Mar | VO2max rotation (20 Dec, his decision) | Same rotation; the 5×3 min week practises 2.4 km pace |
 | 15 Mar | Taper | 4 × 400 m at goal pace |
 | 22 Mar | Test week | No game within 48 h before |
 
