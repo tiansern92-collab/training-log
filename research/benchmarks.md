@@ -15,7 +15,7 @@ Written 20 Dec 2026 (SGT). Data for the dashboard: `research/elite-benchmarks.cs
 | Strength | Pull-ups | 3 × 10 | Matt's target; no pro norm |
 | Strength | Bench press | 100 kg × 5–10 | Matt's target; elite-league mean 1RM is 79.9 kg (Wisløff 1998) |
 | Strength | Push-ups | 6 × 25 | Matt's target; no pro norm |
-| Strength | Trap bar deadlift 1RM ÷ body weight | 2.24 (half squat proxy) | Advisor pick, pending his decision |
+| Strength | Trap bar deadlift 1RM ÷ body weight | 2.24 (half squat proxy) | Advisor pick, Matt agreed 20 Dec (4th strength marker) |
 
 `[Certain]` His three strength markers are all upper body, and none has a published football norm. 100 kg × 5 (≈113 kg 1RM by Epley) is about 40% above the Norwegian elite-league mean bench 1RM ([Wisløff 1998](https://pubmed.ncbi.nlm.nih.gov/9526895/)). The trap bar row is the only leg marker.
 
