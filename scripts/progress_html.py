@@ -109,7 +109,8 @@ def build():
     shoe = sum(k for w, k in weeks.items() if w >= SHOE_START)
     this = weeks.get(p.monday(today), 0.0)
     lifts, sessions = gym_rows()
-    data = {"weeks": week_data, "lifts": lifts, "sessions": sessions, "flags": fl, "shoe": round(shoe, 1),
+    long, quality = p.hr_sessions()
+    data = {"weeks": week_data, "long": long, "quality": quality, "lifts": lifts, "sessions": sessions, "flags": fl, "shoe": round(shoe, 1),
             "this": round(this, 1), "target": targets.get(p.monday(today)),
             "generated": f"{dt.datetime.now(p.SGT):%a %d %b %Y, %H:%M} SGT"}
     tpl = (ROOT / "scripts" / "progress_template.html").read_text(encoding="utf-8")
