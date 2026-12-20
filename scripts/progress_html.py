@@ -106,17 +106,12 @@ def benchmarks():
             if el is None:
                 continue
             lower = (r.get("better") or "").strip().lower() == "lower"
-            pos = None
-            if m is not None:
-                if rec is not None and rec != el:
-                    pos = (m - rec) / (el - rec)
-                else:
-                    pos = (el / m) if lower else (m / el)
-                pos = max(0.0, min(1.0, pos))
+            pos = ((el / m) if lower else (m / el)) if m else None
             out.append({"metric": r.get("metric", ""), "unit": r.get("unit", ""), "matt": m, "rec": rec, "elite": el,
                         "lower": lower, "pos": pos, "date": r.get("matt_date", ""),
                         "src": r.get("elite_source", ""), "notes": r.get("notes", ""),
-                        "has_rec": rec is not None})
+                        "has_rec": rec is not None,
+                        "floor": "floor" in (r.get("notes") or "").lower()})
     return out
 
 
