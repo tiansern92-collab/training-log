@@ -124,6 +124,8 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 
 **Daily brief:** a scheduled task runs every day at 6:37 AM SGT in the "Automate mileage and progress tracking" thread: pull `main`, run the summary, and if `reports/data-hash.txt` changed (new data), commit `reports/` and republish the "Training progress" artifact. It posts every day (his choice, 20 Dec): new data or not, flags, today's session with kg/duration/cap, and one quality or progression point. Elite benchmarks come from `research/elite-benchmarks.csv` (columns: metric,unit,better,matt_value,matt_date,matt_source,recreational_value,elite_value,elite_source,notes); update `matt_value` when he tests.
 
+**Weekly planning by muscle group (his rule, 20 Dec):** before planning each week, read "Muscle groups, head to toe" in `reports/progress.html` (the `muscles` data). Shift emphasis to groups that are flat (load change 0) or under-trained (few sessions in 14 days): move their exercise earlier in the session, restore a dropped exercise, or take an earned step. Limits: goal order wins; no new sessions; anything added still names what it replaces; upper body and arms never take priority over legs. A flat group whose scores are 6–7 is holding by rule, not neglected: say so rather than force a change.
+
 Any new exercise must cite evidence from `research/evidence.md`, or be tagged `[Guessing]` with a reason.
 
 Older history (June–November 2026) lives in claude.ai chats titled "training plan (June-July26)", "Aug 26 training plan", "Sept 26 training plan" and "Nov 26 training plan". The claude.ai artifacts "Training log 30 Nov", "Training log 7 Dec" and "Training log 14 Dec" hold the most recent weekly pages.
