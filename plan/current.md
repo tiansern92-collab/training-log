@@ -68,6 +68,8 @@ Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · repeat sp
 
 ## Decisions logged as his (against or outside advice)
 
+- 20 Dec: overhead DB sit-up (from lying flat, sit up with one DB held overhead) added to Wed Upper from w/c 4 Jan as an add-on, 2 × 10 at 5 kg (start load [Guessing]); replaces nothing (rule: anything added names what it replaces; advice was to replace the farmer hold). If the session runs short, it replaces the single-arm DB row (his choice; advice: keep the row, it is the main back exercise). Purpose: IPPT sit-ups (45 → 47). Watch groin/hip flexors (4th hip-flexor day).
+
 - 18 Dec: acceleration, deceleration and COD additions start w/c 4 Jan 2027, evidence-backed items only (bounds, lateral bound and stick, shuttle set, gym-floor decel/5-0-5 if space allows). A-drills optional.
 
 - 18 Dec: half-kneeling single-arm landmine press replaces DB overhead press in Upper from Wed 23 Dec; renegade row kept (his choice). Advice agreed with the swap, not the reason ("elite youth do it" is not evidence). Analysis: research/upper-trunk-football.md.
