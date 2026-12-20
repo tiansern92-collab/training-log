@@ -74,6 +74,8 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 
 ## Decisions logged as his (against or outside advice)
 
+- 20 Dec: game over 60 min no longer drops Thursday intervals (protect the VO2max session). Fallback: legs heavy or sore → 3 reps, not skip; warm-up check still applies. Two-game-week rule unchanged.
+
 - 20 Dec: weighted lateral lunge replaces the lateral bound-and-stick in Leg A from w/c 4 Jan. Advice was no change: no injury-prevention trial for it; Copenhagen covers the groin (Harøy 2019, 41% fewer groin problems). Watch groin load.
 
 - 20 Dec: single-arm DB row becomes chest-supported single-arm lat row on an incline bench (30–45°), from w/c 4 Jan, 2 × 10 at 22.5 kg (start load [Guessing]; was 30 kg free-standing, score 6). His request from a video (he confirmed it targets the lats). Cue: elbow close to the side, pull in an arc toward the hip, 1 s squeeze, slow lower.

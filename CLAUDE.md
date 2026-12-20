@@ -70,14 +70,14 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 
 **Quality sessions**
 - Tuesday alternates weekly: hills ↔ repeat sprints. Repeat sprints = 2 × 6 × 20 m at 100%, 20 s walk back, 4 min between sets. Hills = 6 × 30 s at 85–90% effort; next rep only when HR <140 at 90 s.
-- Thursday: (4 min hard, 3 min jog) and a fixed HR target (174–183) for N reps. Full 10 min warm-up, 5 min cool-down. 4 reps from w/c 14 Dec unless a game went over 60 min.
+- Thursday: (4 min hard, 3 min jog) and a fixed HR target (174–183) for N reps. Full 10 min warm-up, 5 min cool-down. 4 reps from w/c 14 Dec; 3 reps if legs are heavy or sore after a long game.
 - Warm-up check before hills/intervals/sprints: HR above 135 at ~8:30/km or heavy legs → no reps, 20 min easy instead.
 - Knock check: 10 single-leg hops; pain 3/10+ or a limp → no run.
 - Rain → treadmill at 8–10% incline, same times and HR.
 
 **Games**
 - Two-game week (e.g. a midweek 11-a-side): the games plus one other hard session only; quality runs drop; running cut on purpose (not a short week).
-- Planned at 60 min. Over 60 → next week's interval session drops.
+- Planned at 60 min. Over 60 no longer drops the intervals (his decision, 20 Dec: protect the VO2max session). Fallback: legs heavy or sore on Thursday → 3 reps, not skip. The warm-up check still applies.
 - Record from the warm-up. Report minutes played, on/off times, RPE, fade point.
 - Minimum he reports for every game (his choice, 20 Dec: full tracking is a burden): minutes, positions, and chances he created out of the team's total (`chances_created`, `team_chances` in `data/games.csv`).
 
