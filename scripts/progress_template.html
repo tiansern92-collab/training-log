@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Training progress</title>
-<meta name="claude:search" content="A weekly training progress page for a recreational footballer. It lists rule flags for the week, charts weekly running km against target and the longest run against its cap, charts average and max heart rate for long runs and intervals, charts the load of each gym exercise session by session with its score and next step, and gives a report card for each gym session. Warm pastel cards, mobile first.">
+<meta name="claude:search" content="A daily-updated training progress page for a recreational footballer. It compares results with elite footballer benchmarks, lists rule flags for the week, charts weekly running km against target and the longest run against its cap, charts chances created per game, charts average and max heart rate for long runs and intervals, charts the load of each gym exercise session by session with its score and next step, and gives a report card for each gym session. Warm pastel cards, mobile first.">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#FAF4EC,#1E1A17);--card:light-dark(#FFFCF7,#29241F);--line:light-dark(#EADDCD,#3E362F);--ink:light-dark(#3D3631,#EFE7DD);--mute:light-dark(#7A6F66,#B3A79B);--sage:light-dark(#4E8C7A,#7DB8A6);--terra:light-dark(#B4523F,#E59585);--track:light-dark(#F1E8DC,#352E28)}
@@ -63,11 +63,13 @@ section{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 <p class="sub" id="gen"></p>
 <div class="tiles" id="tiles"></div>
 <section><h2>Flags this week</h2><ul class="flags" id="flags"></ul></section>
+<section><h2>Against elite footballers</h2><p class="note" id="bnote">Bar = how far you are from the recreational mark (left) to the elite mark (right end). Sources are listed under each metric.</p><div id="bench"></div></section>
 <section><h2>Weekly running km</h2><p class="note">Runs only; games excluded. Black tick = target. Red figure = over target.</p><div id="km"></div>
 <div class="key"><span><i style="background:var(--sage)"></i>Completed week</span><span><i style="background:repeating-linear-gradient(135deg,var(--sage) 0 3px,transparent 3px 5px)"></i>This week, in progress</span></div></section>
 <section><h2>Longest run each week</h2><p class="note">Black tick = 55 min long-run cap. Logged from 24 Nov.</p><div id="long"></div></section>
 <section><h2>Long runs: heart rate</h2><p class="note">Bar = average HR on a 110–190 scale; black tick = 138 easy cap. Progress means the same or lower HR at a faster pace.</p><div id="lhr"></div></section>
 <section><h2>Intervals and hills: heart rate</h2><p class="note">Bar = max HR on a 110–190 scale; shaded band = 174–183 interval target. Reps done of planned, and time at 174+ where Polar gave it.</p><div id="qhr"></div></section>
+<section><h2>Games: chances created</h2><p class="note">Bar = your share of the team's chances created. Minutes in red are over the 60-minute plan.</p><div id="games"></div></section>
 <section><h2>Gym load, session by session</h2><p class="note">One bar per session: load (kg), or reps or seconds for bodyweight work. Score is the hardest set (10 = failed rep). Next step follows the load rules on the last two scores.</p><div class="key"><span><i style="background:var(--sage)"></i>Session</span><span><i style="background:var(--terra)"></i>Failed rep (10)</span><span><i style="background:repeating-linear-gradient(135deg,var(--sage) 0 3px,transparent 3px 5px)"></i>New baseline or not comparable</span></div><div id="lifts"></div></section>
 <section><h2>Session report cards</h2><p class="note">Last 8 gym sessions. Change is against the previous time you did that lift.</p><div id="cards"></div></section>
 <p class="note">Data is only as current as what has been reported and logged.</p>
@@ -95,6 +97,11 @@ $('km').innerHTML=W.map(w=>{const over=w.target&&w.km>w.target;
 const L=W.filter(w=>w.longest);const maxL=Math.max(70,...L.map(w=>w.longest));
 $('long').innerHTML=L.map(w=>{const over=w.longest>55;
  return `<div class="row" data-tip="${esc(`Week of ${w.wk}: longest run ${w.longest} min`)}"><span>${esc(w.wk)}</span><div class="bar"><div class="fill${w.now?' now':''}" style="width:${w.longest/maxL*100}%"></div><div class="tick" style="left:${55/maxL*100}%"></div></div><span class="val${over?' over':''}">${w.longest} min</span></div>`}).join('');
+const showv=(v,u)=>/^s$|sec/i.test(u||'')&&v>=60?`${Math.floor(v/60)}:${String(Math.round(v%60)).padStart(2,'0')}`:`${+(+v).toFixed(2)} ${u||''}`.trim();
+if(!D.bench.length){$('bnote').textContent='Benchmarks are being researched. This section fills in once they are in the repo.';}
+$('bench').innerHTML=D.bench.map(b=>{const tip=`${b.metric}: you ${b.matt!=null?showv(b.matt,b.unit):'no data'}${b.has_rec?' · recreational '+showv(b.rec,b.unit):''} · elite ${showv(b.elite,b.unit)} (${b.lower?'lower':'higher'} is better)`;
+ const pct=b.pos!=null?Math.round(b.pos*100):null;
+ return `<div class="ex" data-tip="${esc(tip)}"><div class="top"><span>${esc(b.metric)}</span><span class="pill${pct===100?' up':''}">${pct!=null?(b.has_rec?pct+'% of the gap':pct+'% of elite'):'no data yet'}</span></div><div class="chg">You ${b.matt!=null?esc(showv(b.matt,b.unit))+(b.date?' ('+esc(b.date)+')':''):'—'} · ${b.has_rec?'recreational '+esc(showv(b.rec,b.unit))+' · ':''}elite ${esc(showv(b.elite,b.unit))}</div><div class="bar" style="margin:6px 0"><div class="fill${pct==null?' none':''}" style="width:${pct??0}%"></div><div class="tick" style="left:calc(100% - 2px)"></div></div>${b.src?`<div class="det" style="font-size:12px;color:var(--mute);overflow-wrap:anywhere">Source: ${/^https?:/.test(b.src)?`<a href="${esc(b.src)}">${esc(b.src)}</a>`:esc(b.src)}</div>`:''}</div>`}).join('');
 const hx=v=>Math.max(0,Math.min(100,(v-110)/80*100));
 const dd=d=>esc(d.slice(8))+'/'+esc(d.slice(5,7));
 const lr=D.long.map(r=>{const v=r.avg||r.max;const lbl=r.avg?`avg ${r.avg}`:r.max?`max ${r.max}`:'no HR';
@@ -104,6 +111,9 @@ $('lhr').innerHTML=`<div class="hr">${lr}</div><div class="key"><span><i style="
 $('qhr').innerHTML='<div class="hr">'+D.quality.map(r=>{const short=r.reps&&r.plan&&r.reps<r.plan;
  const tip=`${r.d} ${r.type}: ${r.reps??'?'} of ${r.plan??'?'} reps · max ${r.max||'n/a'} · avg ${r.avg||'n/a'}${r.zone?' · 174+ for '+r.zone:''}`;
  return `<div class="row" data-tip="${esc(tip)}"><span>${dd(r.d)}</span><div class="bar"><div class="band" style="left:${hx(174)}%;width:${hx(183)-hx(174)}%"></div><div class="fill${r.max?'':' none'}" style="width:${r.max?hx(r.max):0}%;opacity:.9"></div></div><span class="val${short?' over':''}">${r.max?'max '+r.max:'no HR'} · ${r.reps??'?'}/${r.plan??'?'} ${esc(r.type)}${r.zone?' · '+esc(r.zone):''}</span></div>`}).join('')+'</div>';
+$('games').innerHTML='<div class="hr">'+D.games.slice().reverse().map(g=>{const sh=g.cc!=null&&g.tc?g.cc/g.tc:null;
+ const tip=`${g.d}: ${g.min??'?'} min ${g.pos}`+(g.cc!=null?` · created ${g.cc} of ${g.tc??'?'} team chances`:' · chances not logged');
+ return `<div class="row" data-tip="${esc(tip)}"><span>${dd(g.d)}</span><div class="bar"><div class="fill${sh==null?' none':''}" style="width:${sh==null?0:Math.max(4,sh*100)}%"></div></div><span class="val">${sh==null?'not logged':`${g.cc} of ${g.tc}`} · <span class="${(g.min||0)>60?'dn':''}">${g.min??'?'} min</span></span></div>`}).join('')+'</div>';
 const fmt=v=>+(+v).toFixed(1);
 let grp='';
 $('lifts').innerHTML=D.lifts.map(l=>{const mx=Math.max(...l.pts.map(x=>x.v))||1;

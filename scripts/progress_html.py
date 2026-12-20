@@ -93,6 +93,42 @@ def gym_rows():
     return lifts, sessions
 
 
+def benchmarks():
+    """research/elite-benchmarks.csv rows (written by the benchmark thread), or [] if missing."""
+    f = ROOT / "research" / "elite-benchmarks.csv"
+    if not f.exists():
+        return []
+    import csv
+    out = []
+    with open(f, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            m, rec, el = p.num(r.get("matt_value")), p.num(r.get("recreational_value")), p.num(r.get("elite_value"))
+            if el is None:
+                continue
+            lower = (r.get("better") or "").strip().lower() == "lower"
+            pos = None
+            if m is not None:
+                if rec is not None and rec != el:
+                    pos = (m - rec) / (el - rec)
+                else:
+                    pos = (el / m) if lower else (m / el)
+                pos = max(0.0, min(1.0, pos))
+            out.append({"metric": r.get("metric", ""), "unit": r.get("unit", ""), "matt": m, "rec": rec, "elite": el,
+                        "lower": lower, "pos": pos, "date": r.get("matt_date", ""),
+                        "src": r.get("elite_source", ""), "notes": r.get("notes", ""),
+                        "has_rec": rec is not None})
+    return out
+
+
+def games():
+    out = []
+    for r in p.read("games.csv")[-12:]:
+        out.append({"d": r["date"], "min": p.num(r["minutes_played"]), "pos": r["positions"],
+                    "cc": p.num(r.get("chances_created")), "tc": p.num(r.get("team_chances")),
+                    "rpe": r["rpe"]})
+    return out
+
+
 def build():
     today = dt.datetime.now(p.SGT).date()
     runs = p.runs()
@@ -110,7 +146,7 @@ def build():
     this = weeks.get(p.monday(today), 0.0)
     lifts, sessions = gym_rows()
     long, quality = p.hr_sessions()
-    data = {"weeks": week_data, "long": long, "quality": quality, "lifts": lifts, "sessions": sessions, "flags": fl, "shoe": round(shoe, 1),
+    data = {"weeks": week_data, "bench": benchmarks(), "games": games(), "long": long, "quality": quality, "lifts": lifts, "sessions": sessions, "flags": fl, "shoe": round(shoe, 1),
             "this": round(this, 1), "target": targets.get(p.monday(today)),
             "generated": f"{dt.datetime.now(p.SGT):%a %d %b %Y, %H:%M} SGT"}
     tpl = (ROOT / "scripts" / "progress_template.html").read_text(encoding="utf-8")
