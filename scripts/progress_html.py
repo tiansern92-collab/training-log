@@ -21,6 +21,53 @@ GROUP = {"gym_lower": "Legs", "gym_strength": "Legs", "gym_power": "Legs", "gym_
          "pullups": "Pull-ups and core"}
 
 
+MUSCLES = ["Shoulders", "Chest", "Back", "Arms and grip", "Core", "Hips and glutes", "Quads", "Hamstrings",
+           "Calves", "Other"]
+MUSCLE_KEYS = [  # first match wins; checked in order against the lowercased exercise name
+    ("overhead press", "Shoulders"), ("landmine press", "Shoulders"), ("shoulder", "Shoulders"),
+    ("push-up", "Chest"), ("bench", "Chest"),
+    ("pull-up", "Back"), ("row", "Back"),
+    ("farmer", "Arms and grip"), ("curl", "Arms and grip"),
+    ("knee raise", "Core"), ("leg raise", "Core"), ("sit-up", "Core"), ("copenhagen", "Core"), ("plank", "Core"),
+    ("hip thrust", "Hips and glutes"), ("hip flexion", "Hips and glutes"), ("glute", "Hips and glutes"),
+    ("nordic", "Hamstrings"), ("rdl", "Hamstrings"), ("hamstring", "Hamstrings"),
+    ("calf", "Calves"), ("pogo", "Calves"),
+    ("squat", "Quads"), ("lunge", "Quads"), ("step-up", "Quads"), ("trap bar", "Quads"), ("broad jump", "Quads"),
+]
+BENCH_MUSCLE = [("pull-up", "Back"), ("bench", "Chest"), ("push-up", "Chest"), ("trap bar", "Quads"),
+                ("squat", "Quads"), ("nordic", "Hamstrings"), ("hip thrust", "Hips and glutes")]
+
+
+def muscle(name, keys=MUSCLE_KEYS):
+    n = name.lower()
+    return next((g for k, g in keys if k in n), "Other")
+
+
+def muscle_groups(lifts, bench, today):
+    since = (today - dt.timedelta(days=14)).isoformat()
+    out = []
+    for g in MUSCLES:
+        ls = [l for l in lifts if l["muscle"] == g]
+        bs = [b for b in bench if muscle(b["metric"], BENCH_MUSCLE) == g and b["metric"] and g != "Other"]
+        if not ls and not bs:
+            continue
+        changes = []
+        for l in ls:
+            same = [x for x in l["pts"] if x["unit"] == l["pts"][-1]["unit"]]
+            while len(same) > 1 and same[0]["score"] == "10":
+                same = same[1:]  # a load with a failed rep is not an established baseline
+            if len(same) > 1 and same[0]["v"]:
+                changes.append((same[-1]["v"] - same[0]["v"]) / same[0]["v"])
+        dates = {x["d"] for l in ls for x in l["pts"] if x["d"] >= since}
+        tested = [b for b in bs if b["pos"] is not None]
+        out.append({"g": g, "lifts": len(ls), "change": sum(changes) / len(changes) if changes else None,
+                    "nchg": len(changes), "sessions": len(dates),
+                    "due": sum(1 for l in ls if l["vc"] == "up"), "down": sum(1 for l in ls if l["vc"] == "down"),
+                    "bench": [{"metric": b["metric"], "pos": b["pos"]} for b in bs],
+                    "elite": min(b["pos"] for b in tested) if tested else None})
+    return out
+
+
 def measure(r):
     """(value, unit) for one lift row: heaviest kg, else reps per set, else seconds."""
     kg = p.load_kg(r["load"])
@@ -78,9 +125,8 @@ def gym_rows():
         since = dt.date.fromisoformat(same[0]["d"])
         change = ("first session" if len(h) == 1 else
                   f"{d:+g}{u} since {since.day} {since:%b}" if d else f"held since {since.day} {since:%b}")
-        lifts.append({"ex": ex, "grp": h[-1]["grp"], "pts": h, "verdict": v, "vc": cls, "change": change})
-    order = {"Legs": 0, "Upper": 1, "Pull-ups and core": 2}
-    lifts.sort(key=lambda x: (order[x["grp"]], x["ex"]))
+        lifts.append({"ex": ex, "grp": h[-1]["grp"], "muscle": muscle(ex), "pts": h, "verdict": v, "vc": cls, "change": change})
+    lifts.sort(key=lambda x: (MUSCLES.index(x["muscle"]), x["ex"]))
     # session report cards: each gym date, every lift against its previous session
     cards = defaultdict(list)
     for ex, h in hist.items():
@@ -141,7 +187,7 @@ def build():
     this = weeks.get(p.monday(today), 0.0)
     lifts, sessions = gym_rows()
     long, quality = p.hr_sessions()
-    data = {"weeks": week_data, "bench": benchmarks(), "games": games(), "long": long, "quality": quality, "lifts": lifts, "sessions": sessions, "flags": fl, "shoe": round(shoe, 1),
+    data = {"weeks": week_data, "bench": (bench := benchmarks()), "muscles": muscle_groups(lifts, bench, today), "games": games(), "long": long, "quality": quality, "lifts": lifts, "sessions": sessions, "flags": fl, "shoe": round(shoe, 1),
             "this": round(this, 1), "target": targets.get(p.monday(today)),
             "generated": f"{dt.datetime.now(p.SGT):%a %d %b %Y, %H:%M} SGT"}
     tpl = (ROOT / "scripts" / "progress_template.html").read_text(encoding="utf-8")
