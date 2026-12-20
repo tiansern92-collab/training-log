@@ -64,7 +64,7 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 
 **IPPT test Tue 29 Dec, 5:30 pm (his date, 20 Dec).** ~52 h after the Sun 27 game. It replaces the 2.4 km trial set for Thu 31 Dec and gives the real baseline for push-ups, sit-ups and 2.4 km. Lead-in: Sun 27 game held to 60 min · Mon 28 rest or easy ≤20 min, no push-ups or sit-ups · Tue 29 nothing before the test, light meal ≥3 h before, 10 min easy warm-up + 3 strides. Pacing: first 400 m no faster than ~1:42 (10:12 pace), push from 1,600 m. Push-ups and sit-ups: no practice tests in the 3 days before. Confirmed 20 Dec: scored test, used as the baseline for the March target (96).
 
-Held: Nordic 2 × 3 (first day ≥3 days before a game, w/c 28 Dec) · repeat sprints (not Tue 29: IPPT test). From w/c 28 Dec: straight-leg raise replaces knee raise; trap bar → bar + 30 kg/side; IPPT block starts. (OHP 17.5 kg step void: OHP replaced by landmine press 18 Dec.)
+Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days before Sun 3 Jan game). Only knee-flexion hamstring exercise in the plan; never done yet (held since 10 Dec). His reason (20 Dec): sprint without straining a hamstring · repeat sprints (not Tue 29: IPPT test). From w/c 28 Dec: straight-leg raise replaces knee raise; trap bar → bar + 30 kg/side; IPPT block starts. (OHP 17.5 kg step void: OHP replaced by landmine press 18 Dec.)
 
 ## Decisions logged as his (against or outside advice)
 
