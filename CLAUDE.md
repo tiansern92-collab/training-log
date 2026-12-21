@@ -64,7 +64,7 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 **Fixed limits**
 - Every run ≤40 min; long run ≤55. Easy cap 138. HR strap on every run.
 - Pain during a run → stop and walk home.
-- Day after a game → rest or ≤20 min.
+- Day after a game → rest, or 15 min easy bike or walk (default, his choice 21 Dec), or a run ≤20 min. Bike time is not running km.
 - Under 5 h sleep → no run (gym still allowed).
 - PM2.5 ≤55 outdoors · 56–100 treadmill · above 100 no run.
 - He does not send morning resting HR (his decision, 18 Nov).

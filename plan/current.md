@@ -51,7 +51,7 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 
 | Day | Session |
 |---|---|
-| Mon 21 | Between games: rest, or easy ≤20 min, cap 138. No pull-ups (failed 3 × 4 on Sun 20, back-to-back day, game Tue). No knee raises (day before a game) |
+| Mon 21 | Between games: rest, or 15 min easy bike or walk (his choice 21 Dec; ≤20 min run still allowed, cap 138). No pull-ups (failed 3 × 4 on Sun 20, back-to-back day, game Tue). No knee raises (day before a game) |
 | Tue 22 | AM: pull-ups 3 × 4, 2 min rest, fitness corner, no knee raises (game day). Game 5:30 pm, planned 60 min |
 | Wed 23 | Easy run 7.7 km (~65 min), HR below 134, flat, any time (his decision 20 Dec; day after game, over 55 min cap). Upper moved to Fri (20 Dec) |
 | Thu 24 | Legs + power, SAFRA AM, 2 sets (the one hard session): trap bar 5 at bar + 25 kg/side + broad jump × 3 · hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg (Fri 18 failed rep → 40 kg) · Copenhagen 2 × 30 s. No run. No Nordic (Sun game ~3 days away) → pull-ups 3 × 4 paired with hanging knee raise 3 × 10 at the fitness corner (moved from Fri, 20 Dec) |
@@ -80,9 +80,9 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 - Fri (Leg B): low pogo hops 2 × 20 contacts in the warm-up · hack-squat calf raise (straight knee) 3 × 8 at 30 kg/side, same tempo (replaces 2 × 12).
 - No extra session; Achilles or calf pain 3/10+ → skip pogo hops that day. `[Likely Inference]`: heavy slow calf loading and low-amplitude hops build tendon stiffness; no study in this file yet.
 
-**21 Dec, proposed from the pro-week comparison (pending his choice; research/pro-week-comparison.md):**
-1. Tue Leg A from Tue 5 Jan: DB Romanian deadlift 2 × 8 at 2 × 25 kg, after the side-step slot, replaces the hack squat (`[Guessing]`, open item). Hinge to mid-shin, back flat, 3 s down. Steps 2.5 kg per DB by the usual rules. Start load `[Guessing]`, kept low because the Nordic starts 30 Dec. Reason: hamstrings flat on the dashboard; only heavy hamstring work is the Nordic.
-2. Day after a game: 15 min easy bike (or a walk) as the default; the ≤20 min run stays an option. Bike time does not count as running km.
+**21 Dec, from the pro-week comparison (research/pro-week-comparison.md):**
+1. PENDING his choice: Tue Leg A from Tue 5 Jan: DB Romanian deadlift 2 × 8 at 2 × 25 kg, after the side-step slot, replaces the hack squat (`[Guessing]`, open item). Hinge to mid-shin, back flat, 3 s down. Steps 2.5 kg per DB by the usual rules. Start load `[Guessing]`, kept low because the Nordic starts 30 Dec. Reason: hamstrings flat on the dashboard; only heavy hamstring work is the Nordic.
+2. ADOPTED (his choice 21 Dec), from Mon 21 Dec: day after a game = 15 min easy bike (or a walk) as the default, replacing the recovery run; a ≤20 min run stays an option. Bike time does not count as running km.
 Not adopted: MD-1 isometric primer (no sprint effect, evidence.md), Thursday recovery day, MD-2 plyos, landmine rotation (`[Guessing]`), recovery gadgets.
 
 ## Decisions logged as his (against or outside advice)
