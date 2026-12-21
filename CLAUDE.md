@@ -84,7 +84,7 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 
 **Gym**
 - Gym wins a one-slot day. Run minutes move; gym sessions don't.
-- **Time short → leg session first, pull-ups second.** Otherwise 2 sets of everything, keep the first exercise.
+- **2 sets of every gym exercise from 4 Jan (his choice, 21 Dec: more exercises, fewer sets).** Time short → leg session first, pull-ups second; `[Guessing]` exercises drop to 1 set first.
 - Anything added must name what it replaces.
 - Nordic hamstring curl never within 3 days of a game.
 - Explosive work (trap bar jumps, broad jumps): every rep fast; stop the set if a rep slows.
@@ -96,7 +96,7 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 - **Score the hardest set, not the average. Any failed rep = 10.**
 - Loads: two sessions in a row at ≤5 → up one step · 6–7 hold · 8+ down one step · ≤2 → up two steps. After one score ≤5 he may take one step without asking; record it.
 - Steps: 2.5 kg per dumbbell · 5 kg per side (hip thrust machine, trap bar) · 5 kg (landmine, seated calf machine) · 10 s on a hold · pull-ups +1 rep/set · push-ups +2 reps/set · broad jump and Nordic +1 rep/set.
-- **Pull-ups (his rule, 20 Dec):** fixed target 3 × 4, 2 min rest. A single failed session does not drop the step; still scored 10. Two failed sessions in a row → 3 × 3. Move to 3 × 5 only when all pull-up sessions in one week (including the one after the Sunday game) are 3 × 4 clean. A rep that slows badly → end the set; finish with 2 slow negatives (5 s).
+- **Pull-ups (his rule, 20 Dec; 2 sets from 4 Jan, his choice 21 Dec):** fixed target 2 × 4, 2 min rest. A single failed session does not drop the step; still scored 10. Two failed sessions in a row → 2 × 3. Move to 2 × 5 only when all pull-up sessions in one week (including the one after the Sunday game) are 2 × 4 clean. A rep that slows badly → end the set; finish with 2 slow negatives (5 s).
 - Wall-drive hold is no longer used (scale did not fit a 5 s max push).
 
 ---
