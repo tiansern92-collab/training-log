@@ -80,12 +80,37 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 - Fri (Leg B): low pogo hops 2 × 20 contacts in the warm-up · hack-squat calf raise (straight knee) 3 × 8 at 30 kg/side, same tempo (replaces 2 × 12).
 - No extra session; Achilles or calf pain 3/10+ → skip pogo hops that day. `[Likely Inference]`: heavy slow calf loading and low-amplitude hops build tendon stiffness; no study in this file yet.
 
-**21 Dec, from the pro-week comparison (research/pro-week-comparison.md):**
-1. PENDING his choice: Tue Leg A from Tue 5 Jan: DB Romanian deadlift 2 × 8 at 2 × 25 kg, after the side-step slot, replaces the hack squat (`[Guessing]`, open item). Hinge to mid-shin, back flat, 3 s down. Steps 2.5 kg per DB by the usual rules. Start load `[Guessing]`, kept low because the Nordic starts 30 Dec. Reason: hamstrings flat on the dashboard; only heavy hamstring work is the Nordic.
-2. ADOPTED (his choice 21 Dec), from Mon 21 Dec: day after a game = 15 min easy bike (or a walk) as the default, replacing the recovery run; a ≤20 min run stays an option. Bike time does not count as running km.
-Not adopted: MD-1 isometric primer (no sprint effect, evidence.md), Thursday recovery day, MD-2 plyos, landmine rotation (`[Guessing]`), recovery gadgets.
+**21 Dec, from the pro-week comparison (research/pro-week-comparison.md, research/exercise-ranking-2027.md):**
+- ADOPTED (his choice 21 Dec), from Mon 21 Dec: day after a game = 15 min easy bike (or a walk) as the default, replacing the recovery run; a ≤20 min run stays an option.
+- Proposed cuts (RDL in for the side-step slot; drop cable row to knee drive, renegade row, farmer hold; plank ≤5 rounds) set aside: he chose a trial of everything first (below).
+
+## Trial fortnight w/c 4 Jan and 11 Jan 2027: every exercise in (his decision, 21 Dec)
+
+He adds every exercise he raised, keeps all current ones, tries them for two weeks, then picks what to drop. Assessment Sun 17 Jan; cuts take effect in the deload w/c 18 Jan. Advice was to cut first (research/exercise-ranking-2027.md). Sunday games assumed (3, 10, 17 Jan). Running target 21 km w/c 4 Jan, 24 km w/c 11 Jan. Every new exercise gets a score each session.
+
+| Day (MD) | Session |
+|---|---|
+| Mon (MD+1) | Rest, or 15 min easy bike/walk, HR under 138 |
+| Tue (MD-5) | AM: repeat sprints 2 × 6 × 20 m (set 2 = 10 m out, stop, turn, 10 m back) [5 Jan; hills 12 Jan] → Leg A at SAFRA: pogo hops 2 × 20 in warm-up · forward bound 2 × 3 each leg · decel stick + 5-0-5 if lane · trap bar deadlift 2 × 5 at bar + 30 kg/side + broad jump × 3 · Nordic 2 × 3 · side-step slot: weighted lateral lunge 2 × 8 each, 15 kg (5 Jan) / squat to curtsy lunge 2 × 6 each, bodyweight (12 Jan) · hack squat 2 × 8 at 30 kg/side, 3 s down · **NEW: DB Romanian deadlift 2 × 8 at 2 × 25 kg**, 3 s down · seated calf 3 × 8 at 45 kg. Fitness corner: pull-ups 3 × 4 + hanging straight-leg raise 3 × 10 |
+| Wed (MD-4) | AM easy run 35–40 min, cap 138 → Upper at SAFRA: **NEW first: trap bar jump 3 × 4 at bar + 5 kg/side**, every rep fast, stop the set if one slows · bench (day-1 protocol 6 Jan) · half-kneeling landmine press 2 × 8 each at bar + 5 kg (the pro's landmine press: already in) · lat row 2 × 10 at 22.5 kg · farmer 2 × 60 s at 2 × 25 kg · push-ups 2 × 22 · renegade row 2 × 8 at 2 × 20 kg · overhead sit-up 2 × 10 at 5 kg · **NEW last: landmine reverse lunge 2 × 6 each at bar + 20 kg** (10 Dec load), stop 2 reps short |
+| Thu (MD-3) | AM VO2 session: 7 Jan 5 × 3 min at 2.4 km race pace, 2 min jog · 14 Jan 30/30 × 15. 10 min warm-up, 5 min cool-down. Fitness corner: pull-ups 3 × 4 + straight-leg raise 3 × 10 + plank 50/10, 5 rounds |
+| Fri (MD-2) | AM long run 50–55 min, cap 138 → PM Leg B (≥4 h later): pogo hops 2 × 20 · SL DB RDL to step-up 2 × 6 each at 15 kg · hip thrust 2 × 8 at 2 × 40 kg · knee-drive slot: cable knee drive 2 × 8 at 32 kg (8 Jan) / SL cable row to knee drive 2 × 6 each at ~10 kg (15 Jan) · hack-squat calf raise 3 × 8 at 30 kg/side · Copenhagen 2 × 30 s · **NEW: Pallof press 2 × 10 each side, cable at ~10 kg** (`[Guessing]` start), 2 s hold, trunk only |
+| Sat (MD-1) | Near home, ≤10 min: **NEW: split squat iso 2 × 30 s each leg, bodyweight**, back knee ~5 cm off the floor, easy effort. Sat 16 Jan also the 60 s push-up and sit-up test |
+| Sun (MD) | Game, planned 60 min → pull-ups 3 × 4 |
+
+**Flags for the trial:**
+- Wed becomes a third leg day (jumps + lunges) the day before the protected Thursday session. Lunges stop 2 reps short. Warm-up check Thursday still decides: HR over 135 at ~8:30/km or heavy legs → 20 min easy, no reps.
+- Tue Leg A runs ~75–80 min with the sprints. Time short → keep trap bar + jump, Nordic, RDL; drop the side-step slot first, then hack squat.
+- Wed Upper runs ~60 min with the run. Time short → overhead sit-up drops first (his default), then renegade row.
+- Day before the game: split squat iso only (~4 min, low load). No pogo, no plyos, no hip-flexor work on Sat.
+- Fri Pallof press loads the trunk only; it is 44 h before the game and adds no leg fatigue.
+- Hamstrings get Nordic + RDL on Tue and the RDL step-up on Fri: any hamstring tightness at the Sunday game → drop the Tue RDL to 1 set the next week.
+
+**How to judge on 17 Jan (drop an exercise if any is true):** session fatigue 7+ twice · a session over 80 min · soreness at the Sunday game traced to it · it overlaps an exercise with a trial behind it (tier list in research/exercise-ranking-2027.md) and gave no clear benefit.
 
 ## Decisions logged as his (against or outside advice)
+
+- 21 Dec: two-week trial (w/c 4 and 11 Jan) of every exercise he raised on top of the current plan: DB RDL with the hack squat kept, trap bar jump, landmine reverse lunge, Pallof press, split squat iso (Sat, day before game); landmine press already in. Advice was to cut five `[Guessing]` items first and keep session length flat. Assessment Sun 17 Jan; cuts in the deload w/c 18 Jan.
 
 - 21 Dec: front plank, Thierry Henry 50/10 method, from w/c 4 Jan, his choice: 5–10 rounds of 50 s hold, 10 s rest, Thu at the fitness corner after pull-ups + leg raise. Add-on, replaces nothing (advice: 3 rounds replacing the 3rd leg-raise set; rule: anything added names what it replaces). Safety: start at 5 rounds; end a round when hips sag or the back arches; failed round = score 10. Add 1 round after two sessions ≤5, max 10. Time short or legs heavy from intervals → plank drops first. Not the day before a game. Fills anti-extension (no other hold resists arching). `[Guessing]`: no study for planks improving football performance; 11+ includes planks.
 - 21 Dec: squat to curtsy lunge alternates weekly with the weighted lateral lunge in Leg A from w/c 4 Jan; leg days use rotating slots (his request). Advice: `[Guessing]` for transfer; rotation halves how often each rotating exercise is trained.
