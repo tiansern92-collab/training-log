@@ -80,6 +80,11 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 - Fri (Leg B): low pogo hops 2 × 20 contacts in the warm-up · hack-squat calf raise (straight knee) 3 × 8 at 30 kg/side, same tempo (replaces 2 × 12).
 - No extra session; Achilles or calf pain 3/10+ → skip pogo hops that day. `[Likely Inference]`: heavy slow calf loading and low-amplitude hops build tendon stiffness; no study in this file yet.
 
+**21 Dec, proposed from the pro-week comparison (pending his choice; research/pro-week-comparison.md):**
+1. Tue Leg A from Tue 5 Jan: DB Romanian deadlift 2 × 8 at 2 × 25 kg, after the side-step slot, replaces the hack squat (`[Guessing]`, open item). Hinge to mid-shin, back flat, 3 s down. Steps 2.5 kg per DB by the usual rules. Start load `[Guessing]`, kept low because the Nordic starts 30 Dec. Reason: hamstrings flat on the dashboard; only heavy hamstring work is the Nordic.
+2. Day after a game: 15 min easy bike (or a walk) as the default; the ≤20 min run stays an option. Bike time does not count as running km.
+Not adopted: MD-1 isometric primer (no sprint effect, evidence.md), Thursday recovery day, MD-2 plyos, landmine rotation (`[Guessing]`), recovery gadgets.
+
 ## Decisions logged as his (against or outside advice)
 
 - 21 Dec: front plank, Thierry Henry 50/10 method, from w/c 4 Jan, his choice: 5–10 rounds of 50 s hold, 10 s rest, Thu at the fitness corner after pull-ups + leg raise. Add-on, replaces nothing (advice: 3 rounds replacing the 3rd leg-raise set; rule: anything added names what it replaces). Safety: start at 5 rounds; end a round when hips sag or the back arches; failed round = score 10. Add 1 round after two sessions ≤5, max 10. Time short or legs heavy from intervals → plank drops first. Not the day before a game. Fills anti-extension (no other hold resists arching). `[Guessing]`: no study for planks improving football performance; 11+ includes planks.
