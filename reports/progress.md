@@ -1,5 +1,5 @@
 # Progress report
-Generated Wed 23 Dec 2026, 10:50 SGT
+Generated Wed 23 Dec 2026, 10:55 SGT
 
 ## Flags this week
 
@@ -56,7 +56,7 @@ Counted from the last row marked 'new baseline' or 'not comparable'. s = score.
 | Hip thrust machine (BootyBuilder) | 12-10 3×8 2 x 35 kg (s6) | 12-18 2×8 2 x 40 kg (s6) | +5 kg | 3 |
 | Landmine reverse lunge | 12-10 3×8 each 1 set bar + 10 kg then 2 sets bar + 20 kg (s3) | – | one session | 1 |
 | Pogo hops | 12-01 3×20 contacts bodyweight (s1) | 12-08 2×30 contacts bodyweight (s2) | +10 reps/set | 2 |
-| Pull-up | 12-02 3×3/3/2 bodyweight (s10) | 12-20 3×4/4/2 bodyweight (s10) | +1 reps/set | 6 |
+| Pull-up | 12-02 3×3/3/2 bodyweight (s10) | 12-22 3×4/4/2 bodyweight (s10) | +1 reps/set | 7 |
 | Push-ups feet elevated | 11-27 3× bodyweight (s3) | 12-16 2×22 bodyweight (s6) | held | 4 |
 | Renegade row | 12-05 3×8 2 x 17.5 kg (s6) | 12-16 2×8 2 x 20 kg (s6) | +2.5 kg | 3 |
 | Seated calf machine | 12-10 2×12 35 kg (s5) | 12-15 2×10 40 kg (s4) | +5 kg | 2 |

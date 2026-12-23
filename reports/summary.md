@@ -1,5 +1,5 @@
 # Training summary
-Generated Wed 23 Dec 2026, 10:50 SGT
+Generated Wed 23 Dec 2026, 10:55 SGT
 
 ## Weekly running km
 
@@ -97,6 +97,7 @@ NB 565v7: **163.5 km** of an assumed 800 km (20%). Sum of weekly totals from 14 
 - 2026-12-14: 3 × 3 at bodyweight, score 4 — 2 min rest; hardest set RPE 4; no failed rep (confirmed)
 - 2026-12-17: 3 × 4 at bodyweight, score 6 — 2 min rest; last rep of set 3 barely made
 - 2026-12-20: 3 × 4/4/2 at bodyweight, score 10 — Failed reps in set 3; set 2 reps not clean; after 80-min game
+- 2026-12-22: 3 × 4/4/2 at bodyweight, score 10 — Failed set 3; second failed session in a row → 3 x 3
 
 **Push-ups feet elevated**
 - 2026-11-27: 3 sets at bodyweight, score 3
