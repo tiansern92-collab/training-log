@@ -52,12 +52,12 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 | Day | Session |
 |---|---|
 | Mon 21 | Between games: rest, or 15 min easy bike or walk (his choice 21 Dec; ≤20 min run still allowed, cap 138). No pull-ups (failed 3 × 4 on Sun 20, back-to-back day, game Tue). No knee raises (day before a game) |
-| Tue 22 | **Done:** AM pull-ups 4/4/2 (10, second failed session in a row → 3 × 3) · game 65 min (50 CM + 15 RM), 1 goal, 3 chances created |
+| Tue 22 | **Done:** game 65 min (50 CM + 15 RM), 1 goal, 3 chances created. AM pull-ups skipped (not a failed session: the 3 × 4 target holds) |
 | Wed 23 | Easy run 7.7 km (~65 min), HR below 134, flat, any time (his decision 20 Dec; day after game, over 55 min cap). Upper moved to Fri (20 Dec) |
-| Thu 24 | Legs + power, SAFRA AM, 2 sets (the one hard session): trap bar 5 at bar + 25 kg/side + broad jump × 3 · hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg (Fri 18 failed rep → 40 kg) · Copenhagen 2 × 30 s. No run. No Nordic (Sun game ~3 days away) → pull-ups **3 × 3** (two failed sessions in a row: Sun 20 and Tue 22 both 4/4/2) paired with hanging knee raise 3 × 10 at the fitness corner (moved from Fri, 20 Dec) |
+| Thu 24 | Legs + power, SAFRA AM, 2 sets (the one hard session): trap bar 5 at bar + 25 kg/side + broad jump × 3 · hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg (Fri 18 failed rep → 40 kg) · Copenhagen 2 × 30 s. No run. No Nordic (Sun game ~3 days away) → pull-ups 3 × 4 paired with hanging knee raise 3 × 10 at the fitness corner (moved from Fri, 20 Dec) |
 | Fri 25 | Easy run 7.7 km (~65 min), HR below 134, finish by 1 pm (his decision 20 Dec; over 55 min cap) → Upper at SAFRA, 2 sets, loads held (moved from Wed, 20 Dec): landmine press 2 × 8 each at bar + 5 kg · single-arm row 30 kg · farmer 2 × 25 kg · push-ups 2 × 22, stop 2 reps short (IPPT 29 Dec) · renegade 2 × 20 kg (no pull-ups: moved to Thu). Christmas: check SAFRA hours; closed → Upper drops |
 | Sat 26 | Rest (day before game) |
-| Sun 27 | Game 1 pm, planned 60 min → pull-ups 3 × 3 after the game, no knee raises |
+| Sun 27 | Game 1 pm, planned 60 min → pull-ups 3 × 4 after the game, no knee raises |
 
 **20 Dec, his request (pending his choice):** keep an interval session this week by dropping the Thu 24 legs. Advice: no. Sun 20 ran 80 min (rule drops intervals), this is a deload, three games in 8 days already give the high-speed running, and legs are the session he drops most. If he chooses the swap: Thu 24 AM (4 min hard, 3 min jog) and a fixed HR target (174–183) for 3 reps, 10 min warm-up, 5 min cool-down; legs drop; logged as his decision.
 
@@ -177,7 +177,7 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 - Long run: done 18 Dec evening, 49 min, HR ≤134 (first over 40 min since 16 Nov). Goes first in w/c 21 Dec. Set the watch HR alert to 134, not 138. Cause on 17 Dec: route only 30 min long + lunch/work time. Next time: pick a 50-min route (or loop twice) and block 75 min including shower.
 
 - Hanging leg raise (straight legs) replaces the knee raise from w/c 28 Dec (knee raise scored 3; deload week holds loads). Evidence: Juan 2024, straight-leg raise is among the highest iliopsoas activity.
-- Pull-ups: Sun 20 4/4/2 (10), Tue 22 4/4/2 (10) → 3 × 3 for Thu 24 and Sun 27. From 4 Jan the rule moves to 2 sets (his choice 21 Dec): target 2 × 4, because sets 1 and 2 reached 4 reps both times; set 3 is where he fails. If 2 × 4 fails twice in a row → 2 × 3. His rule from 20 Dec: hold 3 × 4; two failed sessions in a row → 3 × 3; 3 × 5 once a whole week is clean. Limiter is pulling strength, not grip (his report, 20 Dec): add 2 slow negatives (jump to the top, lower over 5 s) after the last set each pull-up day, from Fri 25 Dec. [Guessing]: not in evidence.md. Replaces nothing (~1 min).
+- Pull-ups: Sun 20 4/4/2 (10); Tue 22 skipped (does not count as a fail). Thu 24 stays 3 × 4; if Thu also fails → 3 × 3. From 4 Jan: 2 × 4 (his 2-set choice; sets 1–2 reached 4 on Sun 20). His rule from 20 Dec: hold 3 × 4; two failed sessions in a row → 3 × 3; 3 × 5 once a whole week is clean. Limiter is pulling strength, not grip (his report, 20 Dec): add 2 slow negatives (jump to the top, lower over 5 s) after the last set each pull-up day, from Fri 25 Dec. [Guessing]: not in evidence.md. Replaces nothing (~1 min).
 
 - Wed 16 game: on/off times, fade point, HR file (RPE 5 given). Upper session fatigue score.
 - Upper after the deload (w/c 28 Dec): DB overhead press replaced by landmine press (18 Dec); landmine press steps 5 kg after two scores ≤5. Row 30 kg, farmer 2 × 25 kg, push-ups 2 × 22, renegade 2 × 20 kg: hold (6).
