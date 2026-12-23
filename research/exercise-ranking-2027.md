@@ -34,4 +34,4 @@ Split squat iso (isometric holds: no sprint effect, PMC8758156) · Pallof press 
 Tue: same length (RDL in, side-step slot out; hack squat kept). Fri: same. Wed: ~6 min shorter, offsets the bench added 20 Dec. Thu: plank ≤5 min.
 
 ## Update 23 Dec
-His choice: weighted step-down replaces squat to curtsy lunge, weighted single-leg wall sit replaces split squat iso, from w/c 18 Jan. Both `[Guessing]`; swaps keep session length flat.
+His choice: weighted step-down replaces squat to curtsy lunge, weighted single-leg wall sit replaces split squat iso, from w/c 4 Jan. Both `[Guessing]`; swaps keep session length flat.
