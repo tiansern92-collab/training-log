@@ -48,3 +48,5 @@ Not yet checked: evidence for the ≤10% weekly ramp rule and the score-based lo
 | Landmine reverse lunge | 4 | No transfer study; single-leg strength | none | `[Guessing]`: held since 10 Dec; Wed trial fortnight from 6 Jan |
 | Pallof press | Core (anti-rotation) | No football performance study found; covered by half-kneeling landmine press and renegade row | none | `[Guessing]`: Fri trial fortnight from 8 Jan (his request) |
 | Split squat iso (MD-1 primer) | Readiness | Isometric warm-up holds showed no effect on sprint performance | https://pmc.ncbi.nlm.nih.gov/articles/PMC8758156 | `[Guessing]`: Sat trial fortnight from 9 Jan (his request), low load |
+| Weighted step-down | Knee control, braking (2) | `[Guessing]`: no study checked; slow single-leg lowering is the same idea as eccentric braking (Chaabene 2018 narrative review) | none | His choice 23 Dec (runner's reel): replaces squat to curtsy lunge from w/c 18 Jan |
+| Weighted single-leg wall sit | Quad isometric strength | `[Guessing]`: no study checked; isometric warm-up holds showed no sprint effect (PMC8758156) | none | His choice 23 Dec: replaces split squat iso from w/c 18 Jan |

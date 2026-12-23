@@ -110,7 +110,13 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 
 **How to judge on 17 Jan (drop an exercise if any is true):** session fatigue 7+ twice · a session over 80 min · soreness at the Sunday game traced to it · it overlaps an exercise with a trial behind it (tier list in research/exercise-ranking-2027.md) and gave no clear benefit.
 
+**Swaps from w/c 18 Jan (his choice 23 Dec; from a runner's reel; both `[Guessing]`, no study checked):**
+- **Weighted step-down replaces the squat to curtsy lunge** in the Tue side-step rotation (first Tue 26 Jan; Tue 19 Jan is the lateral lunge week). Stand on one leg on a ~20 cm step, lower the other heel to the floor over 3 s, knee in line with the toes, stand back up. 2 × 8 each leg, bodyweight first. Add 2 × 7.5 kg DB once the knee stays in line for all 8 reps and it scores ≤5; then 2.5 kg per DB steps. Not the 20 kg in the clip.
+- **Weighted single-leg wall sit replaces the split squat iso** on Wed (first Wed 20 Jan). Back flat on the wall, knees at ~90°, lift one foot forward, hold. 2 × 30 s each leg, bodyweight first; then a 10 kg DB in each hand once it scores ≤5; steps +10 s or 2.5 kg per DB.
+
 ## Decisions logged as his (against or outside advice)
+
+- 23 Dec: from w/c 18 Jan, weighted step-down replaces squat to curtsy lunge (Tue rotation, first 26 Jan) and weighted single-leg wall sit replaces split squat iso (Wed, first 20 Jan). Swaps, not add-ons (advice). Both `[Guessing]`: no study checked; source is a runner's reel.
 
 - 21 Dec: dropped from w/c 4 Jan: pogo hops (Tue, Fri), hanging straight-leg raise (Tue, Thu), overhead DB sit-up (Wed), farmer hold (Wed; split squat iso 2 × 30 s each takes its slot, so Saturday is rest). Side effects: no sit-up-specific work toward IPPT sit-ups 47 (baseline 45), so restore the overhead sit-up if the Sat 16 Jan 60 s test is under 46; pogo hops were the tendon work he chose 20 Dec (heavy slow calf raises still load the Achilles); hip-flexor work falls to the Friday knee drive only.
 

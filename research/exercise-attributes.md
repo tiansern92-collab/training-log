@@ -13,7 +13,7 @@ Tags: [Certain] = a trial or meta-analysis shows the outcome · [Likely] = indir
 | Trap bar jump | LS power, Acc | [Certain] higher power than barbell jump squat https://pmc.ncbi.nlm.nih.gov/articles/PMC9966711 · transfer to sprint [Likely] |
 | Pogo hops | Spd (ankle stiffness) | [Likely] mechanism only |
 | Cable knee drive | Acc, Spd | [Certain, weak] Deane 2005, untrained people: 40-yd −3.8% https://pubmed.ncbi.nlm.nih.gov/16095411/ |
-| Split squat iso (Sat) | Readiness | [Certain] no sprint effect from isometric warm-up holds https://pmc.ncbi.nlm.nih.gov/articles/PMC8758156 |
+| Split squat iso (Wed, to 17 Jan) → weighted single-leg wall sit (from 20 Jan) | LS (quads, static) | [Certain] no sprint effect from isometric warm-up holds https://pmc.ncbi.nlm.nih.gov/articles/PMC8758156 |
 
 ## Lower-body strength
 | Exercise | Trains | Evidence |
@@ -27,7 +27,7 @@ Tags: [Certain] = a trial or meta-analysis shows the outcome · [Likely] = indir
 | Landmine reverse lunge | LS, single leg | [Guessing] |
 | SL DB RDL to step-up | LS, single leg | [Guessing] |
 | Weighted lateral lunge | LS, side-to-side | [Guessing] |
-| Squat to curtsy lunge | LS, knee control | [Guessing] |
+| Squat to curtsy lunge (to 17 Jan) → weighted step-down (from 26 Jan) | LS, knee control, braking | [Guessing] |
 | SL cable row to knee drive | Balance | [Guessing] |
 
 ## Injury prevention
