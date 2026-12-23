@@ -54,10 +54,12 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 | Mon 21 | Between games: rest, or 15 min easy bike or walk (his choice 21 Dec; ≤20 min run still allowed, cap 138). No pull-ups (failed 3 × 4 on Sun 20, back-to-back day, game Tue). No knee raises (day before a game) |
 | Tue 22 | **Done:** game 65 min (50 CM + 15 RM), 1 goal, 3 chances created. AM pull-ups skipped (not a failed session: the 3 × 4 target holds) |
 | Wed 23 | Easy run 7.7 km (~65 min), HR below 134, flat, any time (his decision 20 Dec; day after game, over 55 min cap). Upper moved to Fri (20 Dec) |
-| Thu 24 | Legs + power, SAFRA AM, 2 sets (the one hard session): trap bar 5 at bar + 25 kg/side + broad jump × 3 · hip thrust 2 × 8 at 2 × 35 kg · cable knee drive 2 × 8 at 18 kg · seated calf 2 × 10 at 45 kg (Fri 18 failed rep → 40 kg) · Copenhagen 2 × 30 s. No run. No Nordic (Sun game ~3 days away) → pull-ups 3 × 4 paired with hanging knee raise 3 × 10 at the fitness corner (moved from Fri, 20 Dec) |
-| Fri 25 | Easy run 7.7 km (~65 min), HR below 134, finish by 1 pm (his decision 20 Dec; over 55 min cap) → Upper at SAFRA, 2 sets, loads held (moved from Wed, 20 Dec): landmine press 2 × 8 each at bar + 5 kg · single-arm row 30 kg · farmer 2 × 25 kg · push-ups 2 × 22, stop 2 reps short (IPPT 29 Dec) · renegade 2 × 20 kg (no pull-ups: moved to Thu). Christmas: check SAFRA hours; closed → Upper drops |
-| Sat 26 | Rest (day before game) |
-| Sun 27 | Game 1 pm, planned 60 min → pull-ups 3 × 4 after the game, no knee raises |
+| Thu 24 | **Changed (cold, phlegm 23–24 Dec):** rest. Legs, pull-ups and knee raises missed through illness (not failed or skipped; pull-ups do not count toward 3 × 3). Optional 15–20 min easy walk |
+| Fri 25 | **Changed (cold):** no run, no Upper. Rest or 20 min easy walk |
+| Sat 26 | **Changed (cold):** symptoms clearly better → 20 min easy, HR under 138. Otherwise rest |
+| Sun 27 | Game 1 pm: **undecided** (advice: skip to protect Tuesday's IPPT). No pull-ups |
+| Mon 28 | Rest. Decide on the IPPT |
+| Tue 29 | IPPT 5:30 pm only if symptoms are gone and Saturday's easy session felt normal; otherwise rebook. Sessions from 30 Dec (Nordic, Thu 31 intervals) depend on full recovery. Missed sessions are not made up |
 
 **20 Dec, his request (pending his choice):** keep an interval session this week by dropping the Thu 24 legs. Advice: no. Sun 20 ran 80 min (rule drops intervals), this is a deload, three games in 8 days already give the high-speed running, and legs are the session he drops most. If he chooses the swap: Thu 24 AM (4 min hard, 3 min jog) and a fixed HR target (174–183) for 3 reps, 10 min warm-up, 5 min cool-down; legs drop; logged as his decision.
 
