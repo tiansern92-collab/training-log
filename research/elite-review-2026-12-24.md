@@ -21,13 +21,13 @@ He cannot reach pro level on every marker at 34, and the plan cannot show how cl
 | Aerobic (VO2max) | median 58.3 ml/kg/min (Asimakidis 2025) | ~50 est. from 2.4 km 10:21 (Cooper formula) [Likely Inference] | Most trainable area. 2.4 km 9:30 (his March target) ≈ 54. Pro median ≈ 8:46: unlikely within a year [Guessing] |
 | Repeat sprint | 6 × 20 m total 17.8–19.3 s | not tested | Trainable; goal 1 has had no session in a month |
 | 20 m sprint | 2.75 s national team; 2.86 recreational ref | not tested | Top speed is largely fixed by genetics and age; a few % gain is realistic [Likely Inference] |
-| Leg strength | half squat ~2.2 × body weight (Wisløff 2004) | trap bar 2 × 5 at bar + 25 kg/side, score 3; body weight not on file | Cannot compare without body weight |
+| Leg strength | half squat 1RM 2.24 × body weight = 157 kg at his 70 kg (Wisløff 2004) | trap bar 2 × 5 at ~75 kg (bar + 25 kg/side, bar assumed 25 kg `[Guessing]`), score 3 → 1RM at least ~88 kg = 1.25 × BW (floor); with the reps he had left, likely ~1.5–1.7 × BW `[Guessing]` | Biggest measurable gap. Different lift from the half squat, so trend only. A 3-rep max test on a non-game week gives the real number |
 | Injury prevention | Nordic, Copenhagen routine in pro and 11+ programmes | Nordic 0, Copenhagen 3 sessions | Low cost, strong evidence, not being done |
 | Gym volume | pro sessions: 5–6 exercises | trial Leg A ~9 items + sprints | More items, lower completion |
 | Recovery | sleep, planned low days | broken sleep (young child); MD+1 bike now default | Sleep is the lever; little to change |
 
 ## Recommendations
-1. **Test the pro markers on Tue 5 Jan** (first repeat-sprint session): 20 m sprint best of 2, then set 1 of the repeat sprints timed (6 × 20 m total), phone video at the finish line. Only if fully over the cold: no symptoms for 3 days and easy-run HR back to his normal 120–125; otherwise the first repeat-sprint Tuesday after that. Add body weight to the file. Replaces nothing: uses the planned session. Retest monthly.
+1. **Test the pro markers on Tue 5 Jan** (first repeat-sprint session): 20 m sprint best of 2, then set 1 of the repeat sprints timed (6 × 20 m total), phone video at the finish line. Only if fully over the cold: no symptoms for 3 days and easy-run HR back to his normal 120–125; otherwise the first repeat-sprint Tuesday after that. Replaces nothing: uses the planned session. Retest monthly.
 2. **Tuesday order: sprints, trap bar + broad jump, Nordic come first and are never dropped**; the rest of Leg A drops to 1 set or goes when time is short. Reason: goal 1 has had zero sessions.
 3. **At the 17 Jan review, cap each gym session at 6 exercises** (the pro's count), keeping Tier A items (research/exercise-ranking-2027.md).
 

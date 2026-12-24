@@ -54,7 +54,7 @@ Sources: Asimakidis 2025 (above); Bangsbo, Iaia & Krustrup 2008, Sports Med 38:3
 ## Limits of the comparison
 
 - **Interval HR is not a benchmark.** Pros train 4 × 4 min at 90–95% max HR, the same as his Thursday session (Helgerud 2001, in `evidence.md`). Hitting 174–183 bpm shows effort, not fitness. Fitness shows as more distance per rep at the same HR, or faster HR recovery. Pace per rep is the number to track.
-- **Strength has no data.** His trap bar sets are 5 reps scored 3 out of 10, far from a max, and the trap bar is a different lift from the half squat. The repo holds no body weight, so no relative strength can be calculated.
+- **Strength has no data.** His trap bar sets are 5 reps scored 3 out of 10, far from a max, and the trap bar is a different lift from the half squat. Body weight 70 kg (24 Dec): floor estimate 1.25 × body weight vs 2.24 proxy; see research/elite-review-2026-12-24.md.
 - **Timing method matters.** Phone or hand timing reads faster than timing gates by roughly 0.1–0.2 s on short sprints `[Likely Inference]`. Compare his own numbers over time, not to the pro row to the hundredth.
 
 ## What it takes to fill the gaps (cheapest first)

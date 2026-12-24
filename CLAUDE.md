@@ -49,6 +49,7 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 - Karvonen zones (max 193, rest 55): Z1 124–138 · Z2 138–152 · Z3 152–165 · Z4 165–179 · Z5 179–193.
 - Easy pace: 8:00–9:00/km keeps him under 138. At 7:20–7:30/km he averages 140–143.
 - Pull-up max: 5 bodyweight (12 Oct). Not retested.
+- Body weight: **70 kg** (his report, 24 Dec 2026). Trap bar's own weight not recorded: assume 25 kg `[Guessing]` until he checks.
 
 ---
 
