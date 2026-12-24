@@ -54,8 +54,8 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 | Mon 21 | Between games: rest, or 15 min easy bike or walk (his choice 21 Dec; ≤20 min run still allowed, cap 138). No pull-ups (failed 3 × 4 on Sun 20, back-to-back day, game Tue). No knee raises (day before a game) |
 | Tue 22 | **Done:** game 65 min (50 CM + 15 RM), 1 goal, 3 chances created. AM pull-ups skipped (not a failed session: the 3 × 4 target holds) |
 | Wed 23 | Easy run 7.7 km (~65 min), HR below 134, flat, any time (his decision 20 Dec; day after game, over 55 min cap). Upper moved to Fri (20 Dec) |
-| Thu 24 | **Changed (cold, phlegm 23–24 Dec):** rest. Legs, pull-ups and knee raises missed through illness (not failed or skipped; pull-ups do not count toward 3 × 3). Optional 15–20 min easy walk |
-| Fri 25 | **Changed (cold):** no run, no Upper. Rest or 20 min easy walk |
+| Thu 24 | **Done instead of rest:** easy run 52 min, 5.9 km, max HR 130, mostly 120–125 (his typical range, not a measured average), RPE 2. Cold: throat phlegm only. Legs, pull-ups and knee raises missed through illness (not failed or skipped; pull-ups do not count toward 3 × 3) |
+| Fri 25 | **Changed (cold):** rest; no second run, no Upper. 20 min easy walk at most |
 | Sat 26 | **Changed (cold):** symptoms clearly better → 20 min easy, HR under 138. Otherwise rest |
 | Sun 27 | Game 1 pm: **undecided** (advice: skip to protect Tuesday's IPPT). No pull-ups |
 | Mon 28 | Rest. Decide on the IPPT |

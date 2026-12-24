@@ -1,5 +1,5 @@
 # Progress report
-Generated Thu 24 Dec 2026, 07:09 SGT
+Generated Thu 24 Dec 2026, 11:28 SGT
 
 ## Flags this week
 
@@ -11,7 +11,6 @@ Easy pace and HR use measured easy and long runs only (no estimates).
 
 | Week of | km | Runs | Longest | Easy pace | Easy avg HR |
 |---|---:|---:|---:|---|---:|
-| 26 Oct | 8.0 | – | – | – | – |
 | 02 Nov | 12.8 | – | – | – | – |
 | 09 Nov | 9.5 | – | – | – | – |
 | 16 Nov | 17.9 | – | – | – | – |
@@ -19,6 +18,7 @@ Easy pace and HR use measured easy and long runs only (no estimates).
 | 30 Nov | 9.5 | 3 | 33 min | 8:03/km | 130 |
 | 07 Dec | 9.4 | 3 | 40.55 min | – | – |
 | 14 Dec | 20.4 | 5 | 65 min | 8:31/km | 122 |
+| 21 Dec | 5.9 | 1 | 52 min | 8:49/km | – |
 
 ## Long runs and quality runs: HR
 
@@ -29,6 +29,7 @@ Long-run cap: avg under 138. Interval target: 174–183. Progress = same HR at a
 | 12-17 | 30 min | 7:54/km | no HR | no HR |
 | 12-18 | 49 min | 9:04/km | 122 | 134 |
 | 12-19 | 65 min | 8:26/km | no HR | 134 |
+| 12-24 | 52 min | 8:49/km | no HR | 130 |
 
 | Date | Session | Reps done / plan | Max HR | Time at 174+ |
 |---|---|---:|---:|---:|
