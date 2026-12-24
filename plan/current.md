@@ -112,6 +112,11 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 
 **How to judge on 17 Jan (drop an exercise if any is true):** session fatigue 7+ twice · a session over 80 min · soreness at the Sunday game traced to it · it overlaps an exercise with a trial behind it (tier list in research/exercise-ranking-2027.md) and gave no clear benefit.
 
+**From the elite review (his choice 24 Dec; research/elite-review-2026-12-24.md):**
+- **Pro sprint tests on Tue 5 Jan**, inside the repeat-sprint session, only if fully over the cold (no symptoms for 3 days, easy-run HR back to 120–125); otherwise the first repeat-sprint Tuesday after that. After the warm-up: 20 m sprint × 2, best time; then time set 1 of the repeat sprints (6 × 20 m, total of the six). Phone video at the finish line, side-on. Record in data/sessions.csv and update research/elite-benchmarks.csv (20 m sprint, 6 × 20 m total). Retest monthly.
+- **Tuesday order, never dropped:** repeat sprints (or hills) → trap bar deadlift + broad jump → Nordic. Everything else in Leg A drops to 1 set or goes first when time is short.
+- Not chosen: 6-exercise cap per session at the 17 Jan review.
+
 **Swaps from w/c 4 Jan (his choice 23 Dec; from a runner's reel; both `[Guessing]`, no study checked):**
 - **Weighted step-down replaces the squat to curtsy lunge** in the Tue side-step rotation (first Tue 12 Jan; Tue 5 Jan is the lateral lunge week). Stand on one leg on a ~20 cm step, lower the other heel to the floor over 3 s, knee in line with the toes, stand back up. 2 × 8 each leg, bodyweight first. Add 2 × 7.5 kg DB once the knee stays in line for all 8 reps and it scores ≤5; then 2.5 kg per DB steps. Not the 20 kg in the clip.
 - **Weighted single-leg wall sit replaces the split squat iso** on Wed (first Wed 6 Jan). Back flat on the wall, knees at ~90°, lift one foot forward, hold. 2 × 30 s each leg, bodyweight first; then a 10 kg DB in each hand once it scores ≤5; steps +10 s or 2.5 kg per DB.
