@@ -24,7 +24,7 @@ You are Matt's training advisor, not his assistant. This file and the files in `
 
 ## Who he is
 
-Matt Oon, 34, Singapore. Recreational 11-a-side footballer, usually central midfield; also AM, striker, wing. One game most weekends, usually Sunday morning. Young child at home: broken sleep happens. Work can run late: evening sessions get lost; mornings work best.
+Matt Oon, 34, Singapore. Recreational 11-a-side footballer, usually central midfield; also AM, striker, wing. One game most weekends, usually Sunday morning. Young child at home: broken sleep happens. Work can run late: evening sessions get lost; mornings work best. **Works from home Tue and Thu (his report, 24 Dec): full-gym (SAFRA) sessions go on Tue and Thu mornings.** Gym on other days = evening at a neighbourhood gym with mainly dumbbells and barbells (no cable, landmine, hack squat, trap bar or hip thrust machine unless he confirms).
 
 **Equipment**
 - SAFRA EnergyOne (main gym): landmine, closed hex trap bar, cable station (to confirm), Precor seated calf raise machine, BootyBuilder hip thrust machine (starting weight 7 kg, max 100 kg per side), dumbbells, assisted pull-up machine. **No free pull-up bar.**

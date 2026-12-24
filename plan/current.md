@@ -86,6 +86,23 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 - ADOPTED (his choice 21 Dec), from Mon 21 Dec: day after a game = 15 min easy bike (or a walk) as the default, replacing the recovery run; a ≤20 min run stays an option.
 - Proposed cuts (RDL in for the side-step slot; drop cable row to knee drive, renegade row, farmer hold; plank ≤5 rounds) set aside: he chose a trial of everything first (below).
 
+## PROPOSED 24 Dec, pending his approval: week from 4 Jan rebuilt around WFH Tue/Thu
+
+Reason: full gym only on Tue and Thu mornings (WFH); Wed/Fri gym would be evening, neighbourhood gym, dumbbells and barbell. Assumptions until he confirms: Tue/Thu mornings allow ~90 min; Wed and Fri morning runs fit before the office; neighbourhood gym has a flat/incline bench and a rack with safety pins.
+
+| Day | Session |
+|---|---|
+| Mon (MD+1) | Rest, or 15 min easy bike/walk, HR under 138 |
+| Tue (MD-5), SAFRA AM, ~80 min | Unchanged: sprints (or hills with 3 × 20 m first) → trap bar 2 × 5 at bar + 30 kg/side + broad jump × 3 → Nordic 2 × 3 (never dropped) → forward bounds, decel/5-0-5, side-step slot, hack squat, DB RDL 2 × 8 at 2 × 25 kg, seated calf 2 × 8 at 45 kg. Pull-ups 2 × 4 at the fitness corner |
+| Wed (MD-4) | AM long run 50–55 min, cap 138. Evening, neighbourhood gym, ~45 min: bench · half-kneeling single-arm DB press 2 × 8 each at 15 kg (sub for landmine press) · chest-supported DB row 2 × 10 at 22.5 kg (no incline bench → single-arm DB row 2 × 10 at 30 kg) · single-leg wall sit 2 × 30 s each · push-ups 2 × 22 · renegade row 2 × 8 at 2 × 20 kg · DB single-leg calf raise on a step 2 × 8 each at 15 kg, 2 s up, 1 s hold, 3 s down (sub for hack-squat calf raise) · band Pallof press 2 × 8 each side (no band → stays Thu at SAFRA) |
+| Thu (MD-3), SAFRA AM, ~75 min | 10 min warm-up → trap bar jump 2 × 4 at bar + 5 kg/side (fresh, before the reps) → VO2 session (rotation) → 5 min cool-down → Leg B: SL DB RDL to step-up 2 × 6 each at 15 kg · landmine reverse lunge 2 × 6 each at bar + 20 kg (moved from Wed) · hip thrust machine 2 × 8 at 2 × 40 kg · knee-drive slot (cable 32 kg / SL cable row ~10 kg) · Copenhagen 2 × 30 s. Fitness corner: pull-ups 2 × 4 + plank 50/10, 5 rounds |
+| Fri (MD-2) | Easy run 35–40 min, cap 138. Nothing else |
+| Sat (MD-1) | Rest |
+| Sun (MD) | Game, planned 60 min → pull-ups 2 × 4 |
+
+Checks: Tuesday never-drop order intact · Thursday reps come before any leg lifting · no leg lifting the evening before Thursday except the wall sit and calf raise (low damage) · Friday (MD-2) is one easy run, the lightest pro-style MD-2 so far · the evening slot (most often lost) holds Upper, which is not a goal.
+Risks: Thursday is long (~75 min + corner); time short → Leg B drops to 1 set, Copenhagen and hip thrust keep 2. Long run on an office morning: if it does not fit, tell us before 4 Jan.
+
 ## Trial fortnight w/c 4 Jan and 11 Jan 2027: every exercise in (his decision, 21 Dec)
 
 He adds every exercise he raised, keeps all current ones, tries them for two weeks, then picks what to drop. Assessment Sun 17 Jan; cuts take effect in the deload w/c 18 Jan. Advice was to cut first (research/exercise-ranking-2027.md). Sunday games assumed (3, 10, 17 Jan). Running target 21 km w/c 4 Jan, 24 km w/c 11 Jan. Every new exercise gets a score each session.
