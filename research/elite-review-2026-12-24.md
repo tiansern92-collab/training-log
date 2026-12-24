@@ -1,6 +1,6 @@
 # Program review against elite football (24 Dec 2026)
 
-Scope: plan from w/c 4 Jan 2027 and what he completed 24 Nov – 24 Dec (data/sessions.csv, data/games.csv, data/lifts.csv). Recommendations only; plan unchanged until he picks.
+Scope (narrowed 24 Dec, his request): physical preparation only, benchmarked to pro standards, goal = play competitively. Plan from w/c 4 Jan 2027 and what he completed 24 Nov – 24 Dec (data/sessions.csv, data/games.csv, data/lifts.csv). Recommendations only; plan unchanged until he picks.
 
 ## Bottom line
 He cannot reach pro level on every marker at 34, and the plan cannot show how close he is: none of the three main pro football markers (20 m sprint, 6 × 20 m repeat sprint, Yo-Yo IR1) has ever been tested. The plan's biggest weakness is not exercise choice: the sessions tied to his top goals are the ones that do not happen.
@@ -13,7 +13,6 @@ He cannot reach pro level on every marker at 34, and the plan cannot show how cl
 | Hills | 2 | 2 partial (4/6, 5/6) |
 | Nordic | planned since 10 Dec | 0 |
 | Broad jumps | weekly | 1 session |
-| Ball work | not in plan | 0 |
 | Games | 9 | 9; 4 over the 60-min plan |
 
 ## Area by area
@@ -24,17 +23,17 @@ He cannot reach pro level on every marker at 34, and the plan cannot show how cl
 | 20 m sprint | 2.75 s national team; 2.86 recreational ref | not tested | Top speed is largely fixed by genetics and age; a few % gain is realistic [Likely Inference] |
 | Leg strength | half squat ~2.2 × body weight (Wisløff 2004) | trap bar 2 × 5 at bar + 25 kg/side, score 3; body weight not on file | Cannot compare without body weight |
 | Injury prevention | Nordic, Copenhagen routine in pro and 11+ programmes | Nordic 0, Copenhagen 3 sessions | Low cost, strong evidence, not being done |
-| Ball work | pro week: daily ball work; Tue PM ball mastery | none | Largest football gap per minute spent [Likely Inference] |
 | Gym volume | pro sessions: 5–6 exercises | trial Leg A ~9 items + sprints | More items, lower completion |
 | Recovery | sleep, planned low days | broken sleep (young child); MD+1 bike now default | Sleep is the lever; little to change |
 
 ## Recommendations
 1. **Test the pro markers on Tue 5 Jan** (first repeat-sprint session): 20 m sprint best of 2, then set 1 of the repeat sprints timed (6 × 20 m total), phone video at the finish line. Add body weight to the file. Replaces nothing: uses the planned session. Retest monthly.
 2. **Tuesday order: sprints, trap bar + broad jump, Nordic come first and are never dropped**; the rest of Leg A drops to 1 set or goes when time is short. Reason: goal 1 has had zero sessions.
-3. **Ball mastery 15 min on Saturday at the fitness corner** (juggling, close control, 10 strikes at a wall), light, near home, fits the Saturday rule; pros do light ball work on MD-1. Replaces Saturday rest. `[Guessing]`: no trial checked for adult amateurs; skill improves with practice.
-4. **At the 17 Jan review, cap each gym session at 6 exercises** (the pro's count), keeping Tier A items (research/exercise-ranking-2027.md).
+3. **At the 17 Jan review, cap each gym session at 6 exercises** (the pro's count), keeping Tier A items (research/exercise-ranking-2027.md).
 
 Not recommended:
 - A second interval session a week: he rejected it 20 Dec, and the problem is completion (1 full session in a month), not frequency. Hold.
 - Changing the IPPT target or the 2-set rule.
 - Recovery gadgets (cryo, compression, sauna).
+
+Out of scope (his choice 24 Dec): ball work. Note: physical gains show in games only if technique keeps up; he does ~30 min of ball work before matches.
