@@ -71,7 +71,7 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 - He does not send morning resting HR (his decision, 18 Nov).
 
 **Quality sessions**
-- Tuesday alternates weekly: hills ↔ repeat sprints. Repeat sprints = 2 × 6 × 20 m at 100%, 20 s walk back, 4 min between sets. Hills = 6 × 30 s at 85–90% effort; next rep only when HR <140 at 90 s.
+- Tuesday alternates weekly: hills ↔ repeat sprints. Repeat sprints = 2 × 6 × 20 m at 100%, 20 s walk back, 4 min between sets. Hills = 6 × 30 s at 85–90% effort; next rep only when HR <140 at 90 s. From 4 Jan, hills sessions start with 3 × 20 m sprints at 95–100% after the warm-up (his choice 24 Dec).
 - Thursday: (4 min hard, 3 min jog) and a fixed HR target (174–183) for N reps. Full 10 min warm-up, 5 min cool-down. 4 reps from w/c 14 Dec; 3 reps if legs are heavy or sore after a long game.
 - Warm-up check before hills/intervals/sprints: HR above 135 at ~8:30/km or heavy legs → no reps, 20 min easy instead.
 - Knock check: 10 single-leg hops; pain 3/10+ or a limp → no run.
@@ -105,7 +105,7 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 ## His failure modes: hold him to these
 
 - Runs go longer than planned.
-- The long run gets dropped: none in w/c 23 Nov, 30 Nov or 7 Dec (longest run since 23 Nov: 38.5 min); on 14 Dec he nearly dropped it again. Protect it first when planning. Put it ≥48 h before a game, never the day before.
+- The long run gets dropped: none in w/c 23 Nov, 30 Nov or 7 Dec (longest run since 23 Nov: 38.5 min); on 14 Dec he nearly dropped it again. Protect it first when planning. Put it ≥48 h before a game, never the day before. From 4 Jan it sits on Wednesday (MD-4), his choice 24 Dec.
 - Leg gym, hills and upper get dropped; easy runs and pull-ups don't.
 - Evening sessions get lost. Mornings work.
 - Scores missing, or averaged so they hide a failed rep.
