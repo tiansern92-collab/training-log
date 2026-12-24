@@ -90,7 +90,7 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 - Nordic hamstring curl never within 3 days of a game.
 - Explosive work (trap bar jumps, broad jumps): every rep fast; stop the set if a rep slows.
 - **Saturday: ≤30 min, light, done early, near home** (mornings are for his daughter; no gym travel). Usually pull-ups at the fitness corner. Upper goes on a weekday.
-- Hip flexor work: cable knee drive (or cable row to knee drive) in Friday Leg B. Hanging leg raise dropped from w/c 4 Jan (his choice, 21 Dec). Not the day before a game.
+- Hip flexor work: cable knee drive (or cable row to knee drive) in Leg B, which sits on Thursday from 4 Jan (his choice 24 Dec). Hanging leg raise dropped from w/c 4 Jan (his choice, 21 Dec). Not the day before a game.
 
 **Scoring and loads**
 - Two scores per session: one per exercise (sets the load) and one session fatigue (7+ → cut sets, not load).
