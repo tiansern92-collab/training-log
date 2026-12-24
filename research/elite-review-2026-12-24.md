@@ -27,7 +27,7 @@ He cannot reach pro level on every marker at 34, and the plan cannot show how cl
 | Recovery | sleep, planned low days | broken sleep (young child); MD+1 bike now default | Sleep is the lever; little to change |
 
 ## Recommendations
-1. **Test the pro markers on Tue 5 Jan** (first repeat-sprint session): 20 m sprint best of 2, then set 1 of the repeat sprints timed (6 × 20 m total), phone video at the finish line. Add body weight to the file. Replaces nothing: uses the planned session. Retest monthly.
+1. **Test the pro markers on Tue 5 Jan** (first repeat-sprint session): 20 m sprint best of 2, then set 1 of the repeat sprints timed (6 × 20 m total), phone video at the finish line. Only if fully over the cold: no symptoms for 3 days and easy-run HR back to his normal 120–125; otherwise the first repeat-sprint Tuesday after that. Add body weight to the file. Replaces nothing: uses the planned session. Retest monthly.
 2. **Tuesday order: sprints, trap bar + broad jump, Nordic come first and are never dropped**; the rest of Leg A drops to 1 set or goes when time is short. Reason: goal 1 has had zero sessions.
 3. **At the 17 Jan review, cap each gym session at 6 exercises** (the pro's count), keeping Tier A items (research/exercise-ranking-2027.md).
 
