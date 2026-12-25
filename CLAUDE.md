@@ -71,7 +71,8 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 - He does not send morning resting HR (his decision, 18 Nov).
 
 **Quality sessions**
-- Tuesday alternates weekly: hills ↔ repeat sprints. Repeat sprints = 2 × 6 × 20 m at 100%, 20 s walk back, 4 min between sets. Hills = 6 × 30 s at 85–90% effort; next rep only when HR <140 at 90 s. From 4 Jan, hills sessions start with 3 × 20 m sprints at 95–100% after the warm-up (his choice 24 Dec).
+- Tuesday alternates weekly: hills ↔ repeat sprints. Repeat sprints = 2 × 6 × 20 m at 100%, 20 s walk back, 4 min between sets. Hills = 6 × 30 s at 85–90% effort; next rep only when HR <140 at 90 s. From 12 Jan, Tuesdays start with top-speed sprints (20 m build-up + 20 m at full speed, 4 min walk between reps): dates, reps and stop rules in `plan/current.md`, "Top-speed block" (25 Dec; replaces the 3 × 20 m before hills).
+- Mechanics block (5 min: pogo hops, marching knee drive, floor pedalling) before the Tue, Wed, Thu and Fri sessions from 4 Jan. Never Sat, Sun or Mon.
 - Thursday: (4 min hard, 3 min jog) and a fixed HR target (174–183) for N reps. Full 10 min warm-up, 5 min cool-down. 4 reps from w/c 14 Dec; 3 reps if legs are heavy or sore after a long game.
 - Warm-up check before hills/intervals/sprints: HR above 135 at ~8:30/km or heavy legs → no reps, 20 min easy instead.
 - Knock check: 10 single-leg hops; pain 3/10+ or a limp → no run.
