@@ -55,10 +55,10 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 | Tue 22 | **Done:** game 65 min (50 CM + 15 RM), 1 goal, 3 chances created. AM pull-ups skipped (not a failed session: the 3 × 4 target holds) |
 | Wed 23 | Easy run 7.7 km (~65 min), HR below 134, flat, any time (his decision 20 Dec; day after game, over 55 min cap). Upper moved to Fri (20 Dec) |
 | Thu 24 | **Done instead of rest:** easy run 52 min, 5.9 km, max HR 130, mostly 120–125 (his typical range, not a measured average), RPE 2. Cold: throat phlegm only. Legs, pull-ups and knee raises missed through illness (not failed or skipped; pull-ups do not count toward 3 × 3) |
-| Fri 25 | **Changed (cold):** rest; no second run, no Upper. 20 min easy walk at most |
-| Sat 26 | **Changed (cold):** symptoms clearly better → 20 min easy, HR under 138. Otherwise rest |
+| Fri 25 | **Done instead of rest:** easy run 52 min, 6.5 km, max HR 138 (avg not reported). Mostly recovered (his report). Over the 40 min cap; week 12.4 km vs 10 target. No Upper |
+| Sat 26 | **Rest** (recommended 25 Dec: Friday already tested an easy effort, and the week is 2.4 km over target; pays it back) |
 | Sun 27 | Game 1 pm: **undecided** (advice: skip to protect Tuesday's IPPT). No pull-ups |
-| Mon 28 | Rest. Decide on the IPPT |
+| Mon 28 | Rest. Decide on the IPPT: go only if symptoms are gone and legs feel fresh |
 | Tue 29 | IPPT 5:30 pm only if symptoms are gone and Saturday's easy session felt normal; otherwise rebook. Sessions from 30 Dec (Nordic, Thu 31 intervals) depend on full recovery. Missed sessions are not made up |
 
 **20 Dec, his request (pending his choice):** keep an interval session this week by dropping the Thu 24 legs. Advice: no. Sun 20 ran 80 min (rule drops intervals), this is a deload, three games in 8 days already give the high-speed running, and legs are the session he drops most. If he chooses the swap: Thu 24 AM (4 min hard, 3 min jog) and a fixed HR target (174–183) for 3 reps, 10 min warm-up, 5 min cool-down; legs drop; logged as his decision.
