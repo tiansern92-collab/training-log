@@ -88,6 +88,8 @@ Held: Nordic 2 × 3 — first session Wed 30 Dec (Tue 29 is the IPPT; ≥3 days 
 
 ## APPROVED 24 Dec (his choice): week from 4 Jan rebuilt around WFH Tue/Thu
 
+**SUPERSEDED 25 Dec for exercise content: see "Speed-first plan" below. The day each session falls on is unchanged.**
+
 This table sets which day each session falls on. Where it differs from the trial fortnight table below, this one wins; exercise details (loads, rotations, step-down, wall sit, 15:15, sprint tests) come from the trial section.
 
 Reason: full gym only on Tue and Thu mornings (WFH); Wed/Fri gym would be evening, neighbourhood gym, dumbbells and barbell. Assumptions until he confirms: Tue/Thu mornings allow ~90 min; Wed and Fri morning runs fit before the office; neighbourhood gym has a flat/incline bench and a rack with safety pins.
@@ -105,39 +107,58 @@ Reason: full gym only on Tue and Thu mornings (WFH); Wed/Fri gym would be evenin
 Checks: Tuesday never-drop order intact · Thursday reps come before any leg lifting · no leg lifting the evening before Thursday except the wall sit and calf raise (low damage) · Friday (MD-2) is one easy run, the lightest pro-style MD-2 so far · the evening slot (most often lost) holds Upper, which is not a goal.
 Risks: Thursday is long (~75 min + corner); time short → Leg B drops to 1 set, Copenhagen and hip thrust keep 2. Long run on an office morning: if it does not fit, tell us before 4 Jan.
 
-## Top-speed block from w/c 4 Jan (added 25 Dec at his request; easy to reverse)
+## Speed-first plan from w/c 4 Jan (25 Dec, his choice)
 
-Wins over the tables above and below where they differ. Evidence rows: research/evidence.md, 25 Dec.
+**This section wins over every table above and below for w/c 4 Jan onwards.** He asked for the exercises that get in the way of top speed to go, benchmarked against elite 100/200 m sprinters. The two-week "every exercise in" trial is cancelled; the 17 Jan review becomes a check of soreness and session length. Evidence: research/evidence.md, 25 Dec rows.
 
-**Why:** no planned sprint was longer than 20 m. Players usually reach top speed at 20–40 m (Haugen 2013), so the plan trained acceleration, not top speed. No sprint session is logged from 24 Nov to 24 Dec.
-
-**A. Top-speed sprints: 20 m build-up + 20 m at full speed, tall posture, then slow down gradually over 20 m or more.** Needs ~60 m, flat, dry. Walk 4 min between reps. Done fresh, before everything else.
-
-| Date | Session |
+| Day | Session |
 |---|---|
-| Tue 5 Jan | None. The approved 20 m tests and repeat sprints stand (first sprint session back) |
-| Tue 12 Jan (hills week) | 3 reps at 90–95%. Replaces the 3 × 20 m sprints and the forward bounds |
-| Tue 19 Jan (deload, repeat-sprint week) | 2 reps at 100%, timed from video. Replaces the forward bounds and gym-floor decel drills (set 2 of the repeat sprints keeps the stops and turns) |
-| Tue 26 Jan (hills week) | 3 reps at 100%. Same replacements as 12 Jan |
-| From Tue 2 Feb | 3 reps every Tuesday; 4 reps if the last two sessions had no hamstring tightness and no slowing. Timed every 4 weeks |
+| Mon (MD+1) | Rest, or 15 min easy bike/walk, HR under 138 |
+| Tue (MD-5), SAFRA AM: **speed day** | 10 min warm-up incl. mechanics block → top-speed sprints → 1 set of repeat sprints 6 × 20 m, 20 s walk back → **barbell pogo hops 2 × 10 at 40 kg** → trap bar 2 × 5 at bar + 30 kg/side + broad jump × 3 → Nordic 2 × 3 → DB RDL 2 × 8 at 2 × 25 kg, 3 s down → seated calf 2 × 8 at 45 kg. Corner: pull-ups 2 × 4 |
+| Wed (MD-4) | Marching knee drive 2 min, no hops → AM long run 50–55 min, cap 138. Evening, neighbourhood gym, ~25 min: bench (day-1 protocol 6 Jan) · chest-supported DB row 2 × 10 at 22.5 kg (no incline bench → single-arm row at 30 kg) · push-ups 2 × 22 · DB single-leg calf raise 2 × 8 each at 15 kg |
+| Thu (MD-3), SAFRA AM | 10 min warm-up → mechanics block → trap bar jump 2 × 4 at bar + 5 kg/side → VO2 session (rotation unchanged) → 5 min cool-down → hip thrust machine 2 × 8 at 2 × 40 kg · cable knee drive 2 × 8 at 32 kg · Copenhagen 2 × 30 s. Corner: pull-ups 2 × 4 |
+| Fri (MD-2) | Mechanics block (no pedalling) → easy run 35–40 min, cap 138 |
+| Sat (MD-1) | Rest. Sat 16 Jan: 60 s push-up and sit-up test |
+| Sun (MD) | Game, planned 60 min → pull-ups 2 × 4 |
 
-- 100% only after 5 and 12 Jan were both done with no hamstring tightness. Fully over the cold first (same test as 5 Jan). Warm-up check applies. Stop the set if a rep is visibly slower or a hamstring tightens.
-- Two-game week → these drop. Never within 3 days of a game.
-- Film one rep side-on, slow motion, from the middle of the fast 20 m. Time of the fast 20 m: ~2.27 s national team, ~2.35 s Norwegian 3rd–5th division (sum of Haugen 2013 20–30 and 30–40 m splits; timing gates, so phone timing is a trend only).
+**Tuesday sprints.** Top-speed rep = 20 m build-up + 20 m at full speed, tall posture, then slow down over 20 m or more. Flat ~60 m. Walk 4 min between reps.
 
-**B. Mechanics block, 5 min, Tue · Wed · Thu · Fri before the session.** Not Sat (day before the game), Sun (game) or Mon (day after).
-- 5 rounds, one a minute: 10 s small quick two-leg pogo hops, bodyweight, stiff ankles; then in the rest, marching knee drive 5 each leg, knee to hip height.
-- Tue and Thu only: 4 of the 5 rests use face-down pedalling instead, 4 s as fast as possible, no band.
-- Tue: replaces the last 5 min of the warm-up jog. Thu: replaces the plank 50/10. Wed and Fri: adds 5 min, replaces nothing.
-- Weeks 1–2: 5 rounds. Weeks 3–4: 6 rounds. Weighted hops (2 × 5 kg DB, `[Guessing]`) considered from w/c 1 Feb if there is no calf, shin or Achilles pain. Pain 3/10+ → skip the hops.
+| Date | Top-speed reps | Repeat-sprint set (6 × 20 m) |
+|---|---|---|
+| 5 Jan | None: 20 m test × 2 instead (approved 24 Dec) | Straight, timed |
+| 12 Jan | 3 at 90–95% | 10 m out, stop, turn, 10 m back |
+| 19 Jan (deload) | 2 at 100%, timed from video | Straight |
+| 26 Jan | 3 at 100% | With turns |
+| From 2 Feb | 3 at 100%; 4 if the last two sessions had no hamstring tightness and no slowing | Alternate straight and turns |
 
-**C. Weighted knee drive:** already in as the cable knee drive (32 kg, score 6, hold). Now every Thursday; replaces the single-leg cable row to knee drive, so its load can progress twice as fast.
+- 100% only after 5 and 12 Jan were both done with no hamstring tightness. Fully over the cold first. Warm-up check applies. Stop if a rep is visibly slower or a hamstring tightens.
+- Two-game week → top-speed reps and barbell pogo hops drop. Never within 3 days of a game.
+- Film one rep side-on in slow motion. Fast 20 m reference: ~2.27 s national team, ~2.35 s Norwegian 3rd–5th division (Haugen 2013, timing gates: phone timing is a trend only).
 
-**Not changed:** Thursday VO2 session, trap bar + broad jump, Nordic. Recovery between sprints is tied to aerobic fitness, so top-speed work does not replace Thursday.
+**Barbell pogo hops (his choice; advice was bodyweight first).** Tuesday only, after the sprints. 20 kg bar + 10 kg plate per side = 40 kg, 57% of body weight. 2 × 10 quick, low hops, 2 min rest, bar tight on the upper back, inside a rack with safety bars set just below the bar if there is one.
+- Before the first set: 20 bodyweight hops with no pain. Pain 3/10+ → no bar that day.
+- End the set when heels touch the floor, hops slow down or the bar bounces.
+- Two scores ≤5 in a row → +2.5 kg per side. Calf, shin or Achilles pain the next morning → back to bodyweight for a week.
+
+**Mechanics block, 5 min, Tue · Thu · Fri:** 5 rounds, one a minute: 10 s bodyweight pogo hops, then marching knee drive 5 each leg. Tue and Thu: 4 of the rests use face-down pedalling, 4 s as fast as possible. Weeks 3–4: 6 rounds.
+
+**Dropped from w/c 4 Jan**
+
+| Dropped | Why |
+|---|---|
+| 30 s hills | Hard endurance work that tires the legs on the only speed day. Sprints now come every Tuesday; 2-min hills stay in the Thursday rotation |
+| Hack squat, lateral lunge, step-down, landmine reverse lunge, RDL to step-up, single-leg wall sit | Leg fatigue with no sprint study in our file; trap bar, RDL and hip thrust cover the muscles |
+| Forward bounds, gym-floor stop and turn drills | Broad jumps, barbell hops and the turning sprint set cover them |
+| Renegade row, half-kneeling DB/landmine press, Pallof press | Upper body and trunk, not goals. Bench, row and push-ups stay |
+| Plank 50/10, single-leg cable row to knee drive | Mechanics block and weekly cable knee drive take the slots |
+
+**Kept although not sprint work:** Nordic and Copenhagen (hamstring and groin protection) · Thursday VO2 session (recovery between sprints, 2.4 km) · long run (40-minute fade, IPPT) · push-ups and pull-ups (IPPT; his rule).
+
+**Pending his choice (card 25 Dec):** hold weekly running at 24 km until the end-March IPPT instead of rising to 27.5 and 30 km. Until he picks, the approved ramp stands (first difference: w/c 25 Jan).
 
 **Judge it at the end of March:** fast 20 m time, 20 m time, repeat-sprint total. 2–3% faster would be a good result `[Likely Inference]`.
 
-## Trial fortnight w/c 4 Jan and 11 Jan 2027: every exercise in (his decision, 21 Dec)
+## SUPERSEDED 25 Dec by the speed-first plan above. Trial fortnight w/c 4 Jan and 11 Jan 2027: every exercise in (his decision, 21 Dec)
 
 He adds every exercise he raised, keeps all current ones, tries them for two weeks, then picks what to drop. Assessment Sun 17 Jan; cuts take effect in the deload w/c 18 Jan. Advice was to cut first (research/exercise-ranking-2027.md). Sunday games assumed (3, 10, 17 Jan). Running target 21 km w/c 4 Jan, 24 km w/c 11 Jan. Every new exercise gets a score each session.
 
@@ -174,7 +195,9 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 
 ## Decisions logged as his (against or outside advice)
 
-- 25 Dec: asked for daily running-mechanics work, weighted pogo hops, floor pedalling and weighted knee drive. Built as 4 × 5 min a week, bodyweight hops first, plus top-speed sprints on Tuesdays (advice: not daily, not weighted yet). Side effects: pogo hops return (he dropped them 21 Dec); plank 50/10 and single-leg cable row to knee drive go out. Awaiting any objection from him.
+- 25 Dec: barbell pogo hops from the start at 10 kg plates per side (40 kg total), against advice (bodyweight first). Risk: calf, shin or Achilles pain; last hops were bodyweight, 2 × 30 on 8 Dec. Limited to 2 × 10 on Tuesdays with stop rules.
+- 25 Dec: drop exercises that get in the way of top speed; benchmark = elite 100/200 m sprinters. Which exercises go was Claude's pick (list in the speed-first plan); reverses his 21 Dec "every exercise in" trial.
+- 25 Dec: asked for daily running-mechanics work. Built as 5 min on Tue, Thu and Fri plus a short march on Wed (advice: not daily).
 
 - 24 Dec (Premier League comparison, reports/premier-league-week-vs-yours.pdf; advice agreed): from w/c 4 Jan the long run moves Fri → Wed and the 35–40 min easy run Wed → Fri; trap bar jumps move Wed → Fri Leg B; Newcastle 15:15 with turns replaces the 30/30 in the Thursday rotation; hills Tuesdays start with 3 × 20 m sprints. Watch: the long run is the session he drops most, now on a gym day.
 

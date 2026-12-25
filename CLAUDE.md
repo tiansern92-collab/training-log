@@ -71,8 +71,10 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 - He does not send morning resting HR (his decision, 18 Nov).
 
 **Quality sessions**
-- Tuesday alternates weekly: hills ↔ repeat sprints. Repeat sprints = 2 × 6 × 20 m at 100%, 20 s walk back, 4 min between sets. Hills = 6 × 30 s at 85–90% effort; next rep only when HR <140 at 90 s. From 12 Jan, Tuesdays start with top-speed sprints (20 m build-up + 20 m at full speed, 4 min walk between reps): dates, reps and stop rules in `plan/current.md`, "Top-speed block" (25 Dec; replaces the 3 × 20 m before hills).
-- Mechanics block (5 min: pogo hops, marching knee drive, floor pedalling) before the Tue, Wed, Thu and Fri sessions from 4 Jan. Never Sat, Sun or Mon.
+- **From w/c 4 Jan: `plan/current.md`, "Speed-first plan" (his choice 25 Dec), sets every session.**
+- Tuesday = speed day every week: top-speed sprints (20 m build-up + 20 m at full speed, 4 min walk between reps; from 12 Jan), then one set of repeat sprints 6 × 20 m at 100%, 20 s walk back, alternating weekly between straight and with a turn. 30 s hills dropped.
+- Barbell pogo hops 2 × 10 at 40 kg (bar + 10 kg/side), Tuesdays only, after the sprints (his choice, against advice). Step 2.5 kg per side.
+- Mechanics block (5 min: pogo hops, marching knee drive, floor pedalling) before the Tue, Thu and Fri sessions; Wed march only. Never Sat, Sun or Mon.
 - Thursday: (4 min hard, 3 min jog) and a fixed HR target (174–183) for N reps. Full 10 min warm-up, 5 min cool-down. 4 reps from w/c 14 Dec; 3 reps if legs are heavy or sore after a long game.
 - Warm-up check before hills/intervals/sprints: HR above 135 at ~8:30/km or heavy legs → no reps, 20 min easy instead.
 - Knock check: 10 single-leg hops; pain 3/10+ or a limp → no run.
@@ -91,7 +93,7 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 - Nordic hamstring curl never within 3 days of a game.
 - Explosive work (trap bar jumps, broad jumps): every rep fast; stop the set if a rep slows.
 - **Saturday: ≤30 min, light, done early, near home** (mornings are for his daughter; no gym travel). Usually pull-ups at the fitness corner. Upper goes on a weekday.
-- Hip flexor work: cable knee drive (or cable row to knee drive) in Leg B, which sits on Thursday from 4 Jan (his choice 24 Dec). Hanging leg raise dropped from w/c 4 Jan (his choice, 21 Dec). Not the day before a game.
+- Hip flexor work: cable knee drive every Thursday from 4 Jan. Hanging leg raise dropped from w/c 4 Jan (his choice, 21 Dec). Not the day before a game.
 
 **Scoring and loads**
 - Two scores per session: one per exercise (sets the load) and one session fatigue (7+ → cut sets, not load).
