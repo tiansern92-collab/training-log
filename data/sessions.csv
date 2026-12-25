@@ -45,3 +45,4 @@ date,type,status,planned,done,duration_min,distance_km,distance_estimate,avg_hr,
 2026-12-24,gym_legs,missed_illness,Legs + power SAFRA + pull-ups 3x4,,,,,,,,,Cold (phlegm 23-24 Dec); missed through illness; pull-ups do not count toward 3 x 3
 2026-12-24,run_long,done,Rest (cold) or 15-20 min walk,Easy run 52 min,52,5.90,no,,130,2,,Done instead of planned rest while recovering from cold (throat phlegm only); HR mostly 120-125 (typical range he reported; not a measured average); RPE 2; legs + pull-ups still missed through illness
 2026-12-25,run_easy,done,Rest (cold) - no second run,Easy run 52 min,52,6.50,no,,138,,,Done on planned rest day; mostly recovered from cold (his report); max HR 138 (easy cap); avg HR not reported; second 52-min run in two days
+2026-12-23,rest,done,Easy run 7.7 km (~65 min),Rest,,,,,,,,Rested (cold starting; phlegm 23 Dec); planned run not done
