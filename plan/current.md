@@ -57,7 +57,7 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 | Thu 24 | **Done instead of rest:** easy run 52 min, 5.9 km, max HR 130, mostly 120–125 (his typical range, not a measured average), RPE 2. Cold: throat phlegm only. Legs, pull-ups and knee raises missed through illness (not failed or skipped; pull-ups do not count toward 3 × 3) |
 | Fri 25 | **Done instead of rest:** easy run 52 min, 6.5 km, max HR 138 (avg not reported). Mostly recovered (his report). Over the 40 min cap; week 12.4 km vs 10 target. No Upper |
 | Sat 26 | **Rest** (recommended 25 Dec: Friday already tested an easy effort, and the week is 2.4 km over target; pays it back) |
-| Sun 27 | Game 1 pm: **undecided** (advice: skip to protect Tuesday's IPPT). No pull-ups |
+| Sun 27 | Game 1 pm, **playing (his decision 25 Dec; advice was skip)**. Hard cap 60 min, come off earlier if the cold returns or you fade. No pull-ups |
 | Mon 28 | Rest. Decide on the IPPT: go only if symptoms are gone and legs feel fresh |
 | Tue 29 | IPPT 5:30 pm only if symptoms are gone and Saturday's easy session felt normal; otherwise rebook. Sessions from 30 Dec (Nordic, Thu 31 intervals) depend on full recovery. Missed sessions are not made up |
 
@@ -207,6 +207,7 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 
 ## Decisions logged as his (against or outside advice)
 
+- 25 Dec: plays Sun 27 game while recovering from a cold, ~52 h before the scored IPPT (advice: skip). Safety: 60 min hard cap, rest Sat 26 and Mon 28, IPPT only if symptoms gone and legs fresh.
 - 25 Dec: barbell pogo hops from the start at 10 kg plates per side (40 kg total), against advice (bodyweight first). Risk: calf, shin or Achilles pain; last hops were bodyweight, 2 × 30 on 8 Dec. Limited to 2 × 10 on Tuesdays with stop rules.
 - 25 Dec: drop exercises that get in the way of top speed; benchmark = elite 100/200 m sprinters. Which exercises go was Claude's pick (list in the speed-first plan); reverses his 21 Dec "every exercise in" trial.
 - 25 Dec: priority order reset: top speed and stamina equal first, then strength for kicking.
