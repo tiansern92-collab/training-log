@@ -59,7 +59,7 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 | Sat 26 | **Rest** (recommended 25 Dec: Friday already tested an easy effort, and the week is 2.4 km over target; pays it back) |
 | Sun 27 | **Done:** game ~60 min (on the 60 min cap; played after a cold, his decision). 1 assist; won a free kick, nearly scored. Felt half fit, lots of phlegm; symptoms almost gone 28 Dec. No pull-ups |
 | Mon 28 | Rest. Decide on the IPPT: go only if symptoms are gone and legs feel fresh |
-| Tue 29 | IPPT 5:30 pm only if symptoms are gone and Saturday's easy session felt normal; otherwise rebook. Sessions from 30 Dec (Nordic, Thu 31 intervals) depend on full recovery. Missed sessions are not made up |
+| Tue 29 | IPPT 5:30 pm: **he intends to take it** (28 Dec; symptoms almost gone; advice was rebook unless completely gone). Our stop rules (advice): fever, chest symptoms, or heavy legs in the warm-up → stop and rebook; HR above 145 at easy warm-up pace (~8:30/km) → stop and rebook. Sessions from 30 Dec (Nordic, Thu 31 intervals) depend on full recovery. Missed sessions are not made up |
 
 **20 Dec, his request (pending his choice):** keep an interval session this week by dropping the Thu 24 legs. Advice: no. Sun 20 ran 80 min (rule drops intervals), this is a deload, three games in 8 days already give the high-speed running, and legs are the session he drops most. If he chooses the swap: Thu 24 AM (4 min hard, 3 min jog) and a fixed HR target (174–183) for 3 reps, 10 min warm-up, 5 min cool-down; legs drop; logged as his decision.
 
@@ -207,6 +207,7 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 
 ## Decisions logged as his (against or outside advice)
 
+- 28 Dec: takes the scored IPPT Tue 29 with cold symptoms almost (not fully) gone; advice was rebook unless completely gone. Stop rules: fever, chest symptoms, heavy legs in warm-up, or HR >145 at ~8:30/km → stop and rebook.
 - 25 Dec: plays Sun 27 game while recovering from a cold, ~52 h before the scored IPPT (advice: skip). Safety: 60 min hard cap, rest Sat 26 and Mon 28, IPPT only if symptoms gone and legs fresh.
 - 25 Dec: barbell pogo hops from the start at 10 kg plates per side (40 kg total), against advice (bodyweight first). Risk: calf, shin or Achilles pain; last hops were bodyweight, 2 × 30 on 8 Dec. Limited to 2 × 10 on Tuesdays with stop rules.
 - 25 Dec: drop exercises that get in the way of top speed; benchmark = elite 100/200 m sprinters. Which exercises go was Claude's pick (list in the speed-first plan); reverses his 21 Dec "every exercise in" trial.
