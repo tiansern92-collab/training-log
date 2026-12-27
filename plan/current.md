@@ -57,7 +57,7 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 | Thu 24 | **Done instead of rest:** easy run 52 min, 5.9 km, max HR 130, mostly 120–125 (his typical range, not a measured average), RPE 2. Cold: throat phlegm only. Legs, pull-ups and knee raises missed through illness (not failed or skipped; pull-ups do not count toward 3 × 3) |
 | Fri 25 | **Done instead of rest:** easy run 52 min, 6.5 km, max HR 138 (avg not reported). Mostly recovered (his report). Over the 40 min cap; week 12.4 km vs 10 target. No Upper |
 | Sat 26 | **Rest** (recommended 25 Dec: Friday already tested an easy effort, and the week is 2.4 km over target; pays it back) |
-| Sun 27 | **Done:** game ~60 min (on the 60 min cap; played after a cold, his decision). Positions and chances not reported. No pull-ups |
+| Sun 27 | **Done:** game ~60 min (on the 60 min cap; played after a cold, his decision). 1 assist; won a free kick, nearly scored. Felt half fit, lots of phlegm; symptoms almost gone 28 Dec. No pull-ups |
 | Mon 28 | Rest. Decide on the IPPT: go only if symptoms are gone and legs feel fresh |
 | Tue 29 | IPPT 5:30 pm only if symptoms are gone and Saturday's easy session felt normal; otherwise rebook. Sessions from 30 Dec (Nordic, Thu 31 intervals) depend on full recovery. Missed sessions are not made up |
 
