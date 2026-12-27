@@ -86,7 +86,7 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 - Two-game week (e.g. a midweek 11-a-side): the games plus one other hard session only; quality runs drop; running cut on purpose (not a short week).
 - Planned at 60 min. Over 60 no longer drops the intervals (his decision, 20 Dec: protect the VO2max session). Fallback: legs heavy or sore on Thursday → 3 reps, not skip. The warm-up check still applies.
 - Record from the warm-up. Report minutes played, on/off times, RPE, fade point.
-- Minimum he reports for every game (his choice, 20 Dec: full tracking is a burden): minutes, positions, and chances he created out of the team's total (`chances_created`, `team_chances` in `data/games.csv`).
+- Minimum he reports for every game (his choice, 20 Dec: full tracking is a burden): minutes, positions, and chances he created out of the team's total (`chances_created`, `team_chances` in `data/games.csv`). His own shots don't count as chances created (his choice, 28 Dec).
 
 **Gym**
 - Gym wins a one-slot day. Run minutes move; gym sessions don't.
