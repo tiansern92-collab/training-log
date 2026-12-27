@@ -1,10 +1,9 @@
 # Progress report
-Generated Fri 25 Dec 2026, 18:07 SGT
+Generated Mon 28 Dec 2026, 07:42 SGT
 
 ## Flags this week
 
-- Week of 21 Dec: 12.4 km against a 10 km target (124%).
-- Fri 25 Dec: 52 min run, cap 40.
+- None.
 
 ## Running, last 8 weeks
 
