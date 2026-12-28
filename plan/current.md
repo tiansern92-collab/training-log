@@ -51,6 +51,8 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 **Clear day = he wakes with no phlegm, no cough, no fever and normal energy.** Count clear days in a row; any symptom sets the count back to 0. Use today's count to pick the column. Cold started about Wed 23 Dec.
 
+**Clear-day count:** Tue 29 = day 1 (his report, morning: no cough, no phlegm; fever and energy not mentioned). If he stays clear: Wed 30 = day 2, Thu 31 = day 3, Fri 1 = day 4. Sessions stay as in the table; no session moves earlier.
+
 | Day | Clear | Not clear |
 |---|---|---|
 | Mon 28, Tue 29 | Rest, or 15 min easy walk (both days, whatever the symptoms) | Same |
