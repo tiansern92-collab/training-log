@@ -63,7 +63,7 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 **His choice (28 Dec):** Thursday legs only, intervals off, if he takes the IPPT. Cable knee drive 32 kg: drop one plate at a time if the knee stops coming up fast.
 
-**Running target 14 km, not 18 (cut on purpose; not a short week).** 4.2 + 2.3 + 1.2 + 5.9 = 13.6 km. 18 would need a Saturday run or runs over the caps, and is 45% above last week's 12.4. **Proposed ramp, to confirm when planning w/c 4 Jan:** 18 (4 Jan) → 20.5 → deload 18 Jan ~14.5 → 23.5 → 27 → 30 (w/c 8 Feb, one week later than before). Replaces 21 → 24 → ~17 → 27.5 → 30.
+**Running target 14 km, not 18 (cut on purpose; not a short week).** 4.2 + 2.3 + 1.2 + 5.9 = 13.6 km. 18 would need a Saturday run or runs over the caps, and is 45% above last week's 12.4. **Proposed ramp, to confirm when planning w/c 4 Jan:** 18 (4 Jan) → 20.5 → deload 18 Jan ~14.5 → 23.5 → hold at 24 (his choice 28 Dec; was 27 → 30). Replaces 21 → 24 → ~17 → 27.5 → 30.
 
 **Left out:** Upper session (not a goal; the IPPT tests push-ups; returns Wed 6 Jan) · hanging leg raise (dropped from 4 Jan anyway; cable knee drive covers hip flexors) · repeat sprints.
 
@@ -186,7 +186,7 @@ Why 30 m: the tested programme is 3 × 6 × 30 m twice a week for 6 weeks (Thurl
 
 **Kept although not sprint work:** Nordic and Copenhagen (hamstring and groin protection) · Thursday VO2 session (recovery between sprints, 2.4 km) · long run (40-minute fade, IPPT) · push-ups and pull-ups (IPPT; his rule).
 
-**Stamina.** Weekly running: 18 (w/c 4 Jan) → 20.5 → deload ~14.5 → 23.5 (w/c 25 Jan). From w/c 1 Feb it depends on his choice (card 28 Dec): hold at about 24 km (advice), or go on to 27 and 30. Until he picks, his 20 Dec choice of 30 km stands. If he keeps 30: when the timed fast 20 m on 16 Feb is slower than on 19 Jan, hold at 24. Jumps always come before the Thursday reps (Schumann 2021).
+**Stamina.** Weekly running: 18 (w/c 4 Jan) → 20.5 → deload ~14.5 → 23.5 (w/c 25 Jan) → **hold at 24 km from w/c 1 Feb (his choice 28 Dec; the 30 km goal is off)**. Deload weeks ~17 km. The start of 18 km is still to confirm when planning w/c 4 Jan. Jumps always come before the Thursday reps (Schumann 2021).
 
 **Kicking power. No new lift.**
 - Trap bar deadlift: lift as fast as possible, end the set when a rep slows. Load steps as normal: bar + 30 kg/side is next.
@@ -267,6 +267,7 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 - 25 Dec: plays Sun 27 game while recovering from a cold, ~52 h before the scored IPPT (advice: skip). Safety: 60 min hard cap, rest Sat 26 and Mon 28, IPPT only if symptoms gone and legs fresh.
 - 25 Dec: barbell pogo hops from the start at 10 kg plates per side (40 kg total), against advice (bodyweight first). Risk: calf, shin or Achilles pain; last hops were bodyweight, 2 × 30 on 8 Dec. Limited to 2 × 10 on Tuesdays with stop rules.
 - 25 Dec: drop exercises that get in the way of top speed; benchmark = elite 100/200 m sprinters. Which exercises go was Claude's pick (list in the speed-first plan); reverses his 21 Dec "every exercise in" trial.
+- 28 Dec: weekly running holds at 24 km from w/c 1 Feb instead of building to 30 (advice accepted: fresher legs for Tuesday sprints; slower aerobic growth, 9:30 a little harder).
 - 28 Dec: top speed is the first priority on its own; he expects VO2max and repeat sprints to follow. Advice: they follow only in part, so Thursday intervals stay. He asked for +5 km/h in 6 months; advice: expect 0.5–1 km/h, 1.5 as a stretch.
 - 25 Dec: priority order reset: top speed and stamina equal first, then strength for kicking (superseded 28 Dec).
 - 25 Dec: asked for daily running-mechanics work. Built as 5 min on Tue, Thu and Fri plus a short march on Wed (advice: not daily).

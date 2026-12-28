@@ -59,7 +59,7 @@ Pull-ups and upper body are **not** goals. They never take priority over leg wor
 
 **Weekly running**
 - Target rises ≤10% on last week's target, only if last week was completed. A week that falls short repeats its target.
-- Exception (20 Dec, return to 30 km, he ran 31 km on 10 Aug): from w/c 4 Jan targets rise ≤15% a week: 21 → 24 → deload 18 Jan (~17) → 27.5 → 30 (w/c 1 Feb). Back to ≤10% if any week falls short, any run causes pain, or easy HR drifts over 138 at 8:30/km. A second longer run (≤40 min) per week is allowed; only one run up to 55 min.
+- Exception (20 Dec; end point changed by him 28 Dec from 30 km to 24): from w/c 4 Jan targets rise ≤15% a week: 18 → 20.5 → deload 18 Jan (~14.5) → 23.5 → **hold at 24 from w/c 1 Feb** (deload weeks ~17). Start of 18 to confirm when planning w/c 4 Jan. Back to ≤10% if any week falls short, any run causes pain, or easy HR drifts over 138 at 8:30/km. A second longer run (≤40 min) per week is allowed; only one run up to 55 min.
 - Every 4th week deloads 30%, all gym loads held. Next deload: w/c 21 Dec 2026.
 - A run that goes long is paid back later in the same week. Nothing carries into the next week.
 - Running km counts runs only; games are separate.
