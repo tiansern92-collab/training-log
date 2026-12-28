@@ -31,7 +31,7 @@ NB 565v7: **175.9 km** of an assumed 800 km (22%). Sum of weekly totals from 14 
 
 ## This week
 
-0.0 of 14 km (0%).
+0.0 of 8.5 km (0%).
 
 ## Load history by exercise
 
