@@ -148,6 +148,36 @@ def gym_rows():
     return lifts, sessions
 
 
+# Kept off the page (his choice 28 Dec: track a few key numbers, not many tests). Data stays in the CSV.
+HIDDEN_BENCH = ("yo-yo", "vo2max", "repeat sprint", "20 m sprint", "countermovement", "nordic")
+
+
+def easy_runs():
+    """Easy and long runs with measured distance: pace, avg HR (or max), for pace-at-easy-HR."""
+    out = []
+    for r in p.read("sessions.csv"):
+        if r["type"] not in ("run_easy", "run_long") or r["status"] == "skipped" or r["distance_estimate"] == "yes":
+            continue
+        mins, km = p.num(r["duration_min"]), p.num(r["distance_km"])
+        if not mins or not km:
+            continue
+        out.append({"d": r["date"], "min": mins, "km": km, "pace": p.pace(mins, km), "spm": mins / km,
+                    "avg": p.num(r["avg_hr"]), "max": p.num(r["max_hr"])})
+    return out
+
+
+def sprints():
+    """data/sprints.csv rows for the flying 20 m (top speed)."""
+    f = ROOT / "data" / "sprints.csv"
+    if not f.exists():
+        return []
+    import csv
+    with open(f, newline="", encoding="utf-8") as fh:
+        rows = [r for r in csv.DictReader(fh) if "flying" in (r.get("test") or "").lower() and p.num(r.get("time_s"))]
+    return [{"d": r["date"], "t": float(r["time_s"]), "kmh": round(72 / float(r["time_s"]), 1),
+             "method": r.get("method", "")} for r in rows]
+
+
 def benchmarks():
     """research/elite-benchmarks.csv rows (written by the benchmark thread), or [] if missing."""
     f = ROOT / "research" / "elite-benchmarks.csv"
@@ -158,7 +188,7 @@ def benchmarks():
     with open(f, newline="", encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
             m, rec, el = p.num(r.get("matt_value")), p.num(r.get("recreational_value")), p.num(r.get("elite_value"))
-            if el is None:
+            if el is None or any(k in (r.get("metric") or "").lower() for k in HIDDEN_BENCH):
                 continue
             lower = (r.get("better") or "").strip().lower() == "lower"
             pos = ((el / m) if lower else (m / el)) if m else None
@@ -197,12 +227,13 @@ def build():
         wr = [r for r in runs if p.monday(r["d"]) == wk]
         week_data.append({"wk": f"{wk:%d %b}", "km": round(weeks[wk], 1), "target": targets.get(wk),
                           "longest": max((r["min"] or 0 for r in wr), default=None) or None,
+                          "longest_km": max((r["km"] or 0 for r in wr), default=None) or None,
                           "now": wk == p.monday(today)})
     shoe = sum(k for w, k in weeks.items() if w >= SHOE_START)
     this = weeks.get(p.monday(today), 0.0)
     lifts, sessions = gym_rows()
     long, quality = p.hr_sessions()
-    data = {"weeks": week_data, "bench": (bench := benchmarks()), "muscles": muscle_groups(lifts, bench, today), "games": games(), "long": long, "quality": quality, "lifts": lifts, "sessions": sessions, "flags": fl, "shoe": round(shoe, 1),
+    data = {"weeks": week_data, "easy": easy_runs(), "sprints": sprints(), "bench": (bench := benchmarks()), "muscles": muscle_groups(lifts, bench, today), "games": games(), "long": long, "quality": quality, "lifts": lifts, "sessions": sessions, "flags": fl, "shoe": round(shoe, 1),
             "this": round(this, 1), "target": targets.get(p.monday(today)),
             "generated": f"{dt.datetime.now(p.SGT):%a %d %b %Y, %H:%M} SGT"}
     tpl = (ROOT / "scripts" / "progress_template.html").read_text(encoding="utf-8")
