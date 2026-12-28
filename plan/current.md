@@ -31,7 +31,7 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 **Wed 16, Upper (2 sets, morning, SAFRA):** DB overhead press 2 × 8 at 2 × 15 kg · single-arm DB row 2 × 10 at 30 kg · DB farmer hold 2 × 60 s at 2 × 25 kg · push-ups feet elevated 2 × 22 · renegade row 2 × 8 at 2 × 17.5 kg (option 2 × 20 kg). Stop 1–2 reps short of failure on game day.
 
-**Shot-distance baseline (Sun 20, warm-up):** after a full warm-up, 10 strikes from one fixed spot you can find again; record the furthest using pitch markings. Monthly, same spot.
+**(Removed 28 Dec, his choice.) Shot-distance baseline (Sun 20, warm-up):** after a full warm-up, 10 strikes from one fixed spot you can find again; record the furthest using pitch markings. Monthly, same spot.
 
 **Proposed two-day leg split from w/c 28 Dec (for his approval; Sunday game assumed):**
 - **Leg A, Tue AM (heavy; ≥48 h after the game, 5 days before the next):** after the warm-up, single-leg forward bound 2 × 3 each leg (max distance) (lateral bound and stick replaced 20 Dec by the weighted lateral lunge, his choice), full rest (~30 contacts with the broad jumps; replaces the last 5 min of the warm-up jog; 18 Dec, his request: acceleration, deceleration, change of direction) → trap bar deadlift 2 × 5 at bar + 30 kg/side → broad jump × 3 · Nordic 2 × 3 (moved up 20 Dec: hamstrings flat) · side-step slot, alternating weeks: weighted lateral lunge 2 × 8 each side, 15 kg DB in the hand opposite the working knee, hips back, working foot flat (Tue 5 Jan, 19 Jan; start load [Guessing]) ↔ squat to curtsy lunge 2 × 6 each side: squat, stand, step one leg back and across behind the other, lower until the back knee is near the floor, front knee over the toes (not caving in), hold a strap, post or cable frame for balance; bodyweight first time, then a 10 kg DB at the chest once it scores ≤5 (Tue 12 Jan, 26 Jan; his request 21 Dec; `[Guessing]`) · hack squat 2 × 8 at 30 kg/side, 3 s lowering (deceleration) · seated calf 2 × 10 at 45 kg.
@@ -153,12 +153,12 @@ Risks: Thursday is long (~75 min + corner); time short → Leg B drops to 1 set,
 
 | Date | Top-speed reps | Repeat sprints, 100%, 20 s walk rest, 4 min between sets |
 |---|---|---|
-| 5 Jan | None: 20 m test × 2 instead (approved 24 Dec) | 1 × 6 × 20 m straight, timed |
+| 5 Jan | None (first sprint session back; the standing 20 m test was removed 28 Dec, his choice) | 1 × 6 × 20 m straight |
 | 12 Jan | 3 at 90–95% | 1 × 6 × 30 m straight |
 | 19 Jan (deload) | 2 at 100%, timed from video | 1 × 6 × 20 m: 10 m out, stop, turn, 10 m back |
 | 26 Jan | 3 at 100% | 2 × 5 × 30 m: set 1 straight, set 2 = 15 m out, turn, 15 m back |
 | 2 and 9 Feb | 3 at 100% | 2 × 6 × 30 m, same split |
-| 16 Feb (deload) | 2 at 100%, timed | 1 × 6 × 20 m straight, timed |
+| 16 Feb (deload) | 2 at 100%, timed (flying 20 m test) | 1 × 6 × 20 m straight |
 
 After 16 Feb: see the six-month plan below.
 Why 30 m: the tested programme is 3 × 6 × 30 m twice a week for 6 weeks (Thurlow 2024). He has one sprint day, so expect less than the study; Sunday's game and the Thursday 15:15 with turns add some sprinting.
@@ -192,9 +192,9 @@ Why 30 m: the tested programme is 3 × 6 × 30 m twice a week for 6 weeks (Thurl
 - Trap bar deadlift: lift as fast as possible, end the set when a rep slows. Load steps as normal: bar + 30 kg/side is next.
 - Broad jumps, trap bar jumps and barbell hops are the jump work behind kicking speed (Zhang 2023, g = 0.98, mostly players aged 10–23).
 - **6 full-power strikes** inside the existing pre-game ball work, after the warm-up, ~20 s apart (`[Guessing]`, practice of the skill). Replaces 6 ordinary shots. Groin or hip-flexor soreness → skip.
-- Measure: the monthly furthest-shot test already planned (10 strikes, same spot).
+- Measure: trap bar load and broad jumps in the gym log. The monthly furthest-shot test was removed 28 Dec (his choice: simple tracking).
 
-**Judge it at the end of March:** fast 20 m time, 20 m time, repeat-sprint total, 2.4 km time, furthest shot.
+**Judge it at the end of March:** flying 20 m time, 2.4 km time, weekly km and longest run, trap bar load, pull-up max.
 
 ## Six-month top-speed plan, 4 Jan to 30 Jun 2027 (28 Dec, his request)
 
@@ -217,7 +217,7 @@ The weekly table and the Tuesday dates above stand until 16 Feb. This section se
 | 4. Sharpen, 10 May – 30 Jun | 11 May test · 18 and 25 May, 1 Jun: 5 · 8 Jun test · 15 Jun: 4 · 22 Jun: 3 · **29 Jun final test** | 1 × 6 × 30 m; none from 15 Jun | As phase 3; no top-speed reps from 14 Jun | Hold loads, 1 set from 14 Jun |
 
 - **Test day** = 2 top-speed reps at 100%, filmed, best time counts: 19 Jan, 16 Feb, 16 Mar, 13 Apr, 11 May, 8 Jun, 29 Jun. Same place, shoes, phone position and 20 m build-up every time, also in phases 3 and 4. One test can be off by 1–2% `[Guessing]`: judge the trend over three tests, not one.
-- **Baseline stays 19 Jan.** 5 Jan gives a first 20 m time. A full-speed 40 m run before two sprint sessions back is a hamstring risk after a cold, no sprint sessions since at least 24 Nov and no Nordic yet; the gain would be one or two weeks.
+- **Baseline stays 19 Jan.** A full-speed 40 m run before two sprint sessions back is a hamstring risk after a cold, no sprint sessions since at least 24 Nov and no Nordic yet; the gain would be one or two weeks.
 - **One top-speed day is enough to start.** With equal volume, one and two sprint sessions a week gave the same flying 10 m gain (−3.6%) over 10 weeks in young footballers. The second small dose waits for April because Thursday already holds the IPPT intervals. Review with him at the end of March.
 - **No gain across three tests:** add resisted sprints if he has a sled or a partner with a band (club athletes gained 1.8–3.0% in top speed over about 10 sessions), in place of the repeat-sprint set.
 - Stop rules, two-game rule and warm-up check as above. Sprint quality beats rep count: a slower rep ends the set.
@@ -253,7 +253,7 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 **How to judge on 17 Jan (drop an exercise if any is true):** session fatigue 7+ twice · a session over 80 min · soreness at the Sunday game traced to it · it overlaps an exercise with a trial behind it (tier list in research/exercise-ranking-2027.md) and gave no clear benefit.
 
 **From the elite review (his choice 24 Dec; research/elite-review-2026-12-24.md):**
-- **Pro sprint tests on Tue 5 Jan**, inside the repeat-sprint session, only if fully over the cold (no symptoms for 3 days, easy-run HR back to 120–125); otherwise the first repeat-sprint Tuesday after that. After the warm-up: 20 m sprint × 2, best time; then time set 1 of the repeat sprints (6 × 20 m, total of the six). Phone video at the finish line, side-on. Record in data/sessions.csv and update research/elite-benchmarks.csv (20 m sprint, 6 × 20 m total). Retest monthly.
+- **REMOVED 28 Dec (his choice, simple tracking): pro sprint tests on Tue 5 Jan and monthly.** Was:, inside the repeat-sprint session, only if fully over the cold (no symptoms for 3 days, easy-run HR back to 120–125); otherwise the first repeat-sprint Tuesday after that. After the warm-up: 20 m sprint × 2, best time; then time set 1 of the repeat sprints (6 × 20 m, total of the six). Phone video at the finish line, side-on. Record in data/sessions.csv and update research/elite-benchmarks.csv (20 m sprint, 6 × 20 m total). Retest monthly.
 - **Tuesday order, never dropped:** repeat sprints (or hills) → trap bar deadlift + broad jump → Nordic. Everything else in Leg A drops to 1 set or goes first when time is short.
 - Not chosen: 6-exercise cap per session at the 17 Jan review.
 
@@ -267,6 +267,7 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 - 25 Dec: plays Sun 27 game while recovering from a cold, ~52 h before the scored IPPT (advice: skip). Safety: 60 min hard cap, rest Sat 26 and Mon 28, IPPT only if symptoms gone and legs fresh.
 - 25 Dec: barbell pogo hops from the start at 10 kg plates per side (40 kg total), against advice (bodyweight first). Risk: calf, shin or Achilles pain; last hops were bodyweight, 2 × 30 on 8 Dec. Limited to 2 × 10 on Tuesdays with stop rules.
 - 25 Dec: drop exercises that get in the way of top speed; benchmark = elite 100/200 m sprinters. Which exercises go was Claude's pick (list in the speed-first plan); reverses his 21 Dec "every exercise in" trial.
+- 28 Dec: simple tracking (his choice). Removed: standing 20 m and timed 6 × 20 m tests (5 Jan, 16 Feb, monthly) and the monthly furthest-shot test. Kept: flying 20 m test days, repeat-sprint training, IPPT, pull-up max monthly (first Sat 9 Jan; upper-body strength marker). Key numbers in CLAUDE.md.
 - 28 Dec: weekly running holds at 24 km from w/c 1 Feb instead of building to 30 (advice accepted: fresher legs for Tuesday sprints; slower aerobic growth, 9:30 a little harder).
 - 28 Dec: top speed is the first priority on its own; he expects VO2max and repeat sprints to follow. Advice: they follow only in part, so Thursday intervals stay. He asked for +5 km/h in 6 months; advice: expect 0.5–1 km/h, 1.5 as a stretch.
 - 25 Dec: priority order reset: top speed and stamina equal first, then strength for kicking (superseded 28 Dec).
@@ -357,4 +358,4 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 - SAFRA equipment: cable station with ankle strap, multi-hip machine, knee-raise chair, ankle weights?
 - (Superseded 17 Dec: Tue 22 game added, trial moves to Thu 31 Dec) Next week (w/c 21 Dec): **2.4 km time trial moved to Thu 31 Dec** (Sun 20 game ran 80 min, so w/c 21 Dec's hard Thursday drops). Long run goes first; review 12.6 km and the return to 18 against three weeks at ~7–9.5 km.
 - Why broad jumps were replaced by pogo hops on 13 Nov.
-- Pull-up max retest (5 on 12 Oct).
+- Pull-up max: first test **Sat 9 Jan** at the fitness corner (5 on 12 Oct), only if symptom-free for 3 days; else the next Saturday. Then the first Saturday of each month (6 Feb, 6 Mar). Warm up, one all-out strict set, record reps and body weight in data/tests.csv. That Saturday's 2 × 4 is replaced by the test.

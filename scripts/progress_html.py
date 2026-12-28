@@ -178,6 +178,17 @@ def sprints():
              "method": r.get("method", "")} for r in rows]
 
 
+def pullup_max():
+    """data/tests.csv rows for the pull-up maximum (upper-body strength marker)."""
+    f = ROOT / "data" / "tests.csv"
+    if not f.exists():
+        return []
+    import csv
+    with open(f, newline="", encoding="utf-8") as fh:
+        rows = [r for r in csv.DictReader(fh) if "pull-up max" in (r.get("test") or "").lower() and p.num(r.get("result"))]
+    return [{"d": r["date"], "reps": int(float(r["result"])), "bw": p.num(r.get("body_weight_kg"))} for r in rows]
+
+
 def benchmarks():
     """research/elite-benchmarks.csv rows (written by the benchmark thread), or [] if missing."""
     f = ROOT / "research" / "elite-benchmarks.csv"
@@ -233,7 +244,7 @@ def build():
     this = weeks.get(p.monday(today), 0.0)
     lifts, sessions = gym_rows()
     long, quality = p.hr_sessions()
-    data = {"weeks": week_data, "easy": easy_runs(), "sprints": sprints(), "bench": (bench := benchmarks()), "muscles": muscle_groups(lifts, bench, today), "games": games(), "long": long, "quality": quality, "lifts": lifts, "sessions": sessions, "flags": fl, "shoe": round(shoe, 1),
+    data = {"weeks": week_data, "easy": easy_runs(), "sprints": sprints(), "pullmax": pullup_max(), "bench": (bench := benchmarks()), "muscles": muscle_groups(lifts, bench, today), "games": games(), "long": long, "quality": quality, "lifts": lifts, "sessions": sessions, "flags": fl, "shoe": round(shoe, 1),
             "this": round(this, 1), "target": targets.get(p.monday(today)),
             "generated": f"{dt.datetime.now(p.SGT):%a %d %b %Y, %H:%M} SGT"}
     tpl = (ROOT / "scripts" / "progress_template.html").read_text(encoding="utf-8")
