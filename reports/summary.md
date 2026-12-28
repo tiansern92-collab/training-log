@@ -1,5 +1,5 @@
 # Training summary
-Generated Mon 28 Dec 2026, 07:44 SGT
+Generated Mon 28 Dec 2026, 08:10 SGT
 
 ## Weekly running km
 
@@ -28,6 +28,10 @@ Generated Mon 28 Dec 2026, 07:44 SGT
 ## Shoe
 
 NB 565v7: **175.9 km** of an assumed 800 km (22%). Sum of weekly totals from 14 Sep 2026.
+
+## This week
+
+0.0 of 14 km (0%).
 
 ## Load history by exercise
 
