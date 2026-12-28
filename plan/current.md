@@ -135,7 +135,7 @@ Risks: Thursday is long (~75 min + corner); time short → Leg B drops to 1 set,
 
 ## Speed-first plan from w/c 4 Jan (25 Dec, his choice)
 
-**His priority order (25 Dec): 1. top speed and stamina (aerobic base, repeat sprints), equal first · 2. leg strength for kicking speed and power · 3. IPPT, his approved goal, not re-ranked by him.**
+**His priority order (28 Dec, replaces 25 Dec): 1. top speed · 2. stamina (repeat sprints, aerobic base) · 3. leg strength for kicking · 4. IPPT end March (still stands). Tired week → Tuesday sprints are protected and Thursday intervals are shortened to 3 reps, not skipped.**
 
 **This section wins over every table above and below for w/c 4 Jan onwards.** He asked for the exercises that get in the way of top speed to go, benchmarked against elite 100/200 m sprinters. The two-week "every exercise in" trial is cancelled; the 17 Jan review becomes a check of soreness and session length. Evidence: research/evidence.md, 25 Dec rows.
 
@@ -160,7 +160,7 @@ Risks: Thursday is long (~75 min + corner); time short → Leg B drops to 1 set,
 | 2 and 9 Feb | 3 at 100% | 2 × 6 × 30 m, same split |
 | 16 Feb (deload) | 2 at 100%, timed | 1 × 6 × 20 m straight, timed |
 
-After 16 Feb: a third set only if the last two sessions scored ≤6 with no slowing; top-speed reps then drop to 2.
+After 16 Feb: see the six-month plan below.
 Why 30 m: the tested programme is 3 × 6 × 30 m twice a week for 6 weeks (Thurlow 2024). He has one sprint day, so expect less than the study; Sunday's game and the Thursday 15:15 with turns add some sprinting.
 
 - 100% only after 5 and 12 Jan were both done with no hamstring tightness. Fully over the cold first. Warm-up check applies. Stop if a rep is visibly slower or a hamstring tightens.
@@ -186,7 +186,7 @@ Why 30 m: the tested programme is 3 × 6 × 30 m twice a week for 6 weeks (Thurl
 
 **Kept although not sprint work:** Nordic and Copenhagen (hamstring and groin protection) · Thursday VO2 session (recovery between sprints, 2.4 km) · long run (40-minute fade, IPPT) · push-ups and pull-ups (IPPT; his rule).
 
-**Stamina.** Weekly running stays on the approved ramp (21 → 24 → ~17 deload → 27.5 → 30 km w/c 1 Feb), because stamina is now an equal first priority. Guard for speed: if the timed fast 20 m or 6 × 20 m on 16 Feb is slower than January's, hold running at 24 km. Jumps always come before the Thursday reps; running straight before explosive work reduces its gains (Schumann 2021).
+**Stamina.** Weekly running: 18 (w/c 4 Jan) → 20.5 → deload ~14.5 → 23.5 (w/c 25 Jan). From w/c 1 Feb it depends on his choice (card 28 Dec): hold at about 24 km (advice), or go on to 27 and 30. Until he picks, his 20 Dec choice of 30 km stands. If he keeps 30: when the timed fast 20 m on 16 Feb is slower than on 19 Jan, hold at 24. Jumps always come before the Thursday reps (Schumann 2021).
 
 **Kicking power. No new lift.**
 - Trap bar deadlift: lift as fast as possible, end the set when a rep slows. Load steps as normal: bar + 30 kg/side is next.
@@ -194,7 +194,37 @@ Why 30 m: the tested programme is 3 × 6 × 30 m twice a week for 6 weeks (Thurl
 - **6 full-power strikes** inside the existing pre-game ball work, after the warm-up, ~20 s apart (`[Guessing]`, practice of the skill). Replaces 6 ordinary shots. Groin or hip-flexor soreness → skip.
 - Measure: the monthly furthest-shot test already planned (10 strikes, same spot).
 
-**Judge it at the end of March:** fast 20 m time, 20 m time, repeat-sprint total, 2.4 km time, furthest shot. 2–3% top speed would be a good result `[Likely Inference]`.
+**Judge it at the end of March:** fast 20 m time, 20 m time, repeat-sprint total, 2.4 km time, furthest shot.
+
+## Six-month top-speed plan, 4 Jan to 30 Jun 2027 (28 Dec, his request)
+
+The weekly table and the Tuesday dates above stand until 16 Feb. This section sets what comes after.
+
+**Target.** He asked for +5 km/h (25 → 30, his example; true top speed unmeasured). That is +20%. Published programmes of 6 to 20 weeks mostly gave 1–4% (research/evidence.md, 28 Dec rows). Expect +2–4%, about 0.5–1 km/h; +6%, about 1.5 km/h, is a stretch `[Likely Inference]`: no 6-month trial in men like him was found, and he has not done regular sprint training, so he may have more room than trained players. The number is set after Tue 19 Jan.
+
+| Fast 20 m time | Top speed |
+|---|---|
+| 2.88 s | 25.0 km/h |
+| 2.80 s | 25.7 km/h (+3%) |
+| 2.72 s | 26.5 km/h (+6%) |
+| 2.40 s | 30.0 km/h (+20%) |
+
+| Phase | Tuesday top-speed reps (20 m build-up + 20 m full speed, 4 min walk) | Tuesday repeat sprints | Thursday | Strength |
+|---|---|---|---|---|
+| 1. Learn and measure, 4 Jan – 14 Feb | Dates above: 0 → 3 | 1 × 6 × 20 m → 2 × 6 × 30 m | VO2 rotation, 4 reps | Trap bar bar + 30 kg/side, steps by the load rules |
+| 2. Build, 15 Feb – 28 Mar | 16 Feb test · 23 Feb, 2 and 9 Mar: 4 · 16 Mar test · 23 Mar (IPPT week): none | 1 × 6 × 20 m on 16 Feb · then 2 × 6 × 30 m · none on 16 and 23 Mar | VO2 rotation; IPPT taper from 15 Mar | Load rules; hold loads from 15 Mar to the IPPT |
+| 3. Speed first, 29 Mar – 9 May | 30 Mar, 6 Apr: 4 · 13 Apr test · 20 and 27 Apr, 4 May: 5, build-up 30 m | 1 × 6 × 30 m (cut from 2 sets to pay for the extra top-speed reps) | **Proposed:** 2 top-speed reps before the intervals; intervals 3 reps instead of 4 | Load rules |
+| 4. Sharpen, 10 May – 30 Jun | 11 May test · 18 and 25 May, 1 Jun: 5 · 8 Jun test · 15 Jun: 4 · 22 Jun: 3 · **29 Jun final test** | 1 × 6 × 30 m; none from 15 Jun | As phase 3; no top-speed reps from 14 Jun | Hold loads, 1 set from 14 Jun |
+
+- **Test day** = 2 top-speed reps at 100%, filmed, best time counts: 19 Jan, 16 Feb, 16 Mar, 13 Apr, 11 May, 8 Jun, 29 Jun. Same place, shoes, phone position and 20 m build-up every time, also in phases 3 and 4. One test can be off by 1–2% `[Guessing]`: judge the trend over three tests, not one.
+- **Baseline stays 19 Jan.** 5 Jan gives a first 20 m time. A full-speed 40 m run before two sprint sessions back is a hamstring risk after a cold, no sprint sessions since at least 24 Nov and no Nordic yet; the gain would be one or two weeks.
+- **One top-speed day is enough to start.** With equal volume, one and two sprint sessions a week gave the same flying 10 m gain (−3.6%) over 10 weeks in young footballers. The second small dose waits for April because Thursday already holds the IPPT intervals. Review with him at the end of March.
+- **No gain across three tests:** add resisted sprints if he has a sled or a partner with a band (club athletes gained 1.8–3.0% in top speed over about 10 sessions), in place of the repeat-sprint set.
+- Stop rules, two-game rule and warm-up check as above. Sprint quality beats rep count: a slower rep ends the set.
+
+**Conflict with the IPPT.** 10:21 → 9:30 needs aerobic work; top speed needs fresh legs. Until the IPPT both fit: Tuesday speed, Thursday intervals. In a tired week speed wins, so 9:30 becomes less likely. From 29 Mar the plan leans to speed.
+
+**VO2max as a by-product: half supported.** Sprint training can raise VO2max (both groups in the same 10-week trial improved; no control group, and they also trained football). But top speed and aerobic fitness are close to unrelated between players (24 players: R² = 0.009; 29 players, VO2max v best sprint: r = 0.12). So the Thursday intervals stay.
 
 ## SUPERSEDED 25 Dec by the speed-first plan above. Trial fortnight w/c 4 Jan and 11 Jan 2027: every exercise in (his decision, 21 Dec)
 
@@ -237,7 +267,8 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 - 25 Dec: plays Sun 27 game while recovering from a cold, ~52 h before the scored IPPT (advice: skip). Safety: 60 min hard cap, rest Sat 26 and Mon 28, IPPT only if symptoms gone and legs fresh.
 - 25 Dec: barbell pogo hops from the start at 10 kg plates per side (40 kg total), against advice (bodyweight first). Risk: calf, shin or Achilles pain; last hops were bodyweight, 2 × 30 on 8 Dec. Limited to 2 × 10 on Tuesdays with stop rules.
 - 25 Dec: drop exercises that get in the way of top speed; benchmark = elite 100/200 m sprinters. Which exercises go was Claude's pick (list in the speed-first plan); reverses his 21 Dec "every exercise in" trial.
-- 25 Dec: priority order reset: top speed and stamina equal first, then strength for kicking.
+- 28 Dec: top speed is the first priority on its own; he expects VO2max and repeat sprints to follow. Advice: they follow only in part, so Thursday intervals stay. He asked for +5 km/h in 6 months; advice: expect 0.5–1 km/h, 1.5 as a stretch.
+- 25 Dec: priority order reset: top speed and stamina equal first, then strength for kicking (superseded 28 Dec).
 - 25 Dec: asked for daily running-mechanics work. Built as 5 min on Tue, Thu and Fri plus a short march on Wed (advice: not daily).
 
 - 24 Dec (Premier League comparison, reports/premier-league-week-vs-yours.pdf; advice agreed): from w/c 4 Jan the long run moves Fri → Wed and the 35–40 min easy run Wed → Fri; trap bar jumps move Wed → Fri Leg B; Newcastle 15:15 with turns replaces the 30/30 in the Thursday rotation; hills Tuesdays start with 3 × 20 m sprints. Watch: the long run is the session he drops most, now on a gym day.

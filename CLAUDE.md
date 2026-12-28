@@ -35,11 +35,11 @@ Matt Oon, 34, Singapore. Recreational 11-a-side footballer, usually central midf
 
 ## Goals (in order)
 
-Order reset by him 25 Dec: top speed and stamina equal first, then kicking strength.
+Order reset by him 28 Dec: top speed first on its own, then stamina, then kicking strength. Tired week → protect Tuesday sprints, shorten Thursday intervals to 3 reps. Six-month plan (4 Jan – 30 Jun) in `plan/current.md`.
 
 1. Top speed and acceleration, plus deceleration and change of direction (for dribbling)
-2. Stamina, equal with 1: repeat-sprint ability and recovery between sprints
-3. Stamina, equal with 1: aerobic base and VO2max: stop fading at the 40-minute mark (he named VO2max his main limitation, 20 Dec; not measured: 2.4 km time is the proxy)
+2. Stamina: repeat-sprint ability and recovery between sprints
+3. Stamina: aerobic base and VO2max: stop fading at the 40-minute mark (he named VO2max his main limitation, 20 Dec; not measured: 2.4 km time is the proxy)
 4. Leg strength for kicking speed and power (shot power is a stated weakness)
 5. IPPT end March 2027: 96 points (his target, approved 14 Dec, planned to ippt.yctay.com): push-ups 47 (aim 48: the npm table needs 48 for 23), sit-ups 47, 2.4 km 9:30. Baseline 11 Apr 2026 at age 33 (31–33 group), Gold 86: push-ups 43 (21), sit-ups 45 (22), 2.4 km 10:21 (43). Test at age 34 (34–36 group). Tables: `research/ippt-scoring.md`
 
