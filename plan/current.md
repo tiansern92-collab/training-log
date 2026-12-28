@@ -45,31 +45,37 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 **Held for later:** Nordic hamstring curl 2 × 3 (from Tue 22 Dec) · trap bar jump 3 × 4 at bar + 5 kg per side · landmine reverse lunge 3 × 6 each at bar + 25 kg · repeat sprints 2 × 6 × 20 m (Tue 29 Dec) · (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps.
 
-## Week of 28 Dec: IPPT week, back from a cold (planned Mon 28 Dec)
+## Week of 28 Dec: IPPT skipped, recovering from a cold (replanned Mon 28 Dec, 08:35 SGT)
 
-**This section wins over every other mention of w/c 28 Dec in this file.** The speed-first plan starts 4 Jan.
+**This section wins over every other mention of w/c 28 Dec in this file.** He is skipping Tuesday's IPPT (his decision, 28 Dec): yellow phlegm in the throat, not recovered. His "legs only on Thursday" choice was for the IPPT case and no longer applies, though the result is the same: no intervals this week.
 
-| Day | If he takes the IPPT on Tue 29 | If the IPPT is rebooked |
+**Clear day = he wakes with no phlegm, no cough, no fever and normal energy.** Count clear days in a row; any symptom sets the count back to 0. Use today's count to pick the column. Cold started about Wed 23 Dec.
+
+| Day | Clear | Not clear |
 |---|---|---|
-| Mon 28 | Rest. No push-ups or sit-ups | Same |
-| Tue 29 | IPPT 5:30 pm, stop rules below. 10 min easy warm-up + 3 strides, 5 min easy jog after (~4.2 km in all). No gym, no pull-ups | Rest, or a 15 min walk |
-| Wed 30 | Easy run 20 min, cap 138 (~2.3 km). Evening: first Nordic 2 × 3 (heels held down, slow lowering, hands catch the fall). Hamstrings tight → skip; first session Tue 5 Jan | Easy run 30 min, cap 138 (~3.5 km), only if symptoms are gone. Same Nordic |
-| Thu 31 | **Legs, SAFRA AM, ~45 min (below), 10 min easy jog first (~1.2 km). No intervals: the IPPT 2.4 km is the week's hard run.** Fitness corner: pull-ups 3 × 4, 2 min rest | Symptom-free since Wed morning → (4 min hard, 3 min jog) and a fixed HR target (174–183) for 3 reps, 10 min warm-up, 5 min cool-down, then the same legs at 1 set. Otherwise legs only. Pull-ups 3 × 4 |
-| Fri 1 Jan | **Long run 50 min, cap 138 (~5.9 km), AM, ≥48 h before the game** | Same |
-| Sat 2 | Rest. No 60 s push-up and sit-up test (the IPPT covers it; next one Sat 16 Jan) | 60 s push-up test + 60 s sit-up test at the fitness corner, if symptom-free |
-| Sun 3 | Game, 60 min cap → pull-ups 3 × 4 | Same |
+| Mon 28, Tue 29 | Rest, or 15 min easy walk (both days, whatever the symptoms) | Same |
+| Wed 30 | Day 1: easy run 20 min, cap 138 (~2.3 km). No Nordic | Rest, or 15 min walk |
+| Thu 31 | Day 2+: 10 min easy jog (cap 138, ~1.2 km), then legs at SAFRA AM, 2 sets (below), pull-ups 3 × 4 · Day 1: easy run 20 min, cap 138, no gym | Rest, or 15 min walk |
+| Fri 1 Jan | Day 3+: easy run 40 min, cap 138 (~4.7 km), AM, ≥48 h before the game · Day 1–2: easy run 20 min, cap 138 | Rest, or 15 min walk |
+| Sat 2 | Rest. No push-up or sit-up test (next Sat 16 Jan) | Rest |
+| Sun 3 | Game only if clear since Thu 31 (day 4+) and Friday's run felt normal; **45 min cap**. Then pull-ups 3 × 4 | No game. Rest, or 15 min walk |
 
-**Thu 31 legs, in order, 2 sets, stop 2 reps short of failure:** trap bar deadlift 5 reps at bar + 25 kg/side → ~60 s → broad jump × 3 → 3 min rest, × 2 rounds · hip thrust machine 2 × 8 at 2 × 40 kg · cable knee drive 2 × 8 each at 32 kg · seated calf 2 × 10 at 45 kg (earned step, scores 5 and 4) · Copenhagen long lever 2 × 30 s each side. Trap bar step to bar + 30 kg/side waits for Tue 5 Jan: 16 days since the last trap bar session, and two days after a maximal test.
+**Thu 31 legs, only on clear day 2 or later, 2 sets, stop 2 reps short of failure:** trap bar deadlift 5 reps at bar + 25 kg/side → ~60 s → broad jump × 3 → 3 min rest, × 2 rounds · hip thrust machine 2 × 8 at 2 × 40 kg · cable knee drive 2 × 8 each at 32 kg (knee stops coming up fast → drop one plate at a time) · seated calf 2 × 10 at 40 kg (step to 45 kg waits for Tue 5 Jan) · Copenhagen long lever 2 × 30 s each side. Any set scoring 8+ → stop there.
 
-**His choice (28 Dec):** Thursday legs only, intervals off, if he takes the IPPT. Cable knee drive 32 kg: drop one plate at a time if the knee stops coming up fast.
+**No intervals and no Nordic this week.** First Nordic Tue 5 Jan, after the sprints. Missed sessions are not made up.
 
-**Running target 14 km, not 18 (cut on purpose; not a short week).** 4.2 + 2.3 + 1.2 + 5.9 = 13.6 km. 18 would need a Saturday run or runs over the caps, and is 45% above last week's 12.4. **Proposed ramp, to confirm when planning w/c 4 Jan:** 18 (4 Jan) → 20.5 → deload 18 Jan ~14.5 → 23.5 → hold at 24 (his choice 28 Dec; was 27 → 30). Replaces 21 → 24 → ~17 → 27.5 → 30.
+**Doctor:** trouble breathing, chest pain, a fever lasting over 4 days, symptoms that improve then get worse, or no improvement by Sat 2 Jan (day 10). Basis: https://www.cdc.gov/common-cold/treatment/index.html (chest pain added by us). Graded, symptom-led return: https://bjsm.bmj.com/content/early/2022/07/21/bjsports-2022-105759. The day counts and the 45 min cap are `[Guessing]`: the statement gives no fixed number of days.
 
-**Left out:** Upper session (not a goal; the IPPT tests push-ups; returns Wed 6 Jan) · hanging leg raise (dropped from 4 Jan anyway; cable knee drive covers hip flexors) · repeat sprints.
+**Running target 8.5 km, as a ceiling, not a goal** (2.3 + 1.2 + 4.7 = 8.2 if clear from Wednesday). Cut on purpose; not a short week.
 
-**IPPT stop rules (our advice):** fever, chest symptoms, heavy legs, or HR above 145 at ~8:30/km in the warm-up → stop and rebook. Suggested new date: Thu 7 Jan, replacing the 5 × 3 min session, which needs the 2.4 km time for its pace.
+**What the missing baseline changes**
+- **New IPPT date, recommended: Thu 21 Jan** (deload week; replaces the 2.4 km time trial already set for that day; 4 days after one Sunday game, 3 before the next; two days after the first top-speed test, only 2 full-speed reps). Backup: Thu 18 Feb (next deload week). Not Tue: that is the sprint day. Thu 7 Jan withdrawn: too soon after the cold. He must check test slots and his IPPT window.
+- **Until then intervals are set by HR (174–183), not pace.** 10:21 (11 Apr) is over 8 months old and is used only as a reference (4:19/km).
+- **Thursday order changes:** 7 Jan (4 min hard, 3 min jog) and a fixed HR target (174–183) for 3 reps, in place of 5 × 3 min at race pace · 14 Jan 15:15 with turns (unchanged) · 21 Jan IPPT · 28 Jan 5 × 3 min at the new 2.4 km pace · 4 Feb 2 min hills, then the rotation repeats.
 
-**Flat-group check:** hamstrings 0 gym days in 14 → Nordic Wed (hip thrust Thu helps). Core flat → Copenhagen Thu, holding by rule (score 6).
+**Gate for w/c 4 Jan (speed-first plan):** clear every day from Sat 2 Jan → Tue 5 Jan goes ahead as written. Not clear → Tue 5 Jan is 20 min easy or rest, and every Tuesday sprint date, including the 19 Jan top-speed test, moves back one week.
+
+**Proposed ramp, to confirm when planning w/c 4 Jan:** 14 → 16 → deload 18 Jan ~11.5 → 18 (25 Jan) → 20.5 → 23.5 (8 Feb) → deload ~16.5 → hold at 24 from w/c 22 Feb. Replaces 18 → 20.5 → ~14.5 → 23.5 → 24 (w/c 1 Feb): 18 km straight after an ~8 km week is too big a jump.
 
 ## Week of 21 Dec: deload + two-game week (Tue 22 5:30 pm, Sun 27 1 pm)
 
@@ -85,7 +91,7 @@ Replanned 17 Dec after he added the Tue 22 game. Two-game rule: the games plus o
 | Sat 26 | **Rest** (recommended 25 Dec: Friday already tested an easy effort, and the week is 2.4 km over target; pays it back) |
 | Sun 27 | **Done:** game ~60 min (on the 60 min cap; played after a cold, his decision). 1 assist; won a free kick, nearly scored. Felt half fit, lots of phlegm; symptoms almost gone 28 Dec. No pull-ups |
 | Mon 28 | Rest. Decide on the IPPT: go only if symptoms are gone and legs feel fresh |
-| Tue 29 | IPPT 5:30 pm: **he intends to take it** (28 Dec; symptoms almost gone; advice was rebook unless completely gone). Our stop rules (advice): fever, chest symptoms, or heavy legs in the warm-up → stop and rebook; HR above 145 at easy warm-up pace (~8:30/km) → stop and rebook. Sessions from 30 Dec (Nordic, Thu 31 intervals) depend on full recovery. Missed sessions are not made up |
+| Tue 29 | **IPPT skipped (his decision 28 Dec):** yellow phlegm, not recovered. See Week of 28 Dec |
 
 **20 Dec, his request (pending his choice):** keep an interval session this week by dropping the Thu 24 legs. Advice: no. Sun 20 ran 80 min (rule drops intervals), this is a deload, three games in 8 days already give the high-speed running, and legs are the session he drops most. If he chooses the swap: Thu 24 AM (4 min hard, 3 min jog) and a fixed HR target (174–183) for 3 reps, 10 min warm-up, 5 min cool-down; legs drop; logged as his decision.
 
@@ -137,7 +143,7 @@ Risks: Thursday is long (~75 min + corner); time short → Leg B drops to 1 set,
 
 **His priority order (28 Dec, replaces 25 Dec): 1. top speed · 2. stamina (repeat sprints, aerobic base) · 3. leg strength for kicking · 4. IPPT end March (still stands). Tired week → Tuesday sprints are protected and Thursday intervals are shortened to 3 reps, not skipped.**
 
-**This section wins over every table above and below for w/c 4 Jan onwards.** He asked for the exercises that get in the way of top speed to go, benchmarked against elite 100/200 m sprinters. The two-week "every exercise in" trial is cancelled; the 17 Jan review becomes a check of soreness and session length. Evidence: research/evidence.md, 25 Dec rows.
+**This section wins over every table above and below for w/c 4 Jan onwards.** **28 Dec: the IPPT was skipped. The Thursday order for 7–28 Jan, the proposed running ramp and the health gate for Tue 5 Jan are in "Week of 28 Dec" above and win over this section.** He asked for the exercises that get in the way of top speed to go, benchmarked against elite 100/200 m sprinters. The two-week "every exercise in" trial is cancelled; the 17 Jan review becomes a check of soreness and session length. Evidence: research/evidence.md, 25 Dec rows.
 
 | Day | Session |
 |---|---|
@@ -267,6 +273,7 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 - 25 Dec: plays Sun 27 game while recovering from a cold, ~52 h before the scored IPPT (advice: skip). Safety: 60 min hard cap, rest Sat 26 and Mon 28, IPPT only if symptoms gone and legs fresh.
 - 25 Dec: barbell pogo hops from the start at 10 kg plates per side (40 kg total), against advice (bodyweight first). Risk: calf, shin or Achilles pain; last hops were bodyweight, 2 × 30 on 8 Dec. Limited to 2 × 10 on Tuesdays with stop rules.
 - 25 Dec: drop exercises that get in the way of top speed; benchmark = elite 100/200 m sprinters. Which exercises go was Claude's pick (list in the speed-first plan); reverses his 21 Dec "every exercise in" trial.
+- 28 Dec: skips the IPPT on Tue 29 (yellow phlegm, not recovered). In line with our advice.
 - 28 Dec: weekly running holds at 24 km from w/c 1 Feb instead of building to 30 (advice accepted: fresher legs for Tuesday sprints; slower aerobic growth, 9:30 a little harder).
 - 28 Dec: top speed is the first priority on its own; he expects VO2max and repeat sprints to follow. Advice: they follow only in part, so Thursday intervals stay. He asked for +5 km/h in 6 months; advice: expect 0.5–1 km/h, 1.5 as a stretch.
 - 25 Dec: priority order reset: top speed and stamina equal first, then strength for kicking (superseded 28 Dec).
