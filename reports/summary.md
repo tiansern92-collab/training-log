@@ -29,6 +29,10 @@ Generated Mon 28 Dec 2026, 08:11 SGT
 
 NB 565v7: **175.9 km** of an assumed 800 km (22%). Sum of weekly totals from 14 Sep 2026.
 
+## This week
+
+0.0 of 14 km (0%).
+
 ## Load history by exercise
 
 **Barbell hip thrust**

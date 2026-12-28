@@ -1,6 +1,6 @@
 # Current plan
 
-Updated Sun 20 Dec 2026, 11:50 SGT. Update this file every time a session is logged.
+Updated Mon 28 Dec 2026, 08:20 SGT. Update this file every time a session is logged.
 
 ## Week of 14 Dec: two-game week (Wed night + Sun 20)
 
@@ -44,6 +44,32 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 - Plyometrics (18 Dec): with Leg A only, never on rest days (Mon/Sat sit next to games) and never in Leg B (~44 h before the game). Every rep fast; stop the set if one slows. Deload w/c 21 Dec adds none: Thu 24 broad jumps are the plyo work. Forward bounds (Moran 2021) and lateral bound and stick (Falch 2019) start w/c 4 Jan (his decision 18 Dec); w/c 28 Dec Leg A keeps the warm-up jog and broad jumps only. Hack squat 3 s lowering also from 4 Jan (`[Likely Inference]`, review only).
 
 **Held for later:** Nordic hamstring curl 2 × 3 (from Tue 22 Dec) · trap bar jump 3 × 4 at bar + 5 kg per side · landmine reverse lunge 3 × 6 each at bar + 25 kg · repeat sprints 2 × 6 × 20 m (Tue 29 Dec) · (4 min hard, 3 min jog) and a fixed HR target (174–183) for 4 reps.
+
+## Week of 28 Dec: IPPT week, back from a cold (planned Mon 28 Dec)
+
+**This section wins over every other mention of w/c 28 Dec in this file.** The speed-first plan starts 4 Jan.
+
+| Day | If he takes the IPPT on Tue 29 | If the IPPT is rebooked |
+|---|---|---|
+| Mon 28 | Rest. No push-ups or sit-ups | Same |
+| Tue 29 | IPPT 5:30 pm, stop rules below. 10 min easy warm-up + 3 strides, 5 min easy jog after (~4.2 km in all). No gym, no pull-ups | Rest, or a 15 min walk |
+| Wed 30 | Easy run 20 min, cap 138 (~2.3 km). Evening: first Nordic 2 × 3 (heels held down, slow lowering, hands catch the fall). Hamstrings tight → skip; first session Tue 5 Jan | Easy run 30 min, cap 138 (~3.5 km), only if symptoms are gone. Same Nordic |
+| Thu 31 | **Legs, SAFRA AM, ~45 min (below), 10 min easy jog first (~1.2 km). No intervals: the IPPT 2.4 km is the week's hard run.** Fitness corner: pull-ups 3 × 4, 2 min rest | Symptom-free since Wed morning → (4 min hard, 3 min jog) and a fixed HR target (174–183) for 3 reps, 10 min warm-up, 5 min cool-down, then the same legs at 1 set. Otherwise legs only. Pull-ups 3 × 4 |
+| Fri 1 Jan | **Long run 50 min, cap 138 (~5.9 km), AM, ≥48 h before the game** | Same |
+| Sat 2 | Rest. No 60 s push-up and sit-up test (the IPPT covers it; next one Sat 16 Jan) | 60 s push-up test + 60 s sit-up test at the fitness corner, if symptom-free |
+| Sun 3 | Game, 60 min cap → pull-ups 3 × 4 | Same |
+
+**Thu 31 legs, in order, 2 sets, stop 2 reps short of failure:** trap bar deadlift 5 reps at bar + 25 kg/side → ~60 s → broad jump × 3 → 3 min rest, × 2 rounds · hip thrust machine 2 × 8 at 2 × 40 kg · cable knee drive 2 × 8 each at 32 kg · seated calf 2 × 10 at 45 kg (earned step, scores 5 and 4) · Copenhagen long lever 2 × 30 s each side. Trap bar step to bar + 30 kg/side waits for Tue 5 Jan: 16 days since the last trap bar session, and two days after a maximal test.
+
+**Pending his choice (card, 28 Dec):** Thursday legs only (recommended) · 3 intervals then legs at 1 set, Friday cut to 35 min · 3 intervals, no legs. Table shows the recommended option.
+
+**Running target 14 km, not 18 (cut on purpose; not a short week).** 4.2 + 2.3 + 1.2 + 5.9 = 13.6 km. 18 would need a Saturday run or runs over the caps, and is 45% above last week's 12.4. **Proposed ramp, to confirm when planning w/c 4 Jan:** 18 (4 Jan) → 20.5 → deload 18 Jan ~14.5 → 23.5 → 27 → 30 (w/c 8 Feb, one week later than before). Replaces 21 → 24 → ~17 → 27.5 → 30.
+
+**Left out:** Upper session (not a goal; the IPPT tests push-ups; returns Wed 6 Jan) · hanging leg raise (dropped from 4 Jan anyway; cable knee drive covers hip flexors) · repeat sprints.
+
+**IPPT stop rules (our advice):** fever, chest symptoms, heavy legs, or HR above 145 at ~8:30/km in the warm-up → stop and rebook. Suggested new date: Thu 7 Jan, replacing the 5 × 3 min session, which needs the 2.4 km time for its pace.
+
+**Flat-group check:** hamstrings 0 gym days in 14 → Nordic Wed (hip thrust Thu helps). Core flat → Copenhagen Thu, holding by rule (score 6).
 
 ## Week of 21 Dec: deload + two-game week (Tue 22 5:30 pm, Sun 27 1 pm)
 
