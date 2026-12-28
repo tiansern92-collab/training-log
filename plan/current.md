@@ -61,7 +61,7 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 **Thu 31 legs, in order, 2 sets, stop 2 reps short of failure:** trap bar deadlift 5 reps at bar + 25 kg/side → ~60 s → broad jump × 3 → 3 min rest, × 2 rounds · hip thrust machine 2 × 8 at 2 × 40 kg · cable knee drive 2 × 8 each at 32 kg · seated calf 2 × 10 at 45 kg (earned step, scores 5 and 4) · Copenhagen long lever 2 × 30 s each side. Trap bar step to bar + 30 kg/side waits for Tue 5 Jan: 16 days since the last trap bar session, and two days after a maximal test.
 
-**Pending his choice (card, 28 Dec):** Thursday legs only (recommended) · 3 intervals then legs at 1 set, Friday cut to 35 min · 3 intervals, no legs. Table shows the recommended option.
+**His choice (28 Dec):** Thursday legs only, intervals off, if he takes the IPPT. Cable knee drive 32 kg: drop one plate at a time if the knee stops coming up fast.
 
 **Running target 14 km, not 18 (cut on purpose; not a short week).** 4.2 + 2.3 + 1.2 + 5.9 = 13.6 km. 18 would need a Saturday run or runs over the caps, and is 45% above last week's 12.4. **Proposed ramp, to confirm when planning w/c 4 Jan:** 18 (4 Jan) → 20.5 → deload 18 Jan ~14.5 → 23.5 → 27 → 30 (w/c 8 Feb, one week later than before). Replaces 21 → 24 → ~17 → 27.5 → 30.
 
