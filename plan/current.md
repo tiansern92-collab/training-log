@@ -151,7 +151,7 @@ Risks: Thursday is long (~75 min + corner); time short → Leg B drops to 1 set,
 |---|---|
 | Mon (MD+1) | Rest, or 15 min easy bike/walk, HR under 138 |
 | Tue (MD-5), SAFRA AM: **speed day** | 10 min warm-up incl. mechanics block → top-speed sprints → repeat sprints (table below), 20 s walk back → **barbell pogo hops 2 × 10 at 40 kg** → trap bar 2 × 5 at bar + 30 kg/side + broad jump × 3 → Nordic 2 × 3 → DB RDL 2 × 8 at 2 × 25 kg, 3 s down → seated calf 2 × 8 at 45 kg. Corner: pull-ups 2 × 4 |
-| Wed (MD-4) | Marching knee drive 2 min, no hops → AM long run 50–55 min, cap 138. Evening, neighbourhood gym, ~25 min: bench (day-1 protocol 6 Jan) · chest-supported DB row 2 × 10 at 22.5 kg (no incline bench → single-arm row at 30 kg) · push-ups 2 × 22 · DB single-leg calf raise 2 × 8 each at 15 kg |
+| Wed (MD-4) | Marching knee drive 2 min, no hops → AM long run 50–55 min, cap 138. Evening, neighbourhood gym, ~25 min: bench (day-1 protocol 6 Jan) · chest-supported DB row 2 × 10 at 22.5 kg (no incline bench → single-arm row at 30 kg) · push-ups 2 × 22 · **standing DB overhead press 2 × 8 at 2 × 15 kg (2 × 14 kg if no 15s), from 6 Jan, his choice 29 Dec, add-on** · DB single-leg calf raise 2 × 8 each at 15 kg |
 | Thu (MD-3), SAFRA AM | 10 min warm-up → mechanics block → trap bar jump 2 × 4 at bar + 5 kg/side → VO2 session (rotation unchanged) → 5 min cool-down → hip thrust machine 2 × 8 at 2 × 40 kg · cable knee drive 2 × 8 at 32 kg · Copenhagen 2 × 30 s. Corner: pull-ups 2 × 4 |
 | Fri (MD-2) | Mechanics block (no pedalling) → easy run 35–40 min, cap 138 |
 | Sat (MD-1) | Rest. Sat 16 Jan: 60 s push-up and sit-up test |
@@ -275,6 +275,7 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 - 25 Dec: plays Sun 27 game while recovering from a cold, ~52 h before the scored IPPT (advice: skip). Safety: 60 min hard cap, rest Sat 26 and Mon 28, IPPT only if symptoms gone and legs fresh.
 - 25 Dec: barbell pogo hops from the start at 10 kg plates per side (40 kg total), against advice (bodyweight first). Risk: calf, shin or Achilles pain; last hops were bodyweight, 2 × 30 on 8 Dec. Limited to 2 × 10 on Tuesdays with stop rules.
 - 25 Dec: drop exercises that get in the way of top speed; benchmark = elite 100/200 m sprinters. Which exercises go was Claude's pick (list in the speed-first plan); reverses his 21 Dec "every exercise in" trial.
+- 29 Dec: adds standing DB overhead press 2 × 8 to Wednesday Upper from 6 Jan, as an add-on with push-ups kept (advice: swap it for push-ups; upper body is not a goal). Load held at 15 kg: two scores of 5 earned 17.5 kg, but 17.5 kg failed on 5 Dec, three weeks off and a cold since. Time short → it drops first.
 - 28 Dec: skips the IPPT on Tue 29 (yellow phlegm, not recovered). In line with our advice.
 - 28 Dec: simple tracking (his choice). Removed: standing 20 m and timed 6 × 20 m tests (5 Jan, 16 Feb, monthly) and the monthly furthest-shot test. Kept: flying 20 m test days, repeat-sprint training, IPPT, pull-up max monthly (first Sat 9 Jan; upper-body strength marker). Key numbers in CLAUDE.md.
 - 28 Dec: weekly running holds at 24 km from w/c 1 Feb instead of building to 30 (advice accepted: fresher legs for Tuesday sprints; slower aerobic growth, 9:30 a little harder).
