@@ -56,11 +56,11 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 | Day | Clear | Not clear |
 |---|---|---|
 | Mon 28, Tue 29 | Rest, or 15 min easy walk (both days, whatever the symptoms) | Same |
-| Wed 30 | Day 1: easy run 20 min, cap 138 (~2.3 km). No Nordic | Rest, or 15 min walk |
-| Thu 31 | Day 2+: 10 min easy jog (cap 138, ~1.2 km), then legs at SAFRA AM, 2 sets (below), pull-ups 3 × 4 · Day 1: easy run 20 min, cap 138, no gym | Rest, or 15 min walk |
-| Fri 1 Jan | Day 3+: easy run 40 min, cap 138 (~4.7 km), AM, ≥48 h before the game · Day 1–2: easy run 20 min, cap 138 | Rest, or 15 min walk |
+| Wed 30 | **Done, over plan:** 55 min, 6.5 km (8:28/km), max HR 145. Plan was 20 min under 138, only if clear. Average HR and symptoms not reported | |
+| Thu 31 | Only if Wed was also clear (day 2) and legs are not heavy: 10 min easy bike instead of the jog, HR under 138, then legs at SAFRA AM, 2 sets (below), pull-ups 3 × 4 · Wed not clear, or heavy legs: rest or 15 min walk | Rest, or 15 min walk |
+| Fri 1 Jan | **No run** (was 40 min): pays back Wednesday. Rest, or 15 min walk | Rest, or 15 min walk |
 | Sat 2 | Rest. No push-up or sit-up test (next Sat 16 Jan) | Rest |
-| Sun 3 | Game only if clear since Thu 31 (day 4+) and Friday's run felt normal; **45 min cap**. Then pull-ups 3 × 4 | No game. Rest, or 15 min walk |
+| Sun 3 | Game only if clear since Thu 31 with normal energy; **45 min cap**. Then pull-ups 3 × 4 | No game. Rest, or 15 min walk |
 
 **Thu 31 legs, only on clear day 2 or later, 2 sets, stop 2 reps short of failure:** trap bar deadlift 5 reps at bar + 25 kg/side → ~60 s → broad jump × 3 → 3 min rest, × 2 rounds · hip thrust machine 2 × 8 at 2 × 40 kg · cable knee drive 2 × 8 each at 32 kg (knee stops coming up fast → drop one plate at a time) · seated calf 2 × 10 at 40 kg (step to 45 kg waits for Tue 5 Jan) · Copenhagen long lever 2 × 30 s each side. Any set scoring 8+ → stop there.
 
@@ -68,7 +68,7 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 **Doctor:** trouble breathing, chest pain, a fever lasting over 4 days, symptoms that improve then get worse, or no improvement by Sat 2 Jan (day 10). Basis: https://www.cdc.gov/common-cold/treatment/index.html (chest pain added by us). Graded, symptom-led return: https://bjsm.bmj.com/content/early/2022/07/21/bjsports-2022-105759. The day counts and the 45 min cap are `[Guessing]`: the statement gives no fixed number of days.
 
-**Running target 8.5 km, as a ceiling, not a goal** (2.3 + 1.2 + 4.7 = 8.2 if clear from Wednesday). Cut on purpose; not a short week.
+**Running: 6.5 km done against the 8.5 km ceiling, and no more runs this week** (replanned 30 Dec). Wednesday was 35 min over plan; under the rule it is paid back this week, so the Thursday jog becomes a bike and the Friday run goes. Wednesday counts as this week's long run. The original split was 2.3 + 1.2 + 4.7 = 8.2 km. Cut on purpose; not a short week.
 
 **What the missing baseline changes**
 - **New IPPT date, recommended: Thu 21 Jan** (deload week; replaces the 2.4 km time trial already set for that day; 4 days after one Sunday game, 3 before the next; two days after the first top-speed test, only 2 full-speed reps). Backup: Thu 18 Feb (next deload week). Not Tue: that is the sprint day. Thu 7 Jan withdrawn: too soon after the cold. He must check test slots and his IPPT window.
@@ -276,6 +276,7 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 - 25 Dec: barbell pogo hops from the start at 10 kg plates per side (40 kg total), against advice (bodyweight first). Risk: calf, shin or Achilles pain; last hops were bodyweight, 2 × 30 on 8 Dec. Limited to 2 × 10 on Tuesdays with stop rules.
 - 25 Dec: drop exercises that get in the way of top speed; benchmark = elite 100/200 m sprinters. Which exercises go was Claude's pick (list in the speed-first plan); reverses his 21 Dec "every exercise in" trial.
 - 29 Dec: adds standing DB overhead press 2 × 8 to Wednesday Upper from 6 Jan, as an add-on with push-ups kept (advice: swap it for push-ups; upper body is not a goal). Load held at 15 kg: two scores of 5 earned 17.5 kg, but 17.5 kg failed on 5 Dec, three weeks off and a cold since. Time short → it drops first.
+- 30 Dec: ran 55 min, max HR 145, against a plan of 20 min under 138 while coming back from a cold.
 - 28 Dec: skips the IPPT on Tue 29 (yellow phlegm, not recovered). In line with our advice.
 - 28 Dec: simple tracking (his choice). Removed: standing 20 m and timed 6 × 20 m tests (5 Jan, 16 Feb, monthly) and the monthly furthest-shot test. Kept: flying 20 m test days, repeat-sprint training, IPPT, pull-up max monthly (first Sat 9 Jan; upper-body strength marker). Key numbers in CLAUDE.md.
 - 28 Dec: weekly running holds at 24 km from w/c 1 Feb instead of building to 30 (advice accepted: fresher legs for Tuesday sprints; slower aerobic growth, 9:30 a little harder).

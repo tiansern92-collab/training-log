@@ -1,5 +1,5 @@
 # Training summary
-Generated Tue 29 Dec 2026, 20:32 SGT
+Generated Wed 30 Dec 2026, 18:04 SGT
 
 ## Weekly running km
 
@@ -24,14 +24,15 @@ Generated Tue 29 Dec 2026, 20:32 SGT
 | 07 Dec 2026 | 9.36 | 18 | includes estimates; Repeated: 30 Nov week fell short |
 | 14 Dec 2026 | 20.40 | 12 | includes estimates; Planned two-game week (Wed night + Sun): running cut on purpose; not a short week |
 | 21 Dec 2026 | 12.40 | 10 | Deload + planned two-game week (Tue 22 + Sun 27): cut on purpose; not a short week. 18 resumes w/c 28 Dec |
+| 28 Dec 2026 | 6.50 | 8.5 | Recovering from a cold: ceiling not a goal; cut on purpose; not a short week; this week, in progress |
 
 ## Shoe
 
-NB 565v7: **175.9 km** of an assumed 800 km (22%). Sum of weekly totals from 14 Sep 2026.
+NB 565v7: **182.4 km** of an assumed 800 km (23%). Sum of weekly totals from 14 Sep 2026.
 
 ## This week
 
-0.0 of 8.5 km (0%).
+6.5 of 8.5 km (76%).
 
 ## Load history by exercise
 
