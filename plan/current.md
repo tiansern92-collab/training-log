@@ -51,13 +51,13 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 **Clear day = he wakes with no phlegm, no cough, no fever and normal energy.** Count clear days in a row; any symptom sets the count back to 0. Use today's count to pick the column. Cold started about Wed 23 Dec.
 
-**Clear-day count: 0 (Tue 29 evening).** Tue 29 started clear, then occasional white phlegm later in the day (no longer yellow), so it does not count. If he wakes clear: Wed 30 = day 1, Thu 31 = day 2, Fri 1 = day 3. Sessions stay as in the table.
+**Clear-day count: 1 (Wed 30 evening).** Tue 29 did not count (occasional white phlegm). Wed 30: no phlegm or cough (his report). If he wakes clear: Thu 31 = day 2, so legs go ahead unless legs are heavy; Fri 1 = day 3; Sun 3 = day 5.
 
 | Day | Clear | Not clear |
 |---|---|---|
 | Mon 28, Tue 29 | Rest, or 15 min easy walk (both days, whatever the symptoms) | Same |
-| Wed 30 | **Done, over plan:** 55 min, 6.5 km (8:28/km), max HR 145. Plan was 20 min under 138, only if clear. Average HR and symptoms not reported | |
-| Thu 31 | Only if Wed was also clear (day 2) and legs are not heavy: 10 min easy bike instead of the jog, HR under 138, then legs at SAFRA AM, 2 sets (below), pull-ups 3 × 4 · Wed not clear, or heavy legs: rest or 15 min walk | Rest, or 15 min walk |
+| Wed 30 | **Done, over plan:** 55 min, 6.5 km (8:28/km), max HR 145. Plan was 20 min under 138, only if clear. Average HR about 130 (his estimate). Clear day 1 | |
+| Thu 31 | Wed was clear, so if he wakes clear (day 2) and legs are not heavy: 10 min easy bike instead of the jog, HR under 138, then legs at SAFRA AM, 2 sets (below), pull-ups 3 × 4 · Heavy legs: rest or 15 min walk | Rest, or 15 min walk |
 | Fri 1 Jan | **No run** (was 40 min): pays back Wednesday. Rest, or 15 min walk | Rest, or 15 min walk |
 | Sat 2 | Rest. No push-up or sit-up test (next Sat 16 Jan) | Rest |
 | Sun 3 | Game only if clear since Thu 31 with normal energy; **45 min cap**. Then pull-ups 3 × 4 | No game. Rest, or 15 min walk |
