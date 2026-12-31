@@ -51,18 +51,18 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 **Clear day = he wakes with no phlegm, no cough, no fever and normal energy.** Count clear days in a row; any symptom sets the count back to 0. Use today's count to pick the column. Cold started about Wed 23 Dec.
 
-**Clear-day count: 1 (Wed 30 evening).** Tue 29 did not count (occasional white phlegm). Wed 30: no phlegm or cough (his report). If he wakes clear: Thu 31 = day 2, so legs go ahead unless legs are heavy; Fri 1 = day 3; Sun 3 = day 5.
+**Clear-day count: 0 (Thu 31 evening).** Wed 30 was clear. Thu 31: runny nose, white phlegm, a bit tired (his report). If he wakes clear: Fri 1 = day 1, Sat 2 = day 2, Sun 3 = day 3, Tue 5 = day 5.
 
 | Day | Clear | Not clear |
 |---|---|---|
 | Mon 28, Tue 29 | Rest, or 15 min easy walk (both days, whatever the symptoms) | Same |
 | Wed 30 | **Done, over plan:** 55 min, 6.5 km (8:28/km), max HR 145. Plan was 20 min under 138, only if clear. Average HR about 130 (his estimate). Clear day 1 | |
-| Thu 31 | **Rest (his choice).** Legs and pull-ups not done. Symptoms not reported | |
-| Fri 1 Jan | AM, only if he had no symptoms on Thu 31 and wakes clear: 15 min easy run, cap 138 (~1.8 km), then light legs ~30 min and pull-ups 3 × 4 (below) · Symptoms on Thu but clear Friday: the 15 min run only, no gym | Rest, or 15 min walk |
+| Thu 31 | | **Rest (his choice).** Runny nose, white phlegm, tired. Legs and pull-ups not done |
+| Fri 1 Jan | Day 1 and not tired: 15 min easy run, cap 138 (~1.8 km). No gym | Rest, or 15 min walk |
 | Sat 2 | Rest. No push-up or sit-up test (next Sat 16 Jan) | Rest |
-| Sun 3 | Game only if clear since Thu 31 with normal energy; **45 min cap**. Then pull-ups 3 × 4 | No game. Rest, or 15 min walk |
+| Sun 3 | **No game (our advice):** the rule needs clear days from Thu 31, and Thu was not clear. Clear on both Sat and Sun: light legs at SAFRA ~30 min, then pull-ups 3 × 4 | No game. Rest, or 15 min walk |
 
-**Fri 1 Jan light legs (his request 31 Dec; replaces the Thu 31 session), 2 sets, 90 s rest, stop 3 reps short of failure, any set scoring 7+ → end that exercise.** About 48 h before Sunday's game and 14 days since the last leg session, so soreness is the risk: lighter hip thrust and knee drive, no trap bar, jumps, lunges, RDL or Nordic (all return Tue 5 Jan).
+**Light legs, moved from Fri 1 Jan to Sun 3 Jan in place of the game (only if clear Sat and Sun), 2 sets, 90 s rest, stop 3 reps short of failure, any set scoring 7+ → end that exercise.** About 48 h before Tuesday's sprints and 16 days since the last leg session, so soreness is the risk: lighter hip thrust and knee drive, no trap bar, jumps, lunges, RDL or Nordic (all return Tue 5 Jan).
 
 | Order | SAFRA | Neighbourhood gym (dumbbells and barbell) |
 |---|---|---|
@@ -286,7 +286,7 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 - 25 Dec: barbell pogo hops from the start at 10 kg plates per side (40 kg total), against advice (bodyweight first). Risk: calf, shin or Achilles pain; last hops were bodyweight, 2 × 30 on 8 Dec. Limited to 2 × 10 on Tuesdays with stop rules.
 - 25 Dec: drop exercises that get in the way of top speed; benchmark = elite 100/200 m sprinters. Which exercises go was Claude's pick (list in the speed-first plan); reverses his 21 Dec "every exercise in" trial.
 - 29 Dec: adds standing DB overhead press 2 × 8 to Wednesday Upper from 6 Jan, as an add-on with push-ups kept (advice: swap it for push-ups; upper body is not a goal). Load held at 15 kg: two scores of 5 earned 17.5 kg, but 17.5 kg failed on 5 Dec, three weeks off and a cold since. Time short → it drops first.
-- 31 Dec: rested instead of legs; asked for gym and a run on Fri 1 Jan AM. Advice had been to skip legs and wait for Tue 5 Jan; agreed on a light version.
+- 31 Dec: rested instead of legs; asked for gym and a run on Fri 1 Jan AM. He then reported symptoms on 31 Dec, so the gym part is off for Friday; light legs move to Sun 3 Jan in place of the game.
 - 30 Dec: ran 55 min, max HR 145, against a plan of 20 min under 138 while coming back from a cold.
 - 28 Dec: skips the IPPT on Tue 29 (yellow phlegm, not recovered). In line with our advice.
 - 28 Dec: simple tracking (his choice). Removed: standing 20 m and timed 6 × 20 m tests (5 Jan, 16 Feb, monthly) and the monthly furthest-shot test. Kept: flying 20 m test days, repeat-sprint training, IPPT, pull-up max monthly (first Sat 9 Jan; upper-body strength marker). Key numbers in CLAUDE.md.
