@@ -1,9 +1,11 @@
 # Progress report
-Generated Thu 31 Dec 2026, 17:47 SGT
+Generated Fri 01 Jan 2027, 07:13 SGT
 
 ## Flags this week
 
+- Week of 28 Dec: 11.6 km against a 8.5 km target (136%).
 - Wed 30 Dec: 55 min run, cap 40.
+- Fri 01 Jan: 44 min run, cap 40.
 - No long run of 45 min or more yet in the week of 28 Dec.
 
 ## Running, last 8 weeks
@@ -19,7 +21,7 @@ Easy pace and HR use measured easy and long runs only (no estimates).
 | 07 Dec | 9.4 | 3 | 40.55 min | – | – |
 | 14 Dec | 20.4 | 5 | 65 min | 8:31/km | 122 |
 | 21 Dec | 12.4 | 2 | 52 min | 8:23/km | – |
-| 28 Dec | 6.5 | 1 | 55 min | 8:28/km | – |
+| 28 Dec | 11.6 | 2 | 55 min | 8:32/km | – |
 
 ## Long runs and quality runs: HR
 
@@ -72,7 +74,7 @@ Counted from the last row marked 'new baseline' or 'not comparable'. s = score.
 
 ## Focus groups for next week's plan
 
-- Core: trained on 1 gym day in 14 days
+- Core: trained on 0 gym days in 14 days
 - Hips and glutes: trained on 1 gym day in 14 days
 - Quads: trained on 1 gym day in 14 days
 - Hamstrings: trained on 0 gym days in 14 days
