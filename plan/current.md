@@ -51,7 +51,7 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 **Clear day = he wakes with no phlegm, no cough, no fever and normal energy.** Count clear days in a row; any symptom sets the count back to 0. Use today's count to pick the column. Cold started about Wed 23 Dec.
 
-**Clear-day count: 1, provisional (Fri 1 Jan morning).** Thu 31 had symptoms. Fri 1: woke very well after 8 h sleep; he did not mention phlegm or cough. If he stays clear: Sat 2 = day 2, Sun 3 = day 3, Tue 5 = day 5.
+**Clear-day count: 1 (Fri 1 Jan morning).** Thu 31 had symptoms. Fri 1: woke very well after 8 h sleep; no phlegm, cough or runny nose (his report). If he stays clear: Sat 2 = day 2, Sun 3 = day 3, Tue 5 = day 5.
 
 | Day | Clear | Not clear |
 |---|---|---|
