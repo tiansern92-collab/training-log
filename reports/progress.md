@@ -1,5 +1,5 @@
 # Progress report
-Generated Fri 01 Jan 2027, 07:23 SGT
+Generated Fri 01 Jan 2027, 11:46 SGT
 
 ## Flags this week
 
@@ -48,16 +48,16 @@ Counted from the last row marked 'new baseline' or 'not comparable'. s = score.
 | Exercise | First | Latest | Change | Sessions |
 |---|---|---|---|---:|
 | Barbell hip thrust | 12-02 3×8 2 x 50 kg plates (s4) | – | one session | 1 |
-| BootyBuilder hack squat (quad) | 12-18 2×12 30 kg per side (s5) | – | one session | 1 |
-| BootyBuilder hack squat calf raise | 12-18 2×12 30 kg per side (s5) | – | one session | 1 |
+| BootyBuilder hack squat (quad) | 12-18 2×12 30 kg per side (s5) | 01-01 2×10 30 kg per side (s3) | held | 2 |
+| BootyBuilder hack squat calf raise | 12-18 2×12 30 kg per side (s5) | 01-01 2×10 30 kg per side (s3) | held | 2 |
 | Broad jump | 12-15 2×3 bodyweight (s?) | – | one session | 1 |
-| Cable standing hip flexion (knee drive) | 12-15 3×10 each 9 / 14 / 18 kg (s5) | 12-18 2×8 each 32 kg (s6) | +14 kg | 2 |
+| Cable standing hip flexion (knee drive) | 12-15 3×10 each 9 / 14 / 18 kg (s5) | 01-01 2×8 each 32 kg (s4) | +14 kg | 3 |
 | Circuit | 12-12 3×45 s on / 15 s off each bodyweight (s8) | – | one session | 1 |
-| Copenhagen long lever | 12-02 2×40 s each bodyweight (s6) | 12-15 2×40 s each bodyweight (s6) | held | 3 |
+| Copenhagen long lever | 12-02 2×40 s each bodyweight (s6) | 01-01 2×30 s each bodyweight (s5) | -10 reps/set | 4 |
 | DB farmer hold | 12-11 2×60 s 2 x 20 kg plates (s4) | 12-16 2×60 s 2 x 25 kg (s6) | +5 kg | 2 |
 | DB overhead press | 12-05 3×8 1 set 2 x 17.5 kg then 2 sets 2 x 15 kg (s10) | 12-16 2×8 2 x 15 kg (s5) | -2.5 kg | 3 |
 | Hanging knee raise | 12-17 3×10 bodyweight (s3) | – | one session | 1 |
-| Hip thrust machine (BootyBuilder) | 12-10 3×8 2 x 35 kg (s6) | 12-18 2×8 2 x 40 kg (s6) | +5 kg | 3 |
+| Hip thrust machine (BootyBuilder) | 12-10 3×8 2 x 35 kg (s6) | 01-01 2×8 2 x 35 kg (s5) | held | 4 |
 | Landmine reverse lunge | 12-10 3×8 each 1 set bar + 10 kg then 2 sets bar + 20 kg (s3) | – | one session | 1 |
 | Pogo hops | 12-01 3×20 contacts bodyweight (s1) | 12-08 2×30 contacts bodyweight (s2) | +10 reps/set | 2 |
 | Pull-up | 12-02 3×3/3/2 bodyweight (s10) | 12-20 3×4/4/2 bodyweight (s10) | +1 reps/set | 6 |
@@ -74,8 +74,5 @@ Counted from the last row marked 'new baseline' or 'not comparable'. s = score.
 
 ## Focus groups for next week's plan
 
-- Core: trained on 0 gym days in 14 days
-- Hips and glutes: trained on 1 gym day in 14 days
-- Quads: trained on 1 gym day in 14 days
+- Core: trained on 1 gym day in 14 days
 - Hamstrings: trained on 0 gym days in 14 days
-- Calves: trained on 1 gym day in 14 days

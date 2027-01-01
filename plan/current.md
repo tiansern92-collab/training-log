@@ -58,11 +58,11 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 | Mon 28, Tue 29 | Rest, or 15 min easy walk (both days, whatever the symptoms) | Same |
 | Wed 30 | **Done, over plan:** 55 min, 6.5 km (8:28/km), max HR 145. Plan was 20 min under 138, only if clear. Average HR about 130 (his estimate). Clear day 1 | |
 | Thu 31 | | **Rest (his choice).** Runny nose, white phlegm, tired. Legs and pull-ups not done |
-| Fri 1 Jan | **Done, over plan:** 44 min, 5.1 km (8:38/km) to SAFRA Toa Payoh, max HR 140, average about 128–130 (his estimate). Plan was 15 min under 138. He intends to do legs today; advice was to wait for Sun 3 Jan. If he trains anyway: the light legs below only, no trap bar, jumps or pull-ups, stop at session effort 7/10, and it replaces Sunday's session. **Not reported yet** | |
+| Fri 1 Jan | **Done, over plan:** 44 min, 5.1 km (8:38/km) to SAFRA Toa Payoh, max HR 140, average about 128–130 (his estimate). Plan was 15 min under 138. **Then light legs done:** hip thrust 2 × 8 at 2 × 35 kg (5) · cable knee drive 2 × 8 each at 32 kg (4) · hack squat 2 × 10 at 30 kg/side (3, added in-session) · hack-squat calf raise 2 × 10 at 30 kg/side (3, in place of seated calf) · Copenhagen 2 × 30 s (5). No pull-ups reported. Session fatigue not given. Advice was to wait for Sunday | |
 | Sat 2 | Rest. No push-up or sit-up test (next Sat 16 Jan) | Rest |
-| Sun 3 | **No game (our advice):** the rule needs clear days from Thu 31, and Thu was not clear. Clear on both Sat and Sun: light legs at SAFRA ~30 min, then pull-ups 3 × 4 | No game. Rest, or 15 min walk |
+| Sun 3 | **Rest.** Friday's legs replace the Sunday session. No game (our advice): Thu 31 was not clear. 15 min walk is fine | Same |
 
-**Light legs, moved from Fri 1 Jan to Sun 3 Jan in place of the game (only if clear Sat and Sun), 2 sets, 90 s rest, stop 3 reps short of failure, any set scoring 7+ → end that exercise.** About 48 h before Tuesday's sprints and 16 days since the last leg session, so soreness is the risk: lighter hip thrust and knee drive, no trap bar, jumps, lunges, RDL or Nordic (all return Tue 5 Jan).
+**DONE Fri 1 Jan with changes (see table). Light legs as planned (only if clear Sat and Sun), 2 sets, 90 s rest, stop 3 reps short of failure, any set scoring 7+ → end that exercise.** About 48 h before Tuesday's sprints and 16 days since the last leg session, so soreness is the risk: lighter hip thrust and knee drive, no trap bar, jumps, lunges, RDL or Nordic (all return Tue 5 Jan).
 
 | Order | SAFRA | Neighbourhood gym (dumbbells and barbell) |
 |---|---|---|
@@ -73,6 +73,8 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 | 5 | Pull-ups 3 × 4 at the fitness corner, 2 min rest | Same |
 
 Loads for the lighter sets are `[Guessing]`; they do not count towards load steps (planned below the last load).
+
+**Loads after Fri 1 Jan:** hip thrust back to 2 × 40 kg on Thu 7 Jan (last full-load score 6: hold) · cable knee drive 32 kg (6, then 4: hold; one more score ≤5 earns a step, or he may take one plate now) · Copenhagen 2 × 30 s (5; one more ≤5 → 40 s) · hack squat and hack-squat calf raise scored ≤5 twice, but both are out of the plan from 4 Jan, so no step · trap bar bar + 30 kg/side and seated calf 45 kg on Tue 5 Jan unchanged. Quads sore on Tue morning → the warm-up check decides the sprints.
 
 **No intervals and no Nordic this week.** First Nordic Tue 5 Jan, after the sprints. Missed sessions are not made up.
 
@@ -286,7 +288,7 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 - 25 Dec: barbell pogo hops from the start at 10 kg plates per side (40 kg total), against advice (bodyweight first). Risk: calf, shin or Achilles pain; last hops were bodyweight, 2 × 30 on 8 Dec. Limited to 2 × 10 on Tuesdays with stop rules.
 - 25 Dec: drop exercises that get in the way of top speed; benchmark = elite 100/200 m sprinters. Which exercises go was Claude's pick (list in the speed-first plan); reverses his 21 Dec "every exercise in" trial.
 - 29 Dec: adds standing DB overhead press 2 × 8 to Wednesday Upper from 6 Jan, as an add-on with push-ups kept (advice: swap it for push-ups; upper body is not a goal). Load held at 15 kg: two scores of 5 earned 17.5 kg, but 17.5 kg failed on 5 Dec, three weeks off and a cold since. Time short → it drops first.
-- 1 Jan: ran 44 min against a plan of 15 the day after cold symptoms, and intends to do legs the same day (advice: wait for Sun 3 Jan).
+- 1 Jan: ran 44 min against a plan of 15 the day after cold symptoms, then did light legs the same morning with hack squat added (advice: wait for Sun 3 Jan).
 - 31 Dec: rested instead of legs; asked for gym and a run on Fri 1 Jan AM. He then reported symptoms on 31 Dec, so the gym part is off for Friday; light legs move to Sun 3 Jan in place of the game.
 - 30 Dec: ran 55 min, max HR 145, against a plan of 20 min under 138 while coming back from a cold.
 - 28 Dec: skips the IPPT on Tue 29 (yellow phlegm, not recovered). In line with our advice.

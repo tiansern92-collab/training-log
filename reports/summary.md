@@ -1,5 +1,5 @@
 # Training summary
-Generated Fri 01 Jan 2027, 07:23 SGT
+Generated Fri 01 Jan 2027, 11:46 SGT
 
 ## Weekly running km
 
@@ -41,9 +41,11 @@ NB 565v7: **187.5 km** of an assumed 800 km (23%). Sum of weekly totals from 14 
 
 **BootyBuilder hack squat (quad)**
 - 2026-12-18: 2 × 12 at 30 kg per side, score 5 — New exercise; added in-session; baseline
+- 2027-01-01: 2 × 10 at 30 kg per side, score 3 — Not in the plan; added in-session; reported as 2 x 30 kg
 
 **BootyBuilder hack squat calf raise**
 - 2026-12-18: 2 × 12 at 30 kg per side, score 5 — Replaced seated calf machine (plan 45 kg); not comparable
+- 2027-01-01: 2 × 10 at 30 kg per side, score 3 — Replaced seated calf machine (plan 40 kg); reported as 2 x 30 kg
 
 **Broad jump**
 - 2026-12-15: 2 × 3 at bodyweight, score no score — Not measured
@@ -51,6 +53,7 @@ NB 565v7: **187.5 km** of an assumed 800 km (23%). Sum of weekly totals from 14 
 **Cable standing hip flexion (knee drive)**
 - 2026-12-15: 3 × 10 each at 9 / 14 / 18 kg, score 5 — Plan 5 kg; raised each set his decision; no rest between sets; hardest set 18 kg scored 5; balance also limiting
 - 2026-12-18: 2 × 8 each at 32 kg, score 6 — Plan 18 kg; jumped ~3 steps in-session (his decision)
+- 2027-01-01: 2 × 8 each at 32 kg, score 4 — Plan 23 kg (light); back at his 18 Dec load
 
 **Circuit (push-ups; squats; mountain climbers; leg raises; toe touches; flutter kicks; burpees no jump; broad jumps)**
 - 2026-12-12: 3 × 45 s on / 15 s off each at bodyweight, score 8 — Session RPE
@@ -60,6 +63,7 @@ NB 565v7: **187.5 km** of an assumed 800 km (23%). Sum of weekly totals from 14 
 - 2026-12-10: 2 × 30 s each at bodyweight, score 4 — Plan 3 x 40 s
 - 2026-12-15: 2 × 40 s each at bodyweight, score 6 — Foot on chair at knee height (lower than before; harder); may be hip-flexor fatigue from 12 Dec circuit
 - 2026-12-18: 0 sets at n/a, score no score — Skipped
+- 2027-01-01: 2 × 30 s each at bodyweight, score 5
 
 **DB farmer hold**
 - 2026-11-27: 2 sets at not recorded, score 5
@@ -80,6 +84,7 @@ NB 565v7: **187.5 km** of an assumed 800 km (23%). Sum of weekly totals from 14 
 - 2026-12-10: 3 × 8 at 2 x 35 kg, score 6 — New baseline; not comparable with barbell
 - 2026-12-15: 2 × 8 at 2 x 35 kg, score 3
 - 2026-12-18: 2 × 8 at 2 x 40 kg, score 6 — Plan 2 x 35 kg; one step after Tue score 3 (allowed; recorded)
+- 2027-01-01: 2 × 8 at 2 x 35 kg, score 5 — Planned light (last load 2 x 40 kg); does not count towards a load step
 
 **Landmine reverse lunge**
 - 2026-12-02: 0 sets at n/a, score no score — Skipped: no landmine at that gym
