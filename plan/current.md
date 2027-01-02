@@ -60,7 +60,7 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 | Thu 31 | | **Rest (his choice).** Runny nose, white phlegm, tired. Legs and pull-ups not done |
 | Fri 1 Jan | **Done, over plan:** 44 min, 5.1 km (8:38/km) to SAFRA Toa Payoh, max HR 140, average about 128–130 (his estimate). Plan was 15 min under 138. **Then light legs done:** hip thrust 2 × 8 at 2 × 35 kg (5) · cable knee drive 2 × 8 each at 32 kg (4) · hack squat 2 × 10 at 30 kg/side (3, added in-session) · hack-squat calf raise 2 × 10 at 30 kg/side (3, in place of seated calf) · Copenhagen 2 × 30 s (5). No pull-ups reported. Session fatigue not given. Advice was to wait for Sunday | |
 | Sat 2 | **Done instead of rest:** 75 min, 8.5 km (8:49/km incl. walking), max HR 145. First 35 min normal, last 40 min faster jogging with walks from 141 down to 120 bpm. Cap is 138, not 141. Symptoms, tiredness and soreness not reported | |
-| Sun 3 | **Rest.** Friday's legs replace the Sunday session. No game (our advice): Thu 31 was not clear. 15 min walk is fine | Same |
+| Sun 3 | No game (his report). **Upper at SAFRA, 2 sets, brought forward from Wed 6 Jan (his request 2 Jan)**, only if no symptoms. Travel there by transport (advice). If he runs (his choice, ~5 km): one way only, cap 138, no run back. Then pull-ups 3 × 4 at the fitness corner | Rest. No gym |
 
 **DONE Fri 1 Jan with changes (see table). Light legs as planned (only if clear Sat and Sun), 2 sets, 90 s rest, stop 3 reps short of failure, any set scoring 7+ → end that exercise.** About 48 h before Tuesday's sprints and 16 days since the last leg session, so soreness is the risk: lighter hip thrust and knee drive, no trap bar, jumps, lunges, RDL or Nordic (all return Tue 5 Jan).
 
@@ -74,13 +74,22 @@ Not this week: repeat sprints (two games give the sprint work), landmine lunge (
 
 Loads for the lighter sets are `[Guessing]`; they do not count towards load steps (planned below the last load).
 
+**Sun 3 Jan Upper, ~40 min, in order, 2 sets, 2 min rest, stop 2 reps short of failure:**
+1. Barbell bench press, first time: bar (20 kg) × 10 → 40 kg × 8 → add 5 kg a set until a set of 8 scores 6–7 (about 50 kg, `[Guessing]`) → one more set of 8 at that load. Rack with safety pins or a spotter.
+2. Chest-supported single-arm DB row, bench at 30–45°, 2 × 10 each at 22.5 kg (start load `[Guessing]`).
+3. Push-ups, feet elevated, 2 × 22 (last score 6: hold).
+4. Standing DB overhead press 2 × 8 at 2 × 15 kg (time short → drop first).
+5. Pull-ups 3 × 4 at the fitness corner, 2 min rest.
+
+No legs or calf work: Tuesday is the sprint day. **Mon 4 Jan: full rest.** **Wed 6 Jan evening Upper is cancelled (done here)**: Wednesday is the morning long run only, and that week's DB calf raise drops (seated calf on Tuesday covers it). Next Upper Wed 13 Jan.
+
 **Loads after Fri 1 Jan:** hip thrust back to 2 × 40 kg on Thu 7 Jan (last full-load score 6: hold) · cable knee drive 32 kg (6, then 4: hold; one more score ≤5 earns a step, or he may take one plate now) · Copenhagen 2 × 30 s (5; one more ≤5 → 40 s) · hack squat and hack-squat calf raise scored ≤5 twice, but both are out of the plan from 4 Jan, so no step · trap bar bar + 30 kg/side and seated calf 45 kg on Tue 5 Jan unchanged. Quads sore on Tue morning → the warm-up check decides the sprints.
 
 **No intervals and no Nordic this week.** First Nordic Tue 5 Jan, after the sprints. Missed sessions are not made up.
 
 **Doctor:** trouble breathing, chest pain, a fever lasting over 4 days, symptoms that improve then get worse, or no improvement by Sat 2 Jan (day 10). Basis: https://www.cdc.gov/common-cold/treatment/index.html (chest pain added by us). Graded, symptom-led return: https://bjsm.bmj.com/content/early/2022/07/21/bjsports-2022-105759. The day counts and the 45 min cap are `[Guessing]`: the statement gives no fixed number of days.
 
-**Running: 20.1 km done against the 8.5 km ceiling (236%).** All three runs went long: 55 min against 20, 44 against 15, 75 against rest. Sunday is the only day left to pay it back: full rest, no run.
+**Running: 20.1 km done against the 8.5 km ceiling (236%).** All three runs went long: 55 min against 20, 44 against 15, 75 against rest. Running to SAFRA on Sunday would make it about 25 km; advice is no more running this week.
 
 **What the missing baseline changes**
 - **New IPPT date, recommended: Thu 21 Jan** (deload week; replaces the 2.4 km time trial already set for that day; 4 days after one Sunday game, 3 before the next; two days after the first top-speed test, only 2 full-speed reps). Backup: Thu 18 Feb (next deload week). Not Tue: that is the sprint day. Thu 7 Jan withdrawn: too soon after the cold. He must check test slots and his IPPT window.
@@ -91,7 +100,7 @@ Loads for the lighter sets are `[Guessing]`; they do not count towards load step
 
 **Gate for w/c 4 Jan (speed-first plan):** clear every day from Sat 2 Jan → Tue 5 Jan goes ahead as written. Not clear → Tue 5 Jan is 20 min easy or rest, and every Tuesday sprint date, including the 19 Jan top-speed test, moves back one week.
 
-**Proposed start for w/c 4 Jan, to confirm when planning it (revised 2 Jan):** 18 km only if he is clear Sat–Tue with no soreness; otherwise 14. The case for 14 was the jump from an ~8 km week, and he ran 20.1. After 18: 20.5 → deload ~14.5 → 23.5 → 24 (CLAUDE.md). After 14: 16 → deload ~11.5 → 18 → 20.5 → 23.5 → deload ~16.5 → 24 from w/c 22 Feb.
+**Proposed start for w/c 4 Jan, to confirm when planning it (revised 2 Jan after he said the plan is too easy):** 19 km → 21.5 → deload 18 Jan ~15 → 24 (w/c 25 Jan, one week earlier than before), then hold. Basis: 20.4 km (w/c 14 Dec) and 20.1 km this week, easy HR, and he reports recovering overnight. 19 = Tue ~2.5 + Wed long run 55 min ~6.5 + Thu ~5 + Fri 40 min ~4.7. Condition: clear Sat–Tue, no leg soreness, and Tuesday's warm-up check passes; otherwise 14. Single-run caps stay (40, long run 55): running more often, not longer. Easy cap stays 138: 141 is inside his Zone 2 (138–152), but the cap keeps easy days easy for Tue and Thu.
 
 ## Week of 21 Dec: deload + two-game week (Tue 22 5:30 pm, Sun 27 1 pm)
 
@@ -165,7 +174,7 @@ Risks: Thursday is long (~75 min + corner); time short → Leg B drops to 1 set,
 |---|---|
 | Mon (MD+1) | Rest, or 15 min easy bike/walk, HR under 138 |
 | Tue (MD-5), SAFRA AM: **speed day** | 10 min warm-up incl. mechanics block → top-speed sprints → repeat sprints (table below), 20 s walk back → **barbell pogo hops 2 × 10 at 40 kg** → trap bar 2 × 5 at bar + 30 kg/side + broad jump × 3 → Nordic 2 × 3 → DB RDL 2 × 8 at 2 × 25 kg, 3 s down → seated calf 2 × 8 at 45 kg. Corner: pull-ups 2 × 4 |
-| Wed (MD-4) | Marching knee drive 2 min, no hops → AM long run 50–55 min, cap 138. Evening, neighbourhood gym, ~25 min: bench (day-1 protocol 6 Jan) · chest-supported DB row 2 × 10 at 22.5 kg (no incline bench → single-arm row at 30 kg) · push-ups 2 × 22 · **standing DB overhead press 2 × 8 at 2 × 15 kg (2 × 14 kg if no 15s), from 6 Jan, his choice 29 Dec, add-on** · DB single-leg calf raise 2 × 8 each at 15 kg |
+| Wed (MD-4) (6 Jan: no evening Upper, done Sun 3 Jan) | Marching knee drive 2 min, no hops → AM long run 50–55 min, cap 138. Evening, neighbourhood gym, ~25 min: bench (day-1 protocol 6 Jan) · chest-supported DB row 2 × 10 at 22.5 kg (no incline bench → single-arm row at 30 kg) · push-ups 2 × 22 · **standing DB overhead press 2 × 8 at 2 × 15 kg (2 × 14 kg if no 15s), from 6 Jan, his choice 29 Dec, add-on** · DB single-leg calf raise 2 × 8 each at 15 kg |
 | Thu (MD-3), SAFRA AM | 10 min warm-up → mechanics block → trap bar jump 2 × 4 at bar + 5 kg/side → VO2 session (rotation unchanged) → 5 min cool-down → hip thrust machine 2 × 8 at 2 × 40 kg · cable knee drive 2 × 8 at 32 kg · Copenhagen 2 × 30 s. Corner: pull-ups 2 × 4 |
 | Fri (MD-2) | Mechanics block (no pedalling) → easy run 35–40 min, cap 138 |
 | Sat (MD-1) | Rest. Sat 16 Jan: 60 s push-up and sit-up test |
@@ -290,6 +299,7 @@ He adds every exercise he raised, keeps all current ones, tries them for two wee
 - 25 Dec: barbell pogo hops from the start at 10 kg plates per side (40 kg total), against advice (bodyweight first). Risk: calf, shin or Achilles pain; last hops were bodyweight, 2 × 30 on 8 Dec. Limited to 2 × 10 on Tuesdays with stop rules.
 - 25 Dec: drop exercises that get in the way of top speed; benchmark = elite 100/200 m sprinters. Which exercises go was Claude's pick (list in the speed-first plan); reverses his 21 Dec "every exercise in" trial.
 - 29 Dec: adds standing DB overhead press 2 × 8 to Wednesday Upper from 6 Jan, as an add-on with push-ups kept (advice: swap it for push-ups; upper body is not a goal). Load held at 15 kg: two scores of 5 earned 17.5 kg, but 17.5 kg failed on 5 Dec, three weeks off and a cold since. Time short → it drops first.
+- 2 Jan: says the plan is too easy (easy runs, recovers overnight). Brings Wednesday Upper forward to Sun 3 Jan at SAFRA and rests Monday. Plans to run ~5 km there; advice: transport.
 - 2 Jan: ran 75 min on a planned rest day, the day after a 44 min run and legs. Week 20.1 km against 8.5.
 - 1 Jan: ran 44 min against a plan of 15 the day after cold symptoms, then did light legs the same morning with hack squat added (advice: wait for Sun 3 Jan).
 - 31 Dec: rested instead of legs; asked for gym and a run on Fri 1 Jan AM. He then reported symptoms on 31 Dec, so the gym part is off for Friday; light legs move to Sun 3 Jan in place of the game.
